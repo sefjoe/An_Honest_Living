@@ -1,0 +1,1548 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
+  "_meta": {
+    "sources": [
+      {
+        "json": "AHLS01",
+        "abbreviation": "AHL",
+        "full": "An Honest Living: The Price of a Secret",
+        "authors": [
+          "Offscreen Worlds"
+        ],
+        "version": "1.5",
+        "dateReleased": "2026-12-12"
+      }
+    ],
+    "edition": "one",
+    "dateAdded": 1797096000,
+    "dateLastModified": 1797103200
+  },
+  "adventure": [
+    {
+      "name": "An Honest Living: The Price of a Secret",
+      "id": "AHLS01",
+      "source": "AHLS01",
+      "group": "other",
+      "published": "2026-12-12",
+      "level": {
+        "start": 3,
+        "end": 4
+      },
+      "contents": [
+        {
+          "name": "Adventure Background"
+        },
+        {
+          "name": "Adventure Overview"
+        },
+        {
+          "name": "Preparing to Play",
+          "headers": [
+            "Private DM miniature pull",
+            "Crew character creation"
+          ]
+        },
+        {
+          "name": "1. A Familiar Berth",
+          "headers": [
+            "Life aboard the Dragonfly",
+            "The Gyroscope"
+          ]
+        },
+        {
+          "name": "2. Death at the Docks",
+          "headers": [
+            "Dax Sarr",
+            "Detention Guard",
+            "Running the scene",
+            "Recovered Vibrofoil"
+          ]
+        },
+        {
+          "name": "3. Clear the Berth",
+          "headers": [
+            "A Message from Nyx",
+            "The Concealed Berth",
+            "Through the Streets of Bral"
+          ]
+        },
+        {
+          "name": "4. Drummer's Agency",
+          "headers": [
+            "Nyx's Offer",
+            "About the Agency"
+          ]
+        },
+        {
+          "name": "5. The Assassination Attempt",
+          "headers": [
+            "Map 1. Drummer’s Agency",
+            "Initial deployment",
+            "N1. Reception.",
+            "N2. Rehearsal Hall.",
+            "N3. Private Office.",
+            "N4. Wardrobe and Prop Store.",
+            "Running the encounter",
+            "Tactics",
+            "Developments",
+            "Treasure",
+            "Combat tracker — five PCs",
+            "Creatures and recovered weapons",
+            "Kenji Sato",
+            "Spy",
+            "Scout",
+            "Nyx Drummer"
+          ]
+        },
+        {
+          "name": "6. A Private Reckoning",
+          "headers": [
+            "The Ku Murawa Estate",
+            "Negotiating Peace"
+          ]
+        },
+        {
+          "name": "7. The Ancient Manuscript",
+          "headers": [
+            "Plotting the Course",
+            "The Next Destination",
+            "Conclusion"
+          ]
+        },
+        {
+          "name": "Player map"
+        }
+      ],
+      "storyline": "An Honest Living"
+    }
+  ],
+  "adventureData": [
+    {
+      "id": "AHLS01",
+      "source": "AHLS01",
+      "data": [
+        {
+          "type": "section",
+          "name": "Adventure Background",
+          "entries": [
+            "The Dragonfly is an independent spelljamming freighter captained by Chris Logan. Its crew has brought the Astral Gyroscope, a mysterious object recovered from a remote asteroid, to the Rock of Bral for delivery to Captain Dax Sarr, who hired them for the job.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dragonfly_Docked_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Dragonfly Docked",
+              "maxWidth": 540
+            },
+            "The Gyroscope is part of the Helm of Authority, an ancient Astral Elf invention based on mind flayer technology. When assembled, the Helm can command spelljamming vessels within two miles. The Elven Navy dismantled it when the Beholder Sovereignty learned of its existence.",
+            "Captain Dax Sarr, an Astral Elf pirate and Logan's former mentor, seeks to restore the Helm. His crew murdered a high-ranking Imperial elven scientist studying the Gyroscope and framed the Dragonfly. Sarr kills Logan as part of the frame-up. Chris recognizes the object from Sarr's stories but knows nothing of the crime."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Adventure Overview",
+          "entries": [
+            "Sarr murders Chris at the docks. When the Elven Navy arrives to arrest the crew, they escape aboard their ship. An old friend of Chris, the information broker Nyx Drummer, offers them a manuscript that explains how to decipher the Helm components' inscriptions in exchange for protection from one of Bral’s four Underbarons, powerful leaders of its criminal underworld.",
+            "The characters confront the Underbaron's assassins and help settle the dispute behind the attack. Their reward is the means to locate the next component, the Aether Core. Recovering the Helm before Sarr does gives them both a way to thwart him and something of immense value to offer the Navy in exchange for their freedom."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Preparing to Play",
+          "entries": [
+            {
+              "type": "list",
+              "items": [
+                "Review the illustrations, Map 1 (18 × 14 squares, 5 feet per square), and creature statistics. Assign the five crew roles: first mate, engineer, medic, navigator and science officer. At least one spellcaster must be attuned to the helm. The first mate starts with one Sending Stone; Nyx has its mate. See Crew character creation below for starting gear and tool proficiencies.",
+                "Sarr knows the truth of the murder and the Helm; Keene knows the allegation but not the Helm. Nyx knows how to locate the next component; Naomi opposes the killing; Ozamata wants to protect his standing.",
+                "For five 3rd-level characters: prepare Nyx, Kenji Sato, two spies and two scouts. Pull all six miniatures below.",
+                "Allow about 3 hours. The opening betrayal is brief; the main combat is at Drummer’s Agency."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Private DM miniature pull",
+              "entries": [
+                "Only Drummer’s Agency needs the battle mat. Figures are closest available visual substitutes.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Figure",
+                    "Mini #",
+                    "Binder",
+                    "Square"
+                  ],
+                  "rows": [
+                    [
+                      "Nyx (translucent figure)",
+                      "#128",
+                      "16 Back, bottom right",
+                      "M3"
+                    ],
+                    [
+                      "Kenji Sato",
+                      "#69",
+                      "9 Back, top left",
+                      "I12"
+                    ],
+                    [
+                      "Spy 1",
+                      "#72",
+                      "9 Back, bottom right",
+                      "B1"
+                    ],
+                    [
+                      "Spy 2",
+                      "#74",
+                      "10 Front, top right",
+                      "C1"
+                    ],
+                    [
+                      "Scout 1",
+                      "#25",
+                      "4 Front, top left",
+                      "H13"
+                    ],
+                    [
+                      "Scout 2",
+                      "#36",
+                      "5 Front, bottom right",
+                      "K13"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Crew character creation",
+              "entries": [
+                "2024 D&D; all official options; fixed HP; standard starting equipment plus 500 gp; one Common or Uncommon magic item with DM approval",
+                "Granted at no cost, additional to starting equipment and gold. Tool proficiencies are campaign-specific grants. No role-based skill restrictions or recommendations.",
+                "At least one spellcaster able to attune to the ship’s spelljamming helm.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Position",
+                    "Equipment",
+                    "Tool proficiency"
+                  ],
+                  "rows": [
+                    [
+                      "First Mate",
+                      "Sending Stone",
+                      "None"
+                    ],
+                    [
+                      "Engineer",
+                      "Tinker's Tools, Smith's Tools",
+                      "Tinker's Tools, Smith's Tools"
+                    ],
+                    [
+                      "Medic",
+                      "Healer's Kit, Herbalism Kit",
+                      "Herbalism Kit"
+                    ],
+                    [
+                      "Navigator",
+                      "Navigator's Tools, Cartographer's Tools",
+                      "Navigator's Tools, Cartographer's Tools"
+                    ],
+                    [
+                      "Science Officer",
+                      "Magnifying Glass, Alchemist's Supplies, Book, Ink, Ink Pen",
+                      "Alchemist's Supplies"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "1. A Familiar Berth",
+          "entries": [
+            "The crew awaits Dax Sarr at Bral’s public docks. The ship’s helm is disconnected for routine maintenance. Chris Logan is a weathered Hadozee with a simian face, brown fur, gray chin and gliding membranes along his sides. He wears worn studded leather and a faded red scarf. Easygoing and loyal, Chris would rather lose a contract than leave someone stranded.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Chris_Logan_Approved.jpg"
+              },
+              "width": 1000,
+              "height": 1000,
+              "title": "Chris Logan",
+              "maxWidth": 540
+            },
+            "{@b The Dragonfly.} A weathered wooden freighter with folding insectlike wings, riveted metal reinforcement, a forward wheelhouse, cargo crane and retractable landing gear, the ship is also the crew’s home. Its compact interior houses a chart table, galley, bunks, cargo space and old performance trunks.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Beyond the open hatch, dockhands swing cargo between ships. A bell rings on the quay. At the chart table, Chris holds an intricate sphere of interlocking bronze rings. Golden constellations trace the deep-blue enamel of its outermost band, while unfamiliar symbols cover the smaller rings within. At its center, a faceted violet crystal hangs unsupported, glowing softly as the rings turn around it.",
+                "“Dax used to tell me stories about this thing. Never thought I'd actually be delivering it to him.”"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Life aboard the Dragonfly",
+              "entries": [
+                "The characters already know one another. Choose one or two of the memories below to establish their shared history. Keep introductions and the briefing brief so the betrayal occurs within the opening five minutes.",
+                "{@b First mate.} Chris backed the first mate's decision to rescue stranded travelers, even though it cost them a lucrative contract. He took responsibility when the customer demanded compensation.",
+                "{@b Engineer.} The engineer once repaired the ship using spare parts and kitchen utensils. Chris still complains about the loss of his favorite cooking pot.",
+                "{@b Medic.} Chris once concealed an injury for two days to avoid delaying a delivery. He has broken his promise not to do it again more than once.",
+                "{@b Navigator.} Chris has visited more ports than he can remember. He has never forgotten the people who helped him find his way home.",
+                "{@b Science officer.} At the science officer's urging, Chris once pursued an unusual object drifting in Wildspace. Fascinating but worthless, it became his most expensive paperweight.",
+                "{@b Entire crew.} Three days transporting exotic livestock ended so badly that no one may accept another such contract without unanimous approval."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Gyroscope",
+              "entries": [
+                "Chris explains that the sphere is part of a helm capable of commanding other ships. Until this job, he thought Dax’s stories were myths; rebuilding it makes him uneasy. Show the Gyroscope illustration. The navigator recognizes the notation but cannot interpret it without the manuscript. The rings quicken and point toward another Helm component when nearby.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Astral_Gyroscope_Approved.jpg"
+                  },
+                  "width": 1312,
+                  "height": 1199,
+                  "title": "Astral Gyroscope",
+                  "maxWidth": 540
+                },
+                "Dax calls to Chris from the quay. He leaves the Gyroscope aboard and goes down the gangplank."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2. Death at the Docks",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "At the foot of the gangplank, Chris greets a tall elf in a black coat trimmed with gold. “Dax! Good to see you.” The elf grips him by the shoulder.",
+                "A blade flashes between them. Chris crumples onto the quay. The elf withdraws a narrow, vibrating sword and looks up at the Dragonfly.",
+                "“My men killed an Imperial scientist to get that sphere. The Navy thinks you did it. Give it to me, and I might let you live.”"
+              ]
+            },
+            "Captain Dax Sarr, a slender, silver-haired Astral Elf, took Chris in after his family was murdered. Cold and contemptuous, he expects the crew to surrender the Gyroscope to save their lives.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dax_Sarr_Approved.jpg"
+              },
+              "width": 1024,
+              "height": 1536,
+              "title": "Dax Sarr",
+              "maxWidth": 540
+            },
+            "Sarr kills Chris with Executioner's Strike. Chris is dead; any character examining him can determine this without a check. Sarr has expended his use of Executioner's Strike for the day. He will not help the crew clear their names.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "A shout rises beyond the freight stacks. An elf in naval uniform approaches with four armed sailors.",
+                "“Dragonfly! By order of the Imperial Elven Navy, you are under arrest for the murder of an Imperial scientist!”",
+                "A dock official in work clothes steps into her path. “Not on my quay without the prince's authority.”"
+              ]
+            },
+            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears. They know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. Begin normal play after the interruption. The cargo lane turns out of sight 25 feet from Sarr. Use the {@creature Detention Guard|AHLS01} stat block for the sailors. Keene directs them; if she joins combat, use the same statistics for her. Dax’s statistics also follow. Sarr seeks escape rather than a fight.",
+            {
+              "type": "entries",
+              "name": "Dax Sarr",
+              "entries": [
+                {
+                  "type": "statblock",
+                  "prop": "monster",
+                  "name": "Dax Sarr",
+                  "source": "AHLS01"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Detention Guard",
+              "entries": [
+                {
+                  "type": "statblock",
+                  "prop": "monster",
+                  "name": "Detention Guard",
+                  "source": "AHLS01"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the scene",
+              "entries": [
+                "After the betrayal and the Navy’s interruption, ask the crew how they respond. See Clear the Berth for the escape procedure."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Recovered Vibrofoil",
+              "entries": [
+                "A recovered Vibrofoil is a martial melee weapon dealing 1d8 Piercing damage, with Finesse and Vex. It weighs 2 lb. Dax’s attack includes his own mastery; Executioner’s Strike is his feature, not a weapon property.",
+                "{@item Vibrofoil|AHLS01}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3. Clear the Berth",
+          "entries": [
+            "{@b Aboard the Dragonfly.} The gangplank is 20 feet long. Its upper end opens onto the cargo deck beside crates (Half Cover). The helm is 15 feet from the upper end; two mooring lines can be released from the deck, one at the bow and one at the stern, 30 feet apart. Chris lies at the foot of the plank. Keene and four sailors start 30 feet from its lower end.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dragonfly_In_Flight_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Dragonfly In Flight",
+              "maxWidth": 540
+            },
+            "{@b Escape procedure.} When the dock official intervenes, ask where each character is and what they do. Resolve in 6-second rounds, rolling Initiative if fighting begins. Reconnecting the helm takes one action and a {@dc 12} Intelligence check using Tinker's Tools (a spare set is at the helm). On a failure the repair still succeeds, but Keene orders the first sailor forward immediately (see Time pressure). Releasing each mooring line takes one action within reach; any character can do it. Once the helm is connected and both lines released, the attuned operator at the helm can depart as an action. Other characters can hold the plank, help, or improvise.",
+            "{@b Time pressure.} Keene finishes arguing at the end of round 1. Before combat begins, the first sailor boards at the end of round 2 (or at the end of a round in which the repair fails, if earlier). One more of the four sailors boards at the end of each subsequent round while the ship remains. In combat, sailors act on their Initiative instead, using Dash if needed; do not duplicate their movement or add sailors. They seek arrest, not execution. Chris weighs 140 pounds including his gear. A creature adjacent to him can pick him up as an action if it can carry that weight. Use normal carrying and movement rules. Resolve any sailors still aboard after departure normally.",
+            {
+              "type": "entries",
+              "name": "A Message from Nyx",
+              "entries": [
+                "When the Dragonfly clears the berth, read the following to the first mate:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "You hear an unfamiliar woman's voice in your mind. “Chris, it's Nyx. I'm in trouble. I have the manuscript. Use the private berth at Bral's tail. Bring your crew to my office.”"
+                  ]
+                },
+                "The first mate can reply through the Sending Stone. Chris has used the berth before, and it is marked on the Dragonfly's charts, though the crew has never met Nyx."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Concealed Berth",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "At Bral's trailing edge, a dark fissure opens between two buttresses of rock. Inside, a chain lantern casts amber light across a weathered timber landing, iron mooring rings, and a rust-streaked cargo winch. The air smells of old rope and oil. The stars narrow to a sliver behind you, and a stone passage climbs from the landing into the city."
+                  ]
+                },
+                "The cavern is a privately controlled smuggler's berth to which Nyx has access. The crew can secure the ship here and follow the passage on foot into the Middle City, away from the public docks. If the crew recovered Chris’s body, allow a brief farewell here or aboard the ship before departure from Bral. Otherwise, the crew can remember him in their own way."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Through the Streets of Bral",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "You step into a city built on the back of an asteroid. Ships float beyond the rooftops. A crowded market street smells of roasted spices and hot metal. Beyond the stalls, the waters of Lake Bral lie beneath the walls of Starhaven."
+                  ]
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Rock_of_Bral_Approved.jpg"
+                  },
+                  "width": 1672,
+                  "height": 941,
+                  "title": "Rock of Bral",
+                  "maxWidth": 540
+                },
+                "Bral is ruled by Prince Andru, not the Imperial Elven Navy. Nyx’s agency is on a side street off the Great Market in the Middle City; any performer or merchant can direct the crew there. Sailors trading gossip have heard that an elven officer is looking for the Dragonfly, but no descriptions of its crew have reached them. If the crew needs ordinary provisions, use standard equipment prices; otherwise proceed to the agency."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "4. Drummer's Agency",
+          "entries": [
+            "Nyx has canceled the day's appointments and dismissed her employees. She stayed to meet Chris. When the characters arrive, read:",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The reception area is empty. A translucent jade figure in a tailored plum jacket with gold trim, her fluid hairlike tendrils shifting slightly as she moves, appears in the doorway to the rehearsal hall.",
+                "“Nyx Drummer. You're from the Dragonfly?”"
+              ]
+            },
+            "Nyx is a Plasmoid, an amorphous being who adopts a humanoid shape. She managed the Logan family's traveling performers and remained close to Chris after his family's murder. She is a shrewd, composed broker who remembers names, settles her debts and rarely gives anything away for free. Chris was an exception. His death visibly shakes her. If she has not heard the news through the Sending Stone, she asks where Chris is. Once she learns of his death, she offers her condolences and asks what happened at the docks.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Nyx_Drummer_Approved.jpg"
+              },
+              "width": 1199,
+              "height": 1312,
+              "title": "Nyx Drummer",
+              "maxWidth": 540
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "“I've known Chris since he was a little boy. I knew his parents. I'm so sorry.”"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Nyx's Offer",
+              "entries": [
+                "Nyx invites the crew into the rehearsal hall (N2). She trades information for a living; her performing clients are also her network of contacts. In conversation she explains the following:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Chris told her about the Helm, and she recently bought an ancient manuscript explaining its inscriptions. She also has a handheld Wildspace Orrery, a brass clockwork instrument with miniature celestial bodies, deep-blue enamel and violet gemstone accents that projects moving points of light representing celestial bodies. Its chart dial can display distant systems from her collected charts.",
+                    "Ozamata Ku Murawa, a wealthy human merchant of Shou descent and one of Bral’s four Underbarons, who controls much of the Low City's criminal trade, wants her dead. She sold evidence of his affair to his wife.",
+                    "His wife opposes the killing, but Ozamata issued the order anyway. Nyx knows Naomi intends to intervene, though she does not know when. Hiding or defeating one group of hired killers won't end the threat. Nyx needs him to withdraw the order.",
+                    "In return for the crew’s help, Nyx offers the manuscript and the use of her orrery."
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“The Navy thinks you killed one of its own. Bring them something they’ve spent centuries keeping out of the wrong hands, and they might be willing to listen. Just make sure you get to it before Dax does.”"
+                  ]
+                },
+                "Nyx is willing to negotiate, but her priority is ending the threat. She steps into her private office to fetch the manuscript. The assassins arrive during the meeting (section 5)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "About the Agency",
+              "entries": [
+                "The agency is a working spaceport establishment with riveted metal framing, worn floors and recessed arcane lights. Its street entrance is at the south end of the building; a loading door opens onto a northern alley. See Map 1 for the layout. The staff have gone home, leaving Nyx and the characters as its only occupants."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "5. The Assassination Attempt",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Map 1. Drummer’s Agency",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_DM.jpg"
+                  },
+                  "width": 2304,
+                  "height": 1824,
+                  "title": "Map 1. Drummer’s Agency (DM only)",
+                  "imageType": "map"
+                },
+                "North at top; 18 × 14 squares, 5 feet per square. Cream = open; cyan = closed; red = locked.",
+                {
+                  "type": "entries",
+                  "name": "Initial deployment",
+                  "entries": [
+                    {
+                      "type": "table",
+                      "colLabels": [
+                        "Creature",
+                        "Mini #",
+                        "Square"
+                      ],
+                      "rows": [
+                        [
+                          "Nyx (translucent figure)",
+                          "#128",
+                          "M3"
+                        ],
+                        [
+                          "Kenji Sato",
+                          "#69",
+                          "I12"
+                        ],
+                        [
+                          "Spy 1",
+                          "#72",
+                          "B1"
+                        ],
+                        [
+                          "Spy 2",
+                          "#74",
+                          "C1"
+                        ],
+                        [
+                          "Scout 1",
+                          "#25",
+                          "H13"
+                        ],
+                        [
+                          "Scout 2",
+                          "#36",
+                          "K13"
+                        ]
+                      ]
+                    },
+                    "Place characters where they ended the conversation; honor precautions and adjust positions as needed."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N1. Reception.",
+                  "entries": [
+                    "A booking counter, waiting benches and notices advertising upcoming performances fill this room. The counter and benches provide Half Cover when they obstruct attacks."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N2. Rehearsal Hall.",
+                  "entries": [
+                    "A raised wooden stage, rehearsal table and crates of scenery occupy the hall. The table and crates can provide Half Cover. The rope at J3 raises or lowers the opaque curtain across row 3’s north edge as an action. The curtain starts raised; the backdrop is decorative. A seam along the hollow stage allows Nyx to slip underneath it using Amorphous, gaining Total Cover, if she first leaves all clothing and equipment behind."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N3. Private Office.",
+                  "entries": [
+                    "A writing desk and shelves of contracts furnish Nyx's office. The manuscript and Wildspace Orrery are here. Both doors lock from inside. As an action, a creature can force a locked door with a successful {@dc 13} Strength ({@skill Athletics}) check. The desk can provide Half Cover."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N4. Wardrobe and Prop Store.",
+                  "entries": [
+                    "Costume racks and theatrical props fill this room. Doors lead to the reception, rehearsal hall and office."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the encounter",
+              "entries": [
+                "If the exterior entrances are unsecured, read the following. Otherwise, describe the attackers approaching or attempting entry, as appropriate.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The street entrance bursts open. Armed figures step into the reception area. From the loading entrance comes the scrape of boots. The man at their head sees you through the hall doorway.",
+                    "“She has company. Keep them busy.”"
+                  ]
+                },
+                "Kenji Sato, a lean human with cropped black hair and a dark armored coat, leads the attack. He is a lieutenant in Ozamata's organization. He is a disciplined enforcer accustomed to his employer's orders being obeyed. He expects an unprotected broker, not a crew of armed adventurers.",
+                "Use {@creature Kenji Sato|AHLS01}, two {@creature Spy|AHLS01|spies} and two {@creature Scout|AHLS01|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. See Initial deployment above for their starting squares and Creatures and recovered weapons below for their statistics. Nyx starts at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked. Place the characters where they ended the conversation.",
+                "{@b Precautions.} Characters watching an entrance notice approaching attackers unless the attackers’ Dexterity ({@skill Stealth}) checks (spy and scout: {@d20 +6}; Sato: {@d20 +3}) beat the watchers’ Passive Perception. Roll Initiative when hostilities begin; surprised creatures have Disadvantage on Initiative. If an exterior door was secured, an attacker must use an action and succeed on a {@dc 13} Strength ({@skill Athletics}) check to force it (Sato: {@d20 +4}; spy: {@d20 +0}; scout: {@d20 +0}). Honor barricades and other preparations; adjust starting positions as needed.",
+                {
+                  "type": "entries",
+                  "name": "Tactics",
+                  "entries": [
+                    "{@b Sato and scouts.} Fight from reception, closing only when movement permits. Sato can fire his blaster once per Action; his other attack requires melee reach.",
+                    "{@b Spies.} Approach Nyx through the hall or wardrobe. Use Cunning Action to Dash or Disengage. Forcing a locked door takes an action; it remains open.",
+                    "{@b Nyx.} Dodge in her office. When threatened, if the hall route is clear, move toward the stage seam (N2). Unlock and open her hall door as an action if needed; otherwise Dash or Disengage as appropriate. She uses an action to remove her clothing and gear, then moves through the seam using Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
+                    "{@b Retreat.} When Sato falls or the attempt is hopeless, the assassins flee through the nearest accessible exterior door. They do not attack fallen defenders."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Developments",
+                  "entries": [
+                    "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). If Nyx reaches 0 Hit Points, she makes death saves. If the crew evacuates her, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the crew is defeated, the killers pursue Nyx and leave when she dies or escapes. Resolve dying characters normally."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Treasure",
+                  "entries": [
+                    "Sato carries 25 gp, each spy 10 gp and each scout 5 gp. The characters can recover the weapons and unused charges carried by defeated or captured enemies. The electrosabre and vibro cutters are solid metal blades with technological enhancements.",
+                    {
+                      "type": "table",
+                      "colLabels": [
+                        "Creature",
+                        "Recoverable equipment",
+                        "Charges*"
+                      ],
+                      "rows": [
+                        [
+                          "Sato",
+                          "{@item Electrosabre|AHLS01}; {@item Heavy Blaster|AHLS01}",
+                          "12"
+                        ],
+                        [
+                          "Each spy",
+                          "{@item Vibro Cutter|AHLS01}; {@item Light Blaster|AHLS01}",
+                          "8"
+                        ],
+                        [
+                          "Each scout",
+                          "{@item Vibro Cutter|AHLS01}; {@item Precision Laser Carbine|AHLS01}",
+                          "12"
+                        ]
+                      ]
+                    },
+                    "Subtract charges spent."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Combat tracker — five PCs",
+              "entries": [
+                "Roll Initiative for the five characters and all six NPCs. Track individual HP and charges; Nyx is a noncombatant. Use the linked profiles for attacks, saves and traits.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "NPC",
+                    "AC",
+                    "HP",
+                    "Initiative",
+                    "Charges"
+                  ],
+                  "rows": [
+                    [
+                      "{@creature Kenji Sato|AHLS01|Kenji Sato}",
+                      15,
+                      52,
+                      "{@d20 +3}",
+                      12
+                    ],
+                    [
+                      "{@creature Spy|AHLS01|Spy 1}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Spy|AHLS01|Spy 2}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Scout|AHLS01|Scout 1}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Scout|AHLS01|Scout 2}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Nyx Drummer|AHLS01|Nyx}",
+                      12,
+                      27,
+                      "{@d20 +2}",
+                      "—"
+                    ]
+                  ]
+                },
+                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, surviving assassins flee. Only collect coins, equipment and remaining charges from enemies actually defeated or captured."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Creatures and recovered weapons",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Kenji Sato",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Kenji Sato",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Spy",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Spy",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Scout",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Scout",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Nyx Drummer",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Nyx Drummer",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                "PC use: one charge per shot. The spy’s extra Poison damage is an NPC attack feature. Recovered weapons use the listed properties.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Weapon",
+                    "Category",
+                    "Damage",
+                    "Properties / mastery"
+                  ],
+                  "rows": [
+                    [
+                      "{@item Electrosabre|AHLS01}",
+                      "Martial melee",
+                      "1d6 Lightning",
+                      "Finesse, Light / Nick"
+                    ],
+                    [
+                      "{@item Heavy Blaster|AHLS01}",
+                      "Martial ranged",
+                      "1d10 Force",
+                      "Ammunition (30/90), Loading / Vex"
+                    ],
+                    [
+                      "{@item Vibro Cutter|AHLS01}",
+                      "Martial melee",
+                      "1d6 Piercing",
+                      "Finesse, Light / Vex"
+                    ],
+                    [
+                      "{@item Light Blaster|AHLS01}",
+                      "Martial ranged",
+                      "1d6 Force",
+                      "Ammunition (30/120), Light, Loading / Vex"
+                    ],
+                    [
+                      "{@item Precision Laser Carbine|AHLS01}",
+                      "Martial ranged",
+                      "1d8 Radiant",
+                      "Ammunition (150/600), Heavy, Two-Handed / Slow"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6. A Private Reckoning",
+          "entries": [
+            "Ozamata’s wife arrives shortly after the fight. She learned he had sent killers and came to stop the attack.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "An erect, silver-haired elf in a dark military-cut coat surveys the damage. “I told my husband to leave Nyx alone. What happened?”"
+              ]
+            },
+            "Naomi Ku Murawa is an Astral Elf, Ozamata’s wife and business partner, and a former Imperial Elven Navy commander. She speaks quietly and expects to be heard. She values Nyx’s contacts and is furious that her husband ignored her. She does not recognize the crew. She invites them to the estate to tell Ozamata what happened; Nyx can join them or entrust them with her terms.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Ku_Murawa_Approved.jpg"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Ku Murawa",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "The Ku Murawa Estate",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Armed guards line the reception room, their weapons within easy reach. Two particularly imposing bodyguards stand beside Ozamata. More guards patrol the courtyard outside. A distinguished human man of about fifty rises from a low table. His dark hair is graying at the temples, and he wears round spectacles, a tailored dark coat and a burgundy waistcoat. He offers Naomi a cup of tea. “I had hoped to settle this before dinner.”",
+                    "She leaves the cup untouched. “You sent men to kill her after I told you to leave her alone.”"
+                  ]
+                },
+                "Ozamata Ku Murawa, a human merchant of Shou descent (a people from Kara-Tur), is one of Bral’s four Underbarons. He heads a prosperous trading house and the Shou thieves’ guild. He sits on the Council of Captains and controls the docks and much of the Low City. A stern and unforgiving man, he regrets his affair and fears losing Naomi, but regards Nyx’s actions as a challenge to his authority.",
+                "{@b Estate security.} Ozamata is heavily protected in his own estate. Make it apparent that the characters are vastly outnumbered. His guards intervene if violence breaks out."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Negotiating Peace",
+              "entries": [
+                "Ozamata’s rivals would welcome news that his killers failed. The crew witnessed the attack; their cooperation can turn a public humiliation into a settlement he can present as his own decision. Naomi wants the order withdrawn. Ozamata asks what the crew wants in exchange for ending the dispute.",
+                "Nyx refuses to pay for protection or surrender her independence. The crew might arrange for Ozamata to retain Nyx as a paid, independent information supplier or broker a truce witnessed by Naomi. He accepts a credible proposal that preserves his standing and guarantees Nyx’s safety. A disputed concession can require a {@dc 12} Charisma ({@skill Persuasion}) check. On a failed check, Ozamata refuses that concession or counters with a narrower one; the crew may offer different terms.",
+                "{@b Resolution.} If the crew brokers a settlement, Ozamata withdraws the order. Naomi holds him to the agreement and tells the crew:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“You could have made this very expensive for us. You didn’t. If you ever find yourselves on the wrong side of someone powerful, come see me.”"
+                  ]
+                },
+                "Her favor can secure a future Navy introduction. If the crew declines to visit the estate, Naomi can convey their terms to Ozamata herself. If no agreement is reached, Naomi offers Nyx temporary sanctuary and safe passage out of the agency; the order remains active. Nyx honors her bargain if the crew secured her safety, even temporarily. If Nyx died, Naomi permits recovery of the manuscript and orrery."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7. The Ancient Manuscript",
+          "entries": [
+            "If the crew has secured Nyx’s safety, even through temporary sanctuary, Nyx gives them the ancient manuscript, lends them her portable Wildspace Orrery and reimburses them 25 gp for their trouble. If Nyx has died, the manuscript and orrery recovered from her office are sufficient to decipher the inscription. The manuscript is a slender volume of yellowed parchment, bound in cracked leather with faded ink diagrams of concentric orbits. It explains how to read the inscriptions, but contains no destinations of its own. Each component bears the clue to the next; the Gyroscope supplies the first destination.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Ancient_Manuscript_Approved.jpg"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Ancient Manuscript",
+              "maxWidth": 540
+            },
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Wildspace_Orrery_Approved.jpg"
+              },
+              "width": 1254,
+              "height": 1254,
+              "title": "Wildspace Orrery",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Plotting the Course",
+              "entries": [
+                "The ancient manuscript explains the meaning of the Gyroscope’s inscriptions. With the manuscript and orrery in hand, any crew member can plot a course, assisted by the navigator or science officer if available. No ability check is required. If the Gyroscope is aboard the ship, they can examine it there.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "As the orrery’s tiny planets turn, a constellation of lights rises above its brass frame. The manuscript identifies the system as K-17. The projected chart resolves into the sixth planet and its second moon."
+                  ]
+                },
+                "{@b Destination.} K-17, sixth planet, second moon. The manuscript and orrery can be reused when the next Helm component is recovered."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Next Destination",
+              "entries": [
+                "Charts and a recent performer’s itinerary in Nyx’s office identify K-17's second moon of the sixth planet as a salvager colony. The itinerary records the following warning from one of her clients:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“They've been pulling wrecks apart for generations out there. One thing they told my people: never go down into the old cavern. Whatever's down there, they've spent two hundred years keeping it from coming back up.”"
+                  ]
+                },
+                "The Gyroscope will help locate the Aether Core when the crew draws near it. The colony is the setting of the next chapter. The next destination is encoded on the Aether Core, not in the manuscript."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Conclusion",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Back aboard the Dragonfly, the orrery casts a new constellation of lights across the chart table. Chris's chair is empty. Beyond the cavern mouth, Wildspace awaits."
+                  ]
+                },
+                "The characters advance to 4th level."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Player map",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_Player.jpg"
+              },
+              "width": 2208,
+              "height": 1728,
+              "title": "Map 1. Drummer’s Agency (player safe)",
+              "imageType": "mapPlayer"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "monster": [
+    {
+      "name": "Dax Sarr",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": {
+        "type": "humanoid",
+        "tags": [
+          "Astral Elf"
+        ]
+      },
+      "alignment": [
+        "N",
+        "E"
+      ],
+      "ac": [
+        18
+      ],
+      "hp": {
+        "average": 178,
+        "formula": "21d8 + 84"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 14,
+      "dex": 20,
+      "con": 18,
+      "int": 16,
+      "wis": 16,
+      "cha": 18,
+      "passive": 17,
+      "languages": [
+        "Common",
+        "Elvish"
+      ],
+      "cr": "10",
+      "save": {
+        "dex": "+9",
+        "con": "+8",
+        "wis": "+7"
+      },
+      "skill": {
+        "acrobatics": "+9",
+        "athletics": "+6",
+        "deception": "+8",
+        "perception": "+7"
+      },
+      "senses": [
+        "darkvision 60 ft."
+      ],
+      "trait": [
+        {
+          "name": "Fey Ancestry",
+          "entries": [
+            "Dax has Advantage on saving throws to avoid or end the {@condition charmed} condition, and magic can’t put him to sleep."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (2/Day)",
+          "entries": [
+            "If Dax fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Executioner’s Strike (1/Day)",
+          "entries": [
+            "When Dax hits a creature with his Vibrofoil on his first turn of combat, if that creature hasn’t taken a turn, it takes an extra 25 Piercing damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Dax makes three Vibrofoil attacks."
+          ]
+        },
+        {
+          "name": "Vibrofoil",
+          "entries": [
+            "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}14 ({@damage 2d8 + 5}) Piercing damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Starlight Step (3/Long Rest)",
+          "entries": [
+            "Dax teleports up to 30 feet to an unoccupied space he can see."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Parry",
+          "entries": [
+            "Trigger: Dax is hit by a melee attack while wielding his Vibrofoil. Response: He adds 3 to his AC against that attack, potentially causing it to miss."
+          ]
+        }
+      ],
+      "legendaryActions": 2,
+      "legendary": [
+        {
+          "name": "Duelist’s Strike",
+          "entries": [
+            "Dax makes one Vibrofoil attack. He can’t take this action again until the start of his next turn."
+          ]
+        },
+        {
+          "name": "Evasive Footwork",
+          "entries": [
+            "Dax moves up to half his Speed without provoking Opportunity Attacks."
+          ]
+        }
+      ],
+      "initiative": {
+        "proficiency": 1
+      }
+    },
+    {
+      "name": "Detention Guard",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        16
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 13,
+      "dex": 12,
+      "con": 12,
+      "int": 10,
+      "wis": 11,
+      "cha": 10,
+      "passive": 12,
+      "languages": [
+        "Common",
+        "Elvish"
+      ],
+      "cr": "1/8",
+      "skill": {
+        "perception": "+2"
+      },
+      "action": [
+        {
+          "name": "Spear",
+          "entries": [
+            "{@atk mw,rw} {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d6 + 1}) Piercing damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kenji Sato",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        15
+      ],
+      "hp": {
+        "average": 52,
+        "formula": "8d8 + 16"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 15,
+      "dex": 16,
+      "con": 14,
+      "int": 14,
+      "wis": 11,
+      "cha": 14,
+      "passive": 10,
+      "languages": [
+        "Common",
+        "Thieves’ Cant"
+      ],
+      "cr": "2",
+      "save": {
+        "str": "+4",
+        "dex": "+5",
+        "wis": "+2"
+      },
+      "skill": {
+        "athletics": "+4",
+        "deception": "+4"
+      },
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Two attacks with Electrosabre or Heavy Blaster, in any combination (one blaster shot per action)."
+          ]
+        },
+        {
+          "name": "Electrosabre",
+          "entries": [
+            "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) Lightning damage."
+          ]
+        },
+        {
+          "name": "Heavy Blaster",
+          "entries": [
+            "{@atk rw} {@hit 5} to hit, range 30/90 ft., one target. {@h}8 ({@damage 1d10 + 3}) Force damage."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Parry",
+          "entries": [
+            "Reaction to a melee hit while wielding the blade; +2 AC against the attack."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spy",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        12
+      ],
+      "hp": {
+        "average": 27,
+        "formula": "6d8"
+      },
+      "speed": {
+        "walk": 30,
+        "climb": 30
+      },
+      "str": 10,
+      "dex": 15,
+      "con": 10,
+      "int": 12,
+      "wis": 14,
+      "cha": 16,
+      "passive": 16,
+      "languages": [
+        "Common",
+        "Shou"
+      ],
+      "cr": "1",
+      "skill": {
+        "deception": "+5",
+        "insight": "+4",
+        "investigation": "+5",
+        "perception": "+6",
+        "sleight of hand": "+4",
+        "stealth": "+6"
+      },
+      "action": [
+        {
+          "name": "Vibro Cutter",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) Piercing damage plus 7 ({@damage 2d6}) Poison damage."
+          ]
+        },
+        {
+          "name": "Light Blaster",
+          "entries": [
+            "{@atk rw} {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) Force damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Cunning Action",
+          "entries": [
+            "Dash, Disengage, or Hide as a Bonus Action."
+          ]
+        }
+      ],
+      "initiative": {
+        "proficiency": 1
+      }
+    },
+    {
+      "name": "Scout",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        13
+      ],
+      "hp": {
+        "average": 16,
+        "formula": "3d8 + 3"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 11,
+      "dex": 14,
+      "con": 12,
+      "int": 11,
+      "wis": 13,
+      "cha": 11,
+      "passive": 15,
+      "languages": [
+        "Common",
+        "Shou"
+      ],
+      "cr": "1/2",
+      "skill": {
+        "nature": "+4",
+        "perception": "+5",
+        "stealth": "+6",
+        "survival": "+5"
+      },
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Two attacks using Vibro Cutter or Precision Laser Carbine."
+          ]
+        },
+        {
+          "name": "Vibro Cutter",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) Piercing damage."
+          ]
+        },
+        {
+          "name": "Precision Laser Carbine",
+          "entries": [
+            "{@atk rw} {@hit 4} to hit, range 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) Radiant damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nyx Drummer",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": {
+        "type": "ooze",
+        "tags": [
+          "Plasmoid"
+        ]
+      },
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        12
+      ],
+      "hp": {
+        "average": 27,
+        "formula": "6d8"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 10,
+      "dex": 14,
+      "con": 10,
+      "int": 10,
+      "wis": 14,
+      "cha": 10,
+      "passive": 12,
+      "languages": [
+        "Common"
+      ],
+      "cr": {
+        "cr": "0",
+        "xp": 0
+      },
+      "resist": [
+        "acid",
+        "poison"
+      ],
+      "senses": [
+        "darkvision 60 ft."
+      ],
+      "trait": [
+        {
+          "name": "Amorphous",
+          "entries": [
+            "Can pass through a 1-inch opening if wearing and carrying nothing."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Unarmed Strike",
+          "entries": [
+            "{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}1 Bludgeoning damage. Normally avoids fighting."
+          ]
+        }
+      ]
+    }
+  ],
+  "item": [
+    {
+      "name": "Vibrofoil",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d8",
+      "dmgType": "P",
+      "property": [
+        "F|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "A recovered Vibrofoil is a martial melee weapon dealing 1d8 Piercing damage, with Finesse and Vex. It weighs 2 lb. Dax’s attack includes his own mastery; Executioner’s Strike is his feature, not a weapon property."
+      ],
+      "weight": 2
+    },
+    {
+      "name": "Electrosabre",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "L",
+      "property": [
+        "F|XPHB",
+        "L|XPHB"
+      ],
+      "mastery": [
+        "Nick|XPHB"
+      ],
+      "entries": [
+        "A solid metal blade with an electrical enhancement."
+      ]
+    },
+    {
+      "name": "Heavy Blaster",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d10",
+      "dmgType": "O",
+      "property": [
+        "A|XPHB",
+        "LD|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "30/90"
+    },
+    {
+      "name": "Vibro Cutter",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "P",
+      "property": [
+        "F|XPHB",
+        "L|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "A solid metal blade with a technological enhancement. The spy’s Poison damage is not a weapon property."
+      ]
+    },
+    {
+      "name": "Light Blaster",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "O",
+      "property": [
+        "A|XPHB",
+        "L|XPHB",
+        "LD|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "30/120"
+    },
+    {
+      "name": "Precision Laser Carbine",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d8",
+      "dmgType": "R",
+      "property": [
+        "A|XPHB",
+        "H|XPHB",
+        "2H|XPHB"
+      ],
+      "mastery": [
+        "Slow|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "150/600"
+    }
+  ]
+}
