@@ -1,0 +1,3398 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TheGiddyLimit/5etools-utils/master/schema/brew-fast/homebrew.json",
+  "_meta": {
+    "sources": [
+      {
+        "json": "AHLS01",
+        "abbreviation": "AHL",
+        "full": "An Honest Living: The Price of a Secret",
+        "authors": [
+          "Offscreen Worlds"
+        ],
+        "version": "1.5",
+        "dateReleased": "2026-12-12"
+      },
+      {
+        "json": "AHLS02",
+        "abbreviation": "AHL2",
+        "full": "An Honest Living: Salvation",
+        "authors": [
+          "Offscreen Worlds"
+        ],
+        "version": "0.15",
+        "dateReleased": "2026-12-26"
+      }
+    ],
+    "edition": "one",
+    "dateAdded": 1797096000,
+    "dateLastModified": 1798302240
+  },
+  "adventure": [
+    {
+      "name": "An Honest Living: The Price of a Secret",
+      "id": "AHLS01",
+      "source": "AHLS01",
+      "group": "other",
+      "published": "2026-12-12",
+      "level": {
+        "start": 3,
+        "end": 4
+      },
+      "contents": [
+        {
+          "name": "Adventure Background"
+        },
+        {
+          "name": "Adventure Overview"
+        },
+        {
+          "name": "Preparing to Play",
+          "headers": [
+            "Private DM miniature pull",
+            "Crew character creation"
+          ]
+        },
+        {
+          "name": "1. A Familiar Berth",
+          "headers": [
+            "Life aboard the Dragonfly",
+            "The Gyroscope"
+          ]
+        },
+        {
+          "name": "2. Death at the Docks",
+          "headers": [
+            "Dax Sarr",
+            "Detention Guard",
+            "Running the scene",
+            "Recovered Vibrofoil"
+          ]
+        },
+        {
+          "name": "3. Clear the Berth",
+          "headers": [
+            "A Message from Nyx",
+            "The Concealed Berth",
+            "Through the Streets of Bral"
+          ]
+        },
+        {
+          "name": "4. Drummer's Agency",
+          "headers": [
+            "Nyx's Offer",
+            "About the Agency"
+          ]
+        },
+        {
+          "name": "5. The Assassination Attempt",
+          "headers": [
+            "Map 1. Drummer’s Agency",
+            "Initial deployment",
+            "N1. Reception.",
+            "N2. Rehearsal Hall.",
+            "N3. Private Office.",
+            "N4. Wardrobe and Prop Store.",
+            "Running the encounter",
+            "Tactics",
+            "Developments",
+            "Treasure",
+            "Combat tracker — five PCs",
+            "Creatures and recovered weapons",
+            "Kenji Sato",
+            "Spy",
+            "Scout",
+            "Nyx Drummer"
+          ]
+        },
+        {
+          "name": "6. A Private Reckoning",
+          "headers": [
+            "The Ku Murawa Estate",
+            "Negotiating Peace"
+          ]
+        },
+        {
+          "name": "7. The Ancient Manuscript",
+          "headers": [
+            "Plotting the Course",
+            "The Next Destination",
+            "Conclusion"
+          ]
+        },
+        {
+          "name": "Player map"
+        }
+      ],
+      "storyline": "An Honest Living"
+    },
+    {
+      "name": "An Honest Living: Salvation",
+      "id": "AHLS02",
+      "source": "AHLS02",
+      "group": "other",
+      "published": "2026-12-26",
+      "level": {
+        "start": 4,
+        "end": 5
+      },
+      "contents": [
+        {
+          "name": "An Honest Living",
+          "headers": [
+            "Chapter II: Salvation"
+          ]
+        },
+        {
+          "name": "Adventure overview",
+          "headers": [
+            "Background",
+            "The secret of Salvation",
+            "Running the chapter",
+            "Before the players arrive"
+          ]
+        },
+        {
+          "name": "1. Aboard the Dragonfly"
+        },
+        {
+          "name": "1.1. The captain's quarters",
+          "headers": [
+            "Read aloud when someone enters",
+            "Approaching the moon"
+          ]
+        },
+        {
+          "name": "1A. Chris Logan's belongings",
+          "headers": [
+            "Personal property",
+            "Papers belonging to the Dragonfly",
+            "Handout A: Chris's will"
+          ]
+        },
+        {
+          "name": "2. Welcome to Salvation",
+          "headers": [
+            "Read aloud on approach",
+            "The dock children",
+            "A custom of mourning",
+            "Finding a way through town"
+          ]
+        },
+        {
+          "name": "Town map: Salvation"
+        },
+        {
+          "name": "Market district: close view"
+        },
+        {
+          "name": "2A. The salvage market",
+          "headers": [
+            "A day's work",
+            "Speaking with the workers",
+            "Beyond the stalls"
+          ]
+        },
+        {
+          "name": "2B. Exploring Salvation",
+          "headers": [
+            "Places to visit",
+            "News and local reactions"
+          ]
+        },
+        {
+          "name": "2C. Gray Beyond Tavern",
+          "headers": [
+            "Read aloud on entering",
+            "At a nearby table",
+            "Moving on"
+          ]
+        },
+        {
+          "name": "3. Jenny's Scrap",
+          "headers": [
+            "Read aloud on approach"
+          ]
+        },
+        {
+          "name": "3A. Inside Jenny's shop",
+          "headers": [
+            "Read aloud when the crew enters",
+            "Read aloud when the Core is identified",
+            "What Jenny knows",
+            "Supplies and directions"
+          ]
+        },
+        {
+          "name": "3B. Edran Voss",
+          "headers": [
+            "An invitation"
+          ]
+        },
+        {
+          "name": "3C. The company's offer",
+          "headers": [
+            "What Voss wants",
+            "Voss's answers",
+            "Leaving the office"
+          ]
+        },
+        {
+          "name": "4. Sheriff",
+          "headers": [
+            "Read aloud on entering"
+          ]
+        },
+        {
+          "name": "4A. A private conversation",
+          "headers": [
+            "The key",
+            "A favor"
+          ]
+        },
+        {
+          "name": "4B. The resistance's plan",
+          "headers": [
+            "Why Voss won't stay dead",
+            "The resistance's plan",
+            "Departure for the Pit"
+          ]
+        },
+        {
+          "name": "5. The shipwreck graveyard",
+          "headers": [
+            "The checkpoint",
+            "Among the wrecks",
+            "The end of the track"
+          ]
+        },
+        {
+          "name": "5A. The Pit threshold",
+          "headers": [
+            "Examining the field",
+            "Choosing an approach"
+          ]
+        },
+        {
+          "name": "6A-2. Coordinate key"
+        },
+        {
+          "name": "6. The Pit: combat dashboard",
+          "headers": [
+            "Objective and setup",
+            "At the table",
+            "Critical decisions"
+          ]
+        },
+        {
+          "name": "6A. Illustrated DM mat guide"
+        },
+        {
+          "name": "6B. Locations in the Pit",
+          "headers": [
+            "Interacting with the terrain",
+            "Using the map"
+          ]
+        },
+        {
+          "name": "6C. Running the guardian",
+          "headers": [
+            "Each turn",
+            "Changes during the fight",
+            "Record the fight"
+          ]
+        },
+        {
+          "name": "6D. The Ancient Pit Bulette",
+          "headers": [
+            "Actions",
+            "Bonus action",
+            "Running the creature"
+          ]
+        },
+        {
+          "name": "6E. Releasing the Core",
+          "headers": [
+            "Extraction",
+            "Complications",
+            "Leaving the cavern"
+          ]
+        },
+        {
+          "name": "7A. The spirit jar",
+          "headers": [
+            "The hidden hatch",
+            "Inside the vault"
+          ]
+        },
+        {
+          "name": "7A-1. The reliquary",
+          "headers": [
+            "Read aloud on examining the dais",
+            "Taking or destroying the jar",
+            "Back to the surface"
+          ]
+        },
+        {
+          "name": "7B. Report to Sheriff",
+          "headers": [
+            "Resolve the situation"
+          ]
+        },
+        {
+          "name": "7C. The uprising",
+          "headers": [
+            "Read aloud if the crew follows to the market",
+            "Give the crew something to do"
+          ]
+        },
+        {
+          "name": "7C-1. The repair bay",
+          "headers": [
+            "Read aloud if approaching the repair bay",
+            "The confrontation"
+          ]
+        },
+        {
+          "name": "7D. A free Salvation",
+          "headers": [
+            "What changes",
+            "Leaving town"
+          ]
+        },
+        {
+          "name": "8. The next destination",
+          "headers": [
+            "The next component",
+            "Advancement",
+            "Session record",
+            "Credits and rules"
+          ]
+        },
+        {
+          "name": "6A-1. The Pit: player arena"
+        }
+      ],
+      "storyline": "An Honest Living"
+    }
+  ],
+  "adventureData": [
+    {
+      "id": "AHLS01",
+      "source": "AHLS01",
+      "data": [
+        {
+          "type": "section",
+          "name": "Adventure Background",
+          "entries": [
+            "The Dragonfly is an independent spelljamming freighter captained by Chris Logan. Its crew has brought the Astral Gyroscope, a mysterious object recovered from a remote asteroid, to the Rock of Bral for delivery to Captain Dax Sarr, who hired them for the job.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dragonfly_Docked_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Dragonfly Docked",
+              "maxWidth": 540
+            },
+            "The Gyroscope is part of the Helm of Authority, an ancient Astral Elf invention based on mind flayer technology. When assembled, the Helm can command spelljamming vessels within two miles. The Elven Navy dismantled it when the Beholder Sovereignty learned of its existence.",
+            "Captain Dax Sarr, an Astral Elf pirate and Logan's former mentor, seeks to restore the Helm. His crew murdered a high-ranking Imperial elven scientist studying the Gyroscope and framed the Dragonfly. Sarr kills Logan as part of the frame-up. Chris recognizes the object from Sarr's stories but knows nothing of the crime."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Adventure Overview",
+          "entries": [
+            "Sarr murders Chris at the docks. When the Elven Navy arrives to arrest the crew, they escape aboard their ship. An old friend of Chris, the information broker Nyx Drummer, offers them a manuscript that explains how to decipher the Helm components' inscriptions in exchange for protection from one of Bral’s four Underbarons, powerful leaders of its criminal underworld.",
+            "The characters confront the Underbaron's assassins and help settle the dispute behind the attack. Their reward is the means to locate the next component, the Aether Core. Recovering the Helm before Sarr does gives them both a way to thwart him and something of immense value to offer the Navy in exchange for their freedom."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Preparing to Play",
+          "entries": [
+            {
+              "type": "list",
+              "items": [
+                "Review the illustrations, Map 1 (18 × 14 squares, 5 feet per square), and creature statistics. Assign the five crew roles: first mate, engineer, medic, navigator and science officer. At least one spellcaster must be attuned to the helm. The first mate starts with one Sending Stone; Nyx has its mate. See Crew character creation below for starting gear and tool proficiencies.",
+                "Sarr knows the truth of the murder and the Helm; Keene knows the allegation but not the Helm. Nyx knows how to locate the next component; Naomi opposes the killing; Ozamata wants to protect his standing.",
+                "For five 3rd-level characters: prepare Nyx, Kenji Sato, two spies and two scouts. Pull all six miniatures below.",
+                "Allow about 3 hours. The opening betrayal is brief; the main combat is at Drummer’s Agency."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Private DM miniature pull",
+              "entries": [
+                "Only Drummer’s Agency needs the battle mat. Figures are closest available visual substitutes.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Figure",
+                    "Mini #",
+                    "Binder",
+                    "Square"
+                  ],
+                  "rows": [
+                    [
+                      "Nyx (translucent figure)",
+                      "#128",
+                      "16 Back, bottom right",
+                      "M3"
+                    ],
+                    [
+                      "Kenji Sato",
+                      "#69",
+                      "9 Back, top left",
+                      "I12"
+                    ],
+                    [
+                      "Spy 1",
+                      "#72",
+                      "9 Back, bottom right",
+                      "B1"
+                    ],
+                    [
+                      "Spy 2",
+                      "#74",
+                      "10 Front, top right",
+                      "C1"
+                    ],
+                    [
+                      "Scout 1",
+                      "#25",
+                      "4 Front, top left",
+                      "H13"
+                    ],
+                    [
+                      "Scout 2",
+                      "#36",
+                      "5 Front, bottom right",
+                      "K13"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Crew character creation",
+              "entries": [
+                "2024 D&D; all official options; fixed HP; standard starting equipment plus 500 gp; one Common or Uncommon magic item with DM approval",
+                "Granted at no cost, additional to starting equipment and gold. Tool proficiencies are campaign-specific grants. No role-based skill restrictions or recommendations.",
+                "At least one spellcaster able to attune to the ship’s spelljamming helm.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Position",
+                    "Equipment",
+                    "Tool proficiency"
+                  ],
+                  "rows": [
+                    [
+                      "First Mate",
+                      "Sending Stone",
+                      "None"
+                    ],
+                    [
+                      "Engineer",
+                      "Tinker's Tools, Smith's Tools",
+                      "Tinker's Tools, Smith's Tools"
+                    ],
+                    [
+                      "Medic",
+                      "Healer's Kit, Herbalism Kit",
+                      "Herbalism Kit"
+                    ],
+                    [
+                      "Navigator",
+                      "Navigator's Tools, Cartographer's Tools",
+                      "Navigator's Tools, Cartographer's Tools"
+                    ],
+                    [
+                      "Science Officer",
+                      "Magnifying Glass, Alchemist's Supplies, Book, Ink, Ink Pen",
+                      "Alchemist's Supplies"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "1. A Familiar Berth",
+          "entries": [
+            "The crew awaits Dax Sarr at Bral’s public docks. The ship’s helm is disconnected for routine maintenance. Chris Logan is a weathered Hadozee with a simian face, brown fur, gray chin and gliding membranes along his sides. He wears worn studded leather and a faded red scarf. Easygoing and loyal, Chris would rather lose a contract than leave someone stranded.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Chris_Logan_Approved.jpg"
+              },
+              "width": 1000,
+              "height": 1000,
+              "title": "Chris Logan",
+              "maxWidth": 540
+            },
+            "{@b The Dragonfly.} A weathered wooden freighter with folding insectlike wings, riveted metal reinforcement, a forward wheelhouse, cargo crane and retractable landing gear, the ship is also the crew’s home. Its compact interior houses a chart table, galley, bunks, cargo space and old performance trunks.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Beyond the open hatch, dockhands swing cargo between ships. A bell rings on the quay. At the chart table, Chris holds an intricate sphere of interlocking bronze rings. Golden constellations trace the deep-blue enamel of its outermost band, while unfamiliar symbols cover the smaller rings within. At its center, a faceted violet crystal hangs unsupported, glowing softly as the rings turn around it.",
+                "“Dax used to tell me stories about this thing. Never thought I'd actually be delivering it to him.”"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Life aboard the Dragonfly",
+              "entries": [
+                "The characters already know one another. Choose one or two of the memories below to establish their shared history. Keep introductions and the briefing brief so the betrayal occurs within the opening five minutes.",
+                "{@b First mate.} Chris backed the first mate's decision to rescue stranded travelers, even though it cost them a lucrative contract. He took responsibility when the customer demanded compensation.",
+                "{@b Engineer.} The engineer once repaired the ship using spare parts and kitchen utensils. Chris still complains about the loss of his favorite cooking pot.",
+                "{@b Medic.} Chris once concealed an injury for two days to avoid delaying a delivery. He has broken his promise not to do it again more than once.",
+                "{@b Navigator.} Chris has visited more ports than he can remember. He has never forgotten the people who helped him find his way home.",
+                "{@b Science officer.} At the science officer's urging, Chris once pursued an unusual object drifting in Wildspace. Fascinating but worthless, it became his most expensive paperweight.",
+                "{@b Entire crew.} Three days transporting exotic livestock ended so badly that no one may accept another such contract without unanimous approval."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Gyroscope",
+              "entries": [
+                "Chris explains that the sphere is part of a helm capable of commanding other ships. Until this job, he thought Dax’s stories were myths; rebuilding it makes him uneasy. Show the Gyroscope illustration. The navigator recognizes the notation but cannot interpret it without the manuscript. The rings quicken and point toward another Helm component when nearby.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Astral_Gyroscope_Approved.jpg"
+                  },
+                  "width": 1312,
+                  "height": 1199,
+                  "title": "Astral Gyroscope",
+                  "maxWidth": 540
+                },
+                "Dax calls to Chris from the quay. He leaves the Gyroscope aboard and goes down the gangplank."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2. Death at the Docks",
+          "entries": [
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "At the foot of the gangplank, Chris greets a tall elf in a black coat trimmed with gold. “Dax! Good to see you.” The elf grips him by the shoulder.",
+                "A blade flashes between them. Chris crumples onto the quay. The elf withdraws a narrow, vibrating sword and looks up at the Dragonfly.",
+                "“My men killed an Imperial scientist to get that sphere. The Navy thinks you did it. Give it to me, and I might let you live.”"
+              ]
+            },
+            "Captain Dax Sarr, a slender, silver-haired Astral Elf, took Chris in after his family was murdered. Cold and contemptuous, he expects the crew to surrender the Gyroscope to save their lives.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dax_Sarr_Approved.jpg"
+              },
+              "width": 1024,
+              "height": 1536,
+              "title": "Dax Sarr",
+              "maxWidth": 540
+            },
+            "Sarr kills Chris with Executioner's Strike. Chris is dead; any character examining him can determine this without a check. Sarr has expended his use of Executioner's Strike for the day. He will not help the crew clear their names.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "A shout rises beyond the freight stacks. An elf in naval uniform approaches with four armed sailors.",
+                "“Dragonfly! By order of the Imperial Elven Navy, you are under arrest for the murder of an Imperial scientist!”",
+                "A dock official in work clothes steps into her path. “Not on my quay without the prince's authority.”"
+              ]
+            },
+            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears. They know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. Begin normal play after the interruption. The cargo lane turns out of sight 25 feet from Sarr. Use the {@creature Detention Guard|AHLS01} stat block for the sailors. Keene directs them; if she joins combat, use the same statistics for her. Dax’s statistics also follow. Sarr seeks escape rather than a fight.",
+            {
+              "type": "entries",
+              "name": "Dax Sarr",
+              "entries": [
+                {
+                  "type": "statblock",
+                  "prop": "monster",
+                  "name": "Dax Sarr",
+                  "source": "AHLS01"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Detention Guard",
+              "entries": [
+                {
+                  "type": "statblock",
+                  "prop": "monster",
+                  "name": "Detention Guard",
+                  "source": "AHLS01"
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the scene",
+              "entries": [
+                "After the betrayal and the Navy’s interruption, ask the crew how they respond. See Clear the Berth for the escape procedure."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Recovered Vibrofoil",
+              "entries": [
+                "A recovered Vibrofoil is a martial melee weapon dealing 1d8 Piercing damage, with Finesse and Vex. It weighs 2 lb. Dax’s attack includes his own mastery; Executioner’s Strike is his feature, not a weapon property.",
+                "{@item Vibrofoil|AHLS01}"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3. Clear the Berth",
+          "entries": [
+            "{@b Aboard the Dragonfly.} The gangplank is 20 feet long. Its upper end opens onto the cargo deck beside crates (Half Cover). The helm is 15 feet from the upper end; two mooring lines can be released from the deck, one at the bow and one at the stern, 30 feet apart. Chris lies at the foot of the plank. Keene and four sailors start 30 feet from its lower end.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dragonfly_In_Flight_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Dragonfly In Flight",
+              "maxWidth": 540
+            },
+            "{@b Escape procedure.} When the dock official intervenes, ask where each character is and what they do. Resolve in 6-second rounds, rolling Initiative if fighting begins. Reconnecting the helm takes one action and a {@dc 12} Intelligence check using Tinker's Tools (a spare set is at the helm). On a failure the repair still succeeds, but Keene orders the first sailor forward immediately (see Time pressure). Releasing each mooring line takes one action within reach; any character can do it. Once the helm is connected and both lines released, the attuned operator at the helm can depart as an action. Other characters can hold the plank, help, or improvise.",
+            "{@b Time pressure.} Keene finishes arguing at the end of round 1. Before combat begins, the first sailor boards at the end of round 2 (or at the end of a round in which the repair fails, if earlier). One more of the four sailors boards at the end of each subsequent round while the ship remains. In combat, sailors act on their Initiative instead, using Dash if needed; do not duplicate their movement or add sailors. They seek arrest, not execution. Chris weighs 140 pounds including his gear. A creature adjacent to him can pick him up as an action if it can carry that weight. Use normal carrying and movement rules. Resolve any sailors still aboard after departure normally.",
+            {
+              "type": "entries",
+              "name": "A Message from Nyx",
+              "entries": [
+                "When the Dragonfly clears the berth, read the following to the first mate:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "You hear an unfamiliar woman's voice in your mind. “Chris, it's Nyx. I'm in trouble. I have the manuscript. Use the private berth at Bral's tail. Bring your crew to my office.”"
+                  ]
+                },
+                "The first mate can reply through the Sending Stone. Chris has used the berth before, and it is marked on the Dragonfly's charts, though the crew has never met Nyx."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Concealed Berth",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "At Bral's trailing edge, a dark fissure opens between two buttresses of rock. Inside, a chain lantern casts amber light across a weathered timber landing, iron mooring rings, and a rust-streaked cargo winch. The air smells of old rope and oil. The stars narrow to a sliver behind you, and a stone passage climbs from the landing into the city."
+                  ]
+                },
+                "The cavern is a privately controlled smuggler's berth to which Nyx has access. The crew can secure the ship here and follow the passage on foot into the Middle City, away from the public docks. If the crew recovered Chris’s body, allow a brief farewell here or aboard the ship before departure from Bral. Otherwise, the crew can remember him in their own way."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Through the Streets of Bral",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "You step into a city built on the back of an asteroid. Ships float beyond the rooftops. A crowded market street smells of roasted spices and hot metal. Beyond the stalls, the waters of Lake Bral lie beneath the walls of Starhaven."
+                  ]
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Rock_of_Bral_Approved.jpg"
+                  },
+                  "width": 1672,
+                  "height": 941,
+                  "title": "Rock of Bral",
+                  "maxWidth": 540
+                },
+                "Bral is ruled by Prince Andru, not the Imperial Elven Navy. Nyx’s agency is on a side street off the Great Market in the Middle City; any performer or merchant can direct the crew there. Sailors trading gossip have heard that an elven officer is looking for the Dragonfly, but no descriptions of its crew have reached them. If the crew needs ordinary provisions, use standard equipment prices; otherwise proceed to the agency."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "4. Drummer's Agency",
+          "entries": [
+            "Nyx has canceled the day's appointments and dismissed her employees. She stayed to meet Chris. When the characters arrive, read:",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The reception area is empty. A translucent jade figure in a tailored plum jacket with gold trim, her fluid hairlike tendrils shifting slightly as she moves, appears in the doorway to the rehearsal hall.",
+                "“Nyx Drummer. You're from the Dragonfly?”"
+              ]
+            },
+            "Nyx is a Plasmoid, an amorphous being who adopts a humanoid shape. She managed the Logan family's traveling performers and remained close to Chris after his family's murder. She is a shrewd, composed broker who remembers names, settles her debts and rarely gives anything away for free. Chris was an exception. His death visibly shakes her. If she has not heard the news through the Sending Stone, she asks where Chris is. Once she learns of his death, she offers her condolences and asks what happened at the docks.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Nyx_Drummer_Approved.jpg"
+              },
+              "width": 1199,
+              "height": 1312,
+              "title": "Nyx Drummer",
+              "maxWidth": 540
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "“I've known Chris since he was a little boy. I knew his parents. I'm so sorry.”"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Nyx's Offer",
+              "entries": [
+                "Nyx invites the crew into the rehearsal hall (N2). She trades information for a living; her performing clients are also her network of contacts. In conversation she explains the following:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Chris told her about the Helm, and she recently bought an ancient manuscript explaining its inscriptions. She also has a handheld Wildspace Orrery, a brass clockwork instrument with miniature celestial bodies, deep-blue enamel and violet gemstone accents that projects moving points of light representing celestial bodies. Its chart dial can display distant systems from her collected charts.",
+                    "Ozamata Ku Murawa, a wealthy human merchant of Shou descent and one of Bral’s four Underbarons, who controls much of the Low City's criminal trade, wants her dead. She sold evidence of his affair to his wife.",
+                    "His wife opposes the killing, but Ozamata issued the order anyway. Nyx knows Naomi intends to intervene, though she does not know when. Hiding or defeating one group of hired killers won't end the threat. Nyx needs him to withdraw the order.",
+                    "In return for the crew’s help, Nyx offers the manuscript and the use of her orrery."
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“The Navy thinks you killed one of its own. Bring them something they’ve spent centuries keeping out of the wrong hands, and they might be willing to listen. Just make sure you get to it before Dax does.”"
+                  ]
+                },
+                "Nyx is willing to negotiate, but her priority is ending the threat. She steps into her private office to fetch the manuscript. The assassins arrive during the meeting (section 5)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "About the Agency",
+              "entries": [
+                "The agency is a working spaceport establishment with riveted metal framing, worn floors and recessed arcane lights. Its street entrance is at the south end of the building; a loading door opens onto a northern alley. See Map 1 for the layout. The staff have gone home, leaving Nyx and the characters as its only occupants."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "5. The Assassination Attempt",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Map 1. Drummer’s Agency",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_DM.jpg"
+                  },
+                  "width": 2304,
+                  "height": 1824,
+                  "title": "Map 1. Drummer’s Agency (DM only)",
+                  "imageType": "map"
+                },
+                "North at top; 18 × 14 squares, 5 feet per square. Cream = open; cyan = closed; red = locked.",
+                {
+                  "type": "entries",
+                  "name": "Initial deployment",
+                  "entries": [
+                    {
+                      "type": "table",
+                      "colLabels": [
+                        "Creature",
+                        "Mini #",
+                        "Square"
+                      ],
+                      "rows": [
+                        [
+                          "Nyx (translucent figure)",
+                          "#128",
+                          "M3"
+                        ],
+                        [
+                          "Kenji Sato",
+                          "#69",
+                          "I12"
+                        ],
+                        [
+                          "Spy 1",
+                          "#72",
+                          "B1"
+                        ],
+                        [
+                          "Spy 2",
+                          "#74",
+                          "C1"
+                        ],
+                        [
+                          "Scout 1",
+                          "#25",
+                          "H13"
+                        ],
+                        [
+                          "Scout 2",
+                          "#36",
+                          "K13"
+                        ]
+                      ]
+                    },
+                    "Place characters where they ended the conversation; honor precautions and adjust positions as needed."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N1. Reception.",
+                  "entries": [
+                    "A booking counter, waiting benches and notices advertising upcoming performances fill this room. The counter and benches provide Half Cover when they obstruct attacks."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N2. Rehearsal Hall.",
+                  "entries": [
+                    "A raised wooden stage, rehearsal table and crates of scenery occupy the hall. The table and crates can provide Half Cover. The rope at J3 raises or lowers the opaque curtain across row 3’s north edge as an action. The curtain starts raised; the backdrop is decorative. A seam along the hollow stage allows Nyx to slip underneath it using Amorphous, gaining Total Cover, if she first leaves all clothing and equipment behind."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N3. Private Office.",
+                  "entries": [
+                    "A writing desk and shelves of contracts furnish Nyx's office. The manuscript and Wildspace Orrery are here. Both doors lock from inside. As an action, a creature can force a locked door with a successful {@dc 13} Strength ({@skill Athletics}) check. The desk can provide Half Cover."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "N4. Wardrobe and Prop Store.",
+                  "entries": [
+                    "Costume racks and theatrical props fill this room. Doors lead to the reception, rehearsal hall and office."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the encounter",
+              "entries": [
+                "If the exterior entrances are unsecured, read the following. Otherwise, describe the attackers approaching or attempting entry, as appropriate.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The street entrance bursts open. Armed figures step into the reception area. From the loading entrance comes the scrape of boots. The man at their head sees you through the hall doorway.",
+                    "“She has company. Keep them busy.”"
+                  ]
+                },
+                "Kenji Sato, a lean human with cropped black hair and a dark armored coat, leads the attack. He is a lieutenant in Ozamata's organization. He is a disciplined enforcer accustomed to his employer's orders being obeyed. He expects an unprotected broker, not a crew of armed adventurers.",
+                "Use {@creature Kenji Sato|AHLS01}, two {@creature Spy|AHLS01|spies} and two {@creature Scout|AHLS01|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. See Initial deployment above for their starting squares and Creatures and recovered weapons below for their statistics. Nyx starts at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked. Place the characters where they ended the conversation.",
+                "{@b Precautions.} Characters watching an entrance notice approaching attackers unless the attackers’ Dexterity ({@skill Stealth}) checks (spy and scout: {@d20 +6}; Sato: {@d20 +3}) beat the watchers’ Passive Perception. Roll Initiative when hostilities begin; surprised creatures have Disadvantage on Initiative. If an exterior door was secured, an attacker must use an action and succeed on a {@dc 13} Strength ({@skill Athletics}) check to force it (Sato: {@d20 +4}; spy: {@d20 +0}; scout: {@d20 +0}). Honor barricades and other preparations; adjust starting positions as needed.",
+                {
+                  "type": "entries",
+                  "name": "Tactics",
+                  "entries": [
+                    "{@b Sato and scouts.} Fight from reception, closing only when movement permits. Sato can fire his blaster once per Action; his other attack requires melee reach.",
+                    "{@b Spies.} Approach Nyx through the hall or wardrobe. Use Cunning Action to Dash or Disengage. Forcing a locked door takes an action; it remains open.",
+                    "{@b Nyx.} Dodge in her office. When threatened, if the hall route is clear, move toward the stage seam (N2). Unlock and open her hall door as an action if needed; otherwise Dash or Disengage as appropriate. She uses an action to remove her clothing and gear, then moves through the seam using Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
+                    "{@b Retreat.} When Sato falls or the attempt is hopeless, the assassins flee through the nearest accessible exterior door. They do not attack fallen defenders."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Developments",
+                  "entries": [
+                    "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). If Nyx reaches 0 Hit Points, she makes death saves. If the crew evacuates her, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the crew is defeated, the killers pursue Nyx and leave when she dies or escapes. Resolve dying characters normally."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Treasure",
+                  "entries": [
+                    "Sato carries 25 gp, each spy 10 gp and each scout 5 gp. The characters can recover the weapons and unused charges carried by defeated or captured enemies. The electrosabre and vibro cutters are solid metal blades with technological enhancements.",
+                    {
+                      "type": "table",
+                      "colLabels": [
+                        "Creature",
+                        "Recoverable equipment",
+                        "Charges*"
+                      ],
+                      "rows": [
+                        [
+                          "Sato",
+                          "{@item Electrosabre|AHLS01}; {@item Heavy Blaster|AHLS01}",
+                          "12"
+                        ],
+                        [
+                          "Each spy",
+                          "{@item Vibro Cutter|AHLS01}; {@item Light Blaster|AHLS01}",
+                          "8"
+                        ],
+                        [
+                          "Each scout",
+                          "{@item Vibro Cutter|AHLS01}; {@item Precision Laser Carbine|AHLS01}",
+                          "12"
+                        ]
+                      ]
+                    },
+                    "Subtract charges spent."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Combat tracker — five PCs",
+              "entries": [
+                "Roll Initiative for the five characters and all six NPCs. Track individual HP and charges; Nyx is a noncombatant. Use the linked profiles for attacks, saves and traits.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "NPC",
+                    "AC",
+                    "HP",
+                    "Initiative",
+                    "Charges"
+                  ],
+                  "rows": [
+                    [
+                      "{@creature Kenji Sato|AHLS01|Kenji Sato}",
+                      15,
+                      52,
+                      "{@d20 +3}",
+                      12
+                    ],
+                    [
+                      "{@creature Spy|AHLS01|Spy 1}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Spy|AHLS01|Spy 2}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Scout|AHLS01|Scout 1}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Scout|AHLS01|Scout 2}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Nyx Drummer|AHLS01|Nyx}",
+                      12,
+                      27,
+                      "{@d20 +2}",
+                      "—"
+                    ]
+                  ]
+                },
+                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, surviving assassins flee. Only collect coins, equipment and remaining charges from enemies actually defeated or captured."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Creatures and recovered weapons",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Kenji Sato",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Kenji Sato",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Spy",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Spy",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Scout",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Scout",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Nyx Drummer",
+                  "entries": [
+                    {
+                      "type": "statblock",
+                      "prop": "monster",
+                      "name": "Nyx Drummer",
+                      "source": "AHLS01"
+                    }
+                  ]
+                },
+                "PC use: one charge per shot. The spy’s extra Poison damage is an NPC attack feature. Recovered weapons use the listed properties.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Weapon",
+                    "Category",
+                    "Damage",
+                    "Properties / mastery"
+                  ],
+                  "rows": [
+                    [
+                      "{@item Electrosabre|AHLS01}",
+                      "Martial melee",
+                      "1d6 Lightning",
+                      "Finesse, Light / Nick"
+                    ],
+                    [
+                      "{@item Heavy Blaster|AHLS01}",
+                      "Martial ranged",
+                      "1d10 Force",
+                      "Ammunition (30/90), Loading / Vex"
+                    ],
+                    [
+                      "{@item Vibro Cutter|AHLS01}",
+                      "Martial melee",
+                      "1d6 Piercing",
+                      "Finesse, Light / Vex"
+                    ],
+                    [
+                      "{@item Light Blaster|AHLS01}",
+                      "Martial ranged",
+                      "1d6 Force",
+                      "Ammunition (30/120), Light, Loading / Vex"
+                    ],
+                    [
+                      "{@item Precision Laser Carbine|AHLS01}",
+                      "Martial ranged",
+                      "1d8 Radiant",
+                      "Ammunition (150/600), Heavy, Two-Handed / Slow"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6. A Private Reckoning",
+          "entries": [
+            "Ozamata’s wife arrives shortly after the fight. She learned he had sent killers and came to stop the attack.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "An erect, silver-haired elf in a dark military-cut coat surveys the damage. “I told my husband to leave Nyx alone. What happened?”"
+              ]
+            },
+            "Naomi Ku Murawa is an Astral Elf, Ozamata’s wife and business partner, and a former Imperial Elven Navy commander. She speaks quietly and expects to be heard. She values Nyx’s contacts and is furious that her husband ignored her. She does not recognize the crew. She invites them to the estate to tell Ozamata what happened; Nyx can join them or entrust them with her terms.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Ku_Murawa_Approved.jpg"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Ku Murawa",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "The Ku Murawa Estate",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Armed guards line the reception room, their weapons within easy reach. Two particularly imposing bodyguards stand beside Ozamata. More guards patrol the courtyard outside. A distinguished human man of about fifty rises from a low table. His dark hair is graying at the temples, and he wears round spectacles, a tailored dark coat and a burgundy waistcoat. He offers Naomi a cup of tea. “I had hoped to settle this before dinner.”",
+                    "She leaves the cup untouched. “You sent men to kill her after I told you to leave her alone.”"
+                  ]
+                },
+                "Ozamata Ku Murawa, a human merchant of Shou descent (a people from Kara-Tur), is one of Bral’s four Underbarons. He heads a prosperous trading house and the Shou thieves’ guild. He sits on the Council of Captains and controls the docks and much of the Low City. A stern and unforgiving man, he regrets his affair and fears losing Naomi, but regards Nyx’s actions as a challenge to his authority.",
+                "{@b Estate security.} Ozamata is heavily protected in his own estate. Make it apparent that the characters are vastly outnumbered. His guards intervene if violence breaks out."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Negotiating Peace",
+              "entries": [
+                "Ozamata’s rivals would welcome news that his killers failed. The crew witnessed the attack; their cooperation can turn a public humiliation into a settlement he can present as his own decision. Naomi wants the order withdrawn. Ozamata asks what the crew wants in exchange for ending the dispute.",
+                "Nyx refuses to pay for protection or surrender her independence. The crew might arrange for Ozamata to retain Nyx as a paid, independent information supplier or broker a truce witnessed by Naomi. He accepts a credible proposal that preserves his standing and guarantees Nyx’s safety. A disputed concession can require a {@dc 12} Charisma ({@skill Persuasion}) check. On a failed check, Ozamata refuses that concession or counters with a narrower one; the crew may offer different terms.",
+                "{@b Resolution.} If the crew brokers a settlement, Ozamata withdraws the order. Naomi holds him to the agreement and tells the crew:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“You could have made this very expensive for us. You didn’t. If you ever find yourselves on the wrong side of someone powerful, come see me.”"
+                  ]
+                },
+                "Her favor can secure a future Navy introduction. If the crew declines to visit the estate, Naomi can convey their terms to Ozamata herself. If no agreement is reached, Naomi offers Nyx temporary sanctuary and safe passage out of the agency; the order remains active. Nyx honors her bargain if the crew secured her safety, even temporarily. If Nyx died, Naomi permits recovery of the manuscript and orrery."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7. The Ancient Manuscript",
+          "entries": [
+            "If the crew has secured Nyx’s safety, even through temporary sanctuary, Nyx gives them the ancient manuscript, lends them her portable Wildspace Orrery and reimburses them 25 gp for their trouble. If Nyx has died, the manuscript and orrery recovered from her office are sufficient to decipher the inscription. The manuscript is a slender volume of yellowed parchment, bound in cracked leather with faded ink diagrams of concentric orbits. It explains how to read the inscriptions, but contains no destinations of its own. Each component bears the clue to the next; the Gyroscope supplies the first destination.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Ancient_Manuscript_Approved.jpg"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Ancient Manuscript",
+              "maxWidth": 540
+            },
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Wildspace_Orrery_Approved.jpg"
+              },
+              "width": 1254,
+              "height": 1254,
+              "title": "Wildspace Orrery",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Plotting the Course",
+              "entries": [
+                "The ancient manuscript explains the meaning of the Gyroscope’s inscriptions. With the manuscript and orrery in hand, any crew member can plot a course, assisted by the navigator or science officer if available. No ability check is required. If the Gyroscope is aboard the ship, they can examine it there.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "As the orrery’s tiny planets turn, a constellation of lights rises above its brass frame. The manuscript identifies the system as K-17. The projected chart resolves into the sixth planet and its second moon."
+                  ]
+                },
+                "{@b Destination.} K-17, sixth planet, second moon. The manuscript and orrery can be reused when the next Helm component is recovered."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The Next Destination",
+              "entries": [
+                "Charts and a recent performer’s itinerary in Nyx’s office identify K-17's second moon of the sixth planet as a salvager colony. The itinerary records the following warning from one of her clients:",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“They've been pulling wrecks apart for generations out there. One thing they told my people: never go down into the old cavern. Whatever's down there, they've spent two hundred years keeping it from coming back up.”"
+                  ]
+                },
+                "The Gyroscope will help locate the Aether Core when the crew draws near it. The colony is the setting of the next chapter. The next destination is encoded on the Aether Core, not in the manuscript."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Conclusion",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Back aboard the Dragonfly, the orrery casts a new constellation of lights across the chart table. Chris's chair is empty. Beyond the cavern mouth, Wildspace awaits."
+                  ]
+                },
+                "The characters advance to 4th level."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Player map",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_Player.jpg"
+              },
+              "width": 2208,
+              "height": 1728,
+              "title": "Map 1. Drummer’s Agency (player safe)",
+              "imageType": "mapPlayer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AHLS02",
+      "source": "AHLS02",
+      "data": [
+        {
+          "type": "section",
+          "name": "An Honest Living",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Chapter II: Salvation",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Arrival.png"
+                  },
+                  "width": 1672,
+                  "height": 941,
+                  "title": "Salvation Arrival",
+                  "maxWidth": 540
+                },
+                "{@b DUNGEON MASTER EDITION • SPELLJAMMER • LEVEL 4}",
+                "A salvage town. A tyrant who cannot die. A guardian that must never escape."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Adventure overview",
+          "entries": [
+            "{@b For five 4th-level characters • 3–4 hours • 2024 rules}",
+            "Salvation is a shipwreck settlement on the second moon of K-17's sixth planet. Its people live by salvaging ruined spelljammers, but a single man controls their livelihood. The characters' search for an artifact brings them into a struggle that began generations ago.",
+            {
+              "type": "entries",
+              "name": "Background",
+              "entries": [
+                "On the Rock of Bral, the pirate Dax Sarr murdered Captain Chris Logan and framed the Dragonfly's crew for the death of an Imperial scientist. Sarr seeks the Helm of Authority, which can command other spelljamming vessels within two miles. The crew has the Astral Gyroscope. Nyx Drummer's manuscript and the Wildspace Orrery deciphered its inscription, pointing to this moon. The orrery plots a route; it does not reveal the Aether Core's hiding place. The crew seeks the remaining components to deny Sarr the Helm and gain leverage to clear their names."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The secret of Salvation",
+              "entries": [
+                "Two centuries ago, a wizard named Edran Voss used the Aether Core to imprison a rampaging ancient bulette in the Pit. Grateful salvagers made him wealthy. Over time he acquired the docks, warehouses, supply stores and export contracts. He became a lich to retain his power. His spirit jar lies in a hidden chamber behind an old vessel in the restricted salvage grounds.",
+                "The settlement has killed Voss's body before, only to see him return. Sheriff, a warforged lawman who leads the resistance, has traced Voss to the concealed hatch and has stolen the key to the Core's mounting collar. His people can destroy the lich with their concealed antimagic ward, but need the jar destroyed to make his death permanent."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the chapter",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Aboard (1):} Chris's cabin, his will and the question of command.",
+                    "{@b Salvation (2–3):} Land, meet the dock children, witness life under Voss and locate the Core through Jenny or local inquiries.",
+                    "{@b The bargain (4–4B):} Sheriff offers the key and tells the crew about the jar. Voss's audience is optional (3B–3C).",
+                    "{@b The Pit (5–6):} Reach the cavern, defeat or secure the guardian and extract the Core. The concealed vault is accessible outside the sphere (7A).",
+                    "{@b Resolution (7B–8):} Report to Sheriff; the locals act if they can. Decode the next route. Advance to level 5 if the Core is recovered and the guardian's threat resolved."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the players arrive",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24), DM mat (48 × 36), coordinate key. Keep the vault concealed.",
+                    "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core; jar and vault only on discovery.",
+                    "{@b Handout A:} Chris's will; keep it separate until the crew finds the envelope.",
+                    "{@b Creature references:} Ancient Pit Bulette (6D); 2025 Lich and Guard if the party attacks Voss."
+                  ]
+                },
+                "{@b Pacing.} Plan roughly four hours: about an hour in town, 60–75 minutes for mobile guardian combat, plus the ship, approach, vault and resolution. Omit the optional audience or extra yard obstacle if short on time."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "1. Aboard the Dragonfly",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Dragonfly_In_Flight_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Dragonfly In Flight Approved",
+              "maxWidth": 540
+            },
+            "The Dragonfly has escaped Bral, leaving Chris's body and everything he carried behind. The crew is still wanted there. The first mate is in command until the crew chooses a new captain.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The Dragonfly creaks softly as she sails through Wildspace. At the chart table the orrery marks a course toward the second moon of K-17's sixth planet. The coordinates you deciphered on Bral point to that moon. Somewhere there is the Aether Core, the next component of the Helm of Authority. The captain's chair is empty."
+              ]
+            },
+            "The ship's ownership papers are still in Chris's quarters. When someone needs them or asks about his things, take the crew below; the choice of captain is theirs. They can postpone the decision and visit the cabin later (1.1). If no one wishes to search the cabin, continue to the arrival in area 2."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "1.1. The captain's quarters",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Chris_Cabin.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Chris Cabin",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud when someone enters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A faded portrait of Chris and his family rests on the writing desk beside a journal and a bundle of letters. A worn performance trunk sits at the foot of his bunk, with a lyre propped against it. On the desk lies an envelope addressed to the crew of the Dragonfly."
+                  ]
+                }
+              ]
+            },
+            "Chris was born aboard this vessel to traveling performers. He inherited the Dragonfly when his family died, at seventeen. His belongings date from those years and the voyages since.",
+            "{@b The letter.} Opening the envelope reveals Chris's last will and testament. Give the players Handout A, or read the text in area 1A. They may open and read it privately or take it to the other crew members.",
+            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See area 1A for the full inventory. His carried equipment remains on Bral.",
+            {
+              "type": "entries",
+              "name": "Approaching the moon",
+              "entries": [
+                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at area 2 when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "1A. Chris Logan's belongings",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Personal property",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Family portrait:} Chris and his family in their days as traveling performers.",
+                    "{@b Handwritten songbook:} His own compositions and songs collected throughout Wildspace.",
+                    "{@b Personal journal:} His voyages and experiences.",
+                    "{@b Spare clothing:} Four everyday outfits and one formal outfit.",
+                    "{@b Performance trunk:} Costumes, props and family memorabilia.",
+                    "{@b Deck of cards:} Worn from years of use.",
+                    "{@b Bottle of liquor:} A good bottle, unopened.",
+                    "{@b Correspondence:} Letters accumulated during his voyages.",
+                    "{@b Souvenir box:} Small keepsakes from earlier ports.",
+                    "{@b Family lyre:} A spare instrument, distinct from the lute he carried on Bral.",
+                    "{@b Personal savings:} A pouch containing 50 gp.",
+                    "{@b Last will and testament:} The signed letter on his writing desk."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Papers belonging to the Dragonfly",
+              "entries": [
+                "The original ownership and registration papers are in Chris's name. The desk holds the ship's logbook, freight ledger, navigational charts and maintenance records. The ledger lists the crew's existing funds, cargo contracts, payments and expenses. The log records past voyages; the charts record known routes; the maintenance records show completed and outstanding work. These records stay with the ship."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Handout A: Chris's will",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Read aloud when the envelope is opened",
+                  "entries": [
+                    {
+                      "type": "insetReadaloud",
+                      "entries": [
+                        "“To the crew of the Dragonfly,",
+                        "This ship has been my home since the day I was born. If I don't make it back, she's yours, all of you. I trust you to decide who will lead her crew. Everything I left aboard is yours as well. If something reminds you of me, keep it.",
+                        "Take care of her. Take care of each other. Keep flying.",
+                        "Chris”"
+                      ]
+                    }
+                  ]
+                },
+                "The letter passes the Dragonfly to the crew collectively, who choose their captain. It is not a pardon for the charges on Bral. Any belongings the crew does not take remain aboard. Handout A is also provided separately for the players."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2. Welcome to Salvation",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Dock_Children.png"
+              },
+              "width": 1672,
+              "height": 941,
+              "title": "Salvation Dock Children",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud on approach",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Broken ships lie across the moon's dusty plain. As you descend, the wreckage gives way to a town of inhabited hulls, their little windows glowing amber. Narrow lanes run between homes and courtyards; beyond them a bustling landing field opens beside a market. A sign over the berths reads SALVATION — SALVAGE, SUPPLIES, REPAIRS. A dock worker waves you toward an empty berth."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The dock children",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A child with four arms catches the docking rope with two and waves a tin of polish with the others. “Shine your ship, Captain? Best shine on this rock.” Behind the child, workers cut plates from a shattered vessel. The air smells of hot metal, oil and fresh bread."
+                  ]
+                },
+                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager (area 3).",
+                "The child leads willing visitors through the market (2A). If the crew prefers to find Jenny on their own, the child points across the stalls to her crooked shop sign."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A custom of mourning",
+              "entries": [
+                "If Chris's death comes up at the landing field, a nearby salvager steps forward and sets five gold pieces on the clerk's counter. “I'm sorry to hear that. We'll cover your berth. I'll have supper brought out to the ship tonight and send someone to look her over. That's what we do here when a crew loses one of its own.”",
+                "Workers provide supper and minor repairs without charge. If docking is already paid, the salvager gives the crew 5 gp instead."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Finding a way through town",
+              "entries": [
+                "Show the Town Map. The main road runs inland from the landing field into the market (8), with the Gray Beyond Tavern (3) and repair bay (4) by the berths. Homes fill the lanes behind the shops. Jenny's shop (12) lies across the square, past the stalls; Sheriff’s office stands north of the square and the company offices stand on its south side. The yard road forks downhill past the old hoists. Ask the clerk about old wrecks and he directs the crew to Jenny or the company offices (2B)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Town map: Salvation",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Full_Settlement.png"
+              },
+              "width": 1600,
+              "height": 1556,
+              "title": "Salvation town map — player-safe",
+              "maxWidth": 540
+            },
+            "The residential lanes and family courts surround the public market. Workers' bunkhouses occupy the southwest edge of the landing field. The public yard road runs past the hoists, bell and checkpoint toward the Pit (17). No tactical scale is implied."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Market district: close view",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Market_District.png"
+              },
+              "width": 1600,
+              "height": 1470,
+              "title": "Market district — player-safe",
+              "maxWidth": 540
+            },
+            "Follow the route from the landing field (1) past the company buying counter (5) and independent bread stall (6), through the market square (8), to Jenny's shop (12). Sheriff's office (9) is on the north side and the company offices (11) on the south side."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2A. The salvage market",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Market_Street.png"
+              },
+              "width": 1672,
+              "height": 941,
+              "title": "Salvation Market Street",
+              "maxWidth": 540
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Beneath awnings sewn from old sails, hammers ring and a hoist lifts a bundle of brass. The air smells of hot metal, oil and onions. Beyond the stalls, a bronze wizard holds a violet crystal aloft. The statue's plaque reads “Edran Voss — Founder of Salvation.”"
+              ]
+            },
+            "On the way to the statue (8), pass the company counter (5) and neighboring bread stall (6). If asked about Voss, a child or worker says he saved the town from a beast in the old yard.",
+            {
+              "type": "entries",
+              "name": "A day's work",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A salvager lays a piece of brass on the company scales. The clerk weighs it, writes an amount on a slip stamped VOSS SALVAGE COMPANY, and hands it over. At the stall next door, the salvager reaches for a loaf and lays the slip on the counter. “Got anything else?” the bread seller asks. He shakes his head. She slides the slip back. He stares at the slip, then pockets it and joins the queue at the company shop across the lane."
+                  ]
+                },
+                "Two chalked signs are visible: bread, 2 cp at the independent stall; bread, 4 cp in company credit at the company supply counter (7)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Speaking with the workers",
+              "entries": [
+                "{@b The salvager.} Dust stains his face and cuffs. If asked why he uses the slip, he says, “It's what they pay me in. They say it's worth four copper.” Asked why he doesn't sell elsewhere, he nods toward the docks. “Who else is going to ship it off this rock?” The crew can buy him a loaf if they catch up before he buys one; he thanks them. If asked about old wrecks, he points past the statue. “Jenny used to haul salvage out of there. See that shop with all the brass hanging over the door?”",
+                "{@b The bread seller.} Flour stains her sleeves. If asked why she turned down the slip, she says, “I can spend that at his store, sure. But at his prices? I'd go broke. Two copper gets you a loaf here.”",
+                "{@b The company clerk.} He keeps a careful record beside the scale. Company credit is denominated in copper and silver equivalents and redeemable only at company outlets. If asked to exchange it for coin, the clerk taps the stamped company seal. “That's not how it works.” Questions about unusual salvage from the Pit bring an offer of an audience with Voss (3B)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Beyond the stalls",
+              "entries": [
+                "The child points to the crooked sign beyond the stalls: “That's Gran's!” Without an escort, follow the salvager's directions or town map. Continue at Jenny's shop (3), or 2B if exploring."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2B. Exploring Salvation",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Places to visit",
+              "entries": [
+                "{@b Landing field (1–2, 4).} Rope posts ring the berths. Shipwrights straighten bent fittings in the repair bay; dock workers are hauling cargo beside the company booth. Docking costs 5 gp. The clerk arranges repairs, supplies and directions. The children know Jenny; the clerk knows access to the Pit is restricted.",
+                "{@b Gray Beyond Tavern (3).} Just off the landing road; use area 2C if the crew goes inside.",
+                "{@b Salvage market (5–8).} Independent stalls sell ordinary repair materials, gear and food at listed PHB prices. Company outlets take their own credit. See the exchange at the neighboring buying counter and bread stall (2A). Merchants can point out Jenny's.",
+                "{@b Jenny's Scrap (12).} The curved hull beyond the stalls houses Jenny's fittings and tools. She remembers the Core (3).",
+                "{@b Sheriff's office (9).} A battered desk and handwritten complaints are visible through the window. Sheriff hears wage and cargo disputes and will discuss the crystal privately (4).",
+                "{@b Company offices (11).} The large hull building on the south side of the square bears the company seal. Visitors follow the side lane to its entrance, where a clerk arranges audiences with Edran Voss (3B).",
+                "{@b Salvation Times (10).} Printed work contracts, lost-salvage notices and dock fees hang on a weatherproof board beside the print shop. One notice, signed E. Voss, reads: “PIT SALVAGE YARD — NO ENTRY WITHOUT COMPANY OR SHERIFF AUTHORIZATION. Follow the yard road past the old salvage bell.”",
+                "{@b Residential lanes and family courts (18–20).} Salvaged cabins cluster around shared yards. Laundry hangs between patched hulls; neighbors carry supper home, repair leaky seams and collect water at the shared tank (22). Dockworkers share bunkhouses near the landing field (21). These are private homes, not shops or quest stops."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "News and local reactions",
+              "entries": [
+                "Workers remember failed revolts; Jenny remembers the original disaster. Sheriff knows why Voss kept returning.",
+                "If the crew asks openly at the company counter, a clerk reports the inquiry to Voss and offers an audience. Sheriff hears of visitors seeking the Pit from the dock children or local workers. If they skip his office, he approaches in the market or sends a dock worker: “If you're after the crystal, speak to me before you go down there.” The public notice also gives a direct route to the yard (5)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "2C. Gray Beyond Tavern",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Gray_Beyond_Tavern.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Gray Beyond Tavern",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud on entering",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The curved ribs of an old hull cross a low ceiling. Two salvagers argue over a hand of cards. Steam rises from bowls on mismatched tables; behind the bar, the keeper threads between stacks of chipped mugs. “Sit wherever there's room.”"
+                  ]
+                }
+              ]
+            },
+            "A meal of stew and bread costs 3 sp, ale 4 cp and a simple room 5 sp per night. The tavern accepts coin, not company credit. Guests may simply eat and leave.",
+            {
+              "type": "entries",
+              "name": "At a nearby table",
+              "entries": [
+                "If someone listens to the card players, one complains that the company has shut another old yard. The other replies, “Sheriff'll get you a pass if anyone can. Can't promise Voss won't hear about it.” If the crew asks about the Pit, a patron points across the square toward Sheriff's office (9). Older salvagers remember the failed revolts, but none here knows what makes Voss return from death."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Moving on",
+              "entries": [
+                "The keeper points to the landing road for the ship, across the square for Jenny, or to Sheriff's office on the north side. None of these conversations is required to locate the Core."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3. Jenny's Scrap",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Jenny_Shop_Exterior.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Jenny Shop Exterior",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud on approach",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Past the last stall, a little shop nestles inside the rounded hull of a ship. A crooked wooden sign reads JENNY'S SCRAP. Brass fittings swing on hooks above the door; trays of gears, hinges and tools sit beneath a cream canvas awning."
+                  ]
+                }
+              ]
+            },
+            "The shop (12) is just beyond the market. If a child accompanied the crew, the child bounds up the steps and pushes open the door. Otherwise, the door is open for business.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Grandma_Jenny.png"
+              },
+              "width": 1199,
+              "height": 1312,
+              "title": "Grandma Jenny",
+              "maxWidth": 540
+            },
+            "Grandma Jenny is an elderly dwarf and retired salvager. She adopted the thri-kreen children who now polish ships for pocket money. She was young when Voss imprisoned the bulette. She remembers how the town used to be and is proud of the people who have built lives out of old wrecks.",
+            "Jenny is warm but practical. Strangers asking about old salvage interest her; anyone proposing to endanger the town meets firm questions rather than immediate hostility. Her goodwill does not depend on buying something."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3A. Inside Jenny's shop",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Jenny_Shop_Interior.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Jenny Shop Interior",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud when the crew enters",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Brass fittings clink above the doorway. Along the curved walls, shelves and crates hold coils of rope, gears, dented pots and jars of carefully sorted screws. A kettle whistles behind the counter. A stout, gray-haired dwarf in a worn apron sets down the lock she is repairing. Her spectacles lie beside it."
+                  ]
+                }
+              ]
+            },
+            "If the children escorted the crew, one calls, “Gran, these people are looking for an old stone.” Jenny glances at the visitors. “What sort of stone?” If they arrive alone, she greets them and asks what they're looking for.",
+            {
+              "type": "entries",
+              "name": "Read aloud when the Core is identified",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“The Aether Core? Well, I can tell you where it is. Down in the Pit. Edran Voss used it to imprison a bulette. Why are you looking for it?”"
+                  ]
+                }
+              ]
+            },
+            "When they explain they intend to recover it, her expression changes. “Then what are you planning to do about the bulette? It's that crystal that's keeping the brute down there.”",
+            {
+              "type": "entries",
+              "name": "What Jenny knows",
+              "entries": [
+                "{@b The creature.} “A great armored land shark, about the size of a wagon. It used to come up under the wagons and tear through the yard.”",
+                "{@b The prison.} “I saw Voss do it. Violet light came up out of the ground and closed around the beast. It's never been able to get out.”",
+                "{@b Voss.} “I remember him coming down to help us when that thing started tearing up the yard. We were glad to see him. Of course, that was before he bought up half the town.”",
+                "{@b His age.} “Nearly two hundred years ago, that was. I was young. He looks just the same today.” Jenny has no explanation for his appearance.",
+                "She does not know how to release the Core or that Voss has a spirit jar."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Supplies and directions",
+              "entries": [
+                "Jenny sells ordinary tools, rope, crowbars, iron spikes, oil, repair supplies (PHB prices) and two Potions of Healing (50 gp each; 2d4+2 HP). If they intend to visit the Pit, she points across the square: “Talk to Sheriff. He knows the grounds and can get you through the company gate.” She sends a grandchild ahead to tell him visitors are coming (4). The crew can go themselves or seek a company audience (3B)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3B. Edran Voss",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Voss_Office.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Voss Office",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "An invitation",
+              "entries": [
+                "If the crew makes inquiries at the company booth or salvage counter, a clerk asks them to wait while he sends a runner to the company offices (11). When the runner returns, the clerk says, “Mr. Voss would like a word. Shall I show you in?” If they decline, the runner reports the refusal. The crew may seek Sheriff or go to the yard without meeting Voss.",
+                "The clerk leads visitors across the market to the large company hull, past the reception desk and into Voss's office.",
+                {
+                  "type": "entries",
+                  "name": "Read aloud on entering",
+                  "entries": [
+                    {
+                      "type": "insetReadaloud",
+                      "entries": [
+                        "The noise outside fades as the door closes. Rolled charts and shipping contracts cover a polished desk. A brass model of the landing field catches the light from a round window. Behind the desk, a man in a charcoal coat embroidered with gold rises and gestures toward two chairs. “Edran Voss. What can I do for you?”"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Edran_Voss_Public.png"
+                  },
+                  "width": 1312,
+                  "height": 1199,
+                  "title": "Edran Voss Public",
+                  "maxWidth": 540
+                },
+                "Voss looks unmistakably like the adult wizard in the founder's statue, even though the statue commemorates events almost two centuries ago. The human form is an illusion concealing the lich. He sees the town as his creation and the Core as his property. He genuinely fears releasing the bulette; he is far more afraid of the crew discovering his jar.",
+                "If the crew only asks general questions, Voss answers politely; the clerk shows them back to the square when the audience ends. If they mention retrieving the crystal or detect undeath, see 3C. The audience is optional."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "3C. The company's offer",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "What Voss wants",
+              "entries": [
+                "Voss asks what the crystal is needed for. If the crew intends to remove it, he puts down his pen and gives them a moment to explain how they will stop the beast.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“I watched that thing tear men out of their wagons. I don't care what that crystal is worth to you; I won't have that bulette loose again.” He considers the crew's ship. “How about this? I'll see to your repairs, supplies, and fifty gold. Leave the crystal where it is.”"
+                  ]
+                },
+                "A crew offering a credible plan to secure the beast earns a hearing, but Voss still refuses to authorize removal: opening the yard risks exposing the hidden jar."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Voss's answers",
+              "entries": [
+                "{@b The prison.} “It's locked into a collar in the middle of the field. I've kept it that way for good reason.” Asked for the key, he refuses to hand it over. He never voluntarily mentions the vault.",
+                "{@b The company.} If asked about company scrip: “I keep the ships running and the stores stocked. Paying everyone in coin would leave half the town waiting for the next freight shipment.” He treats the inflated prices as business.",
+                "{@b His age.} “I'm a wizard. You'd be surprised what a little magic can do.” A DC 12 Wisdom (Insight) check reveals that Voss is more worried about access to the grounds than the crystal alone. It does not reveal his true form.",
+                "{@b Detecting undeath.} Divine Sense and similar abilities detect him as Undead despite the illusion; they do not identify his jar. If confronted, Voss says, “I chose not to die. Who do you think has kept this town alive all these years?” He dismisses hostile visitors and alerts his clerk. Quiet detection, or merely recognizing him as undead, does not warn him of the resistance. Threatening an attack on him or disclosing the plan to destroy his jar does."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Leaving the office",
+              "entries": [
+                "If the crew accepts the bargain, Voss tells the clerk to arrange food and minor repairs and pays 50 gp total, expecting them to depart. If they refuse or later break the agreement, he directs the clerk to restrict the yard. He does not imprison visitors.",
+                "If Sheriff has received Jenny's message or heard about the inquiry from workers, he waits near the market and approaches after visitors leave the office. “If you're still thinking about that crystal, come by my office first.” Otherwise he can be found through local directions (2B, 2C). If the crew declines, the public road and notice give them a route to the Pit (5).",
+                "{@b If attacked.} Voss calls for his company guards and tries to drive the attackers off before retreating. Use the 2025 Lich (CR 21) and Guard stat blocks if combat occurs. Sheriff moves civilians to safety. This is a dangerous optional confrontation, not the chapter's balanced encounter. Voss returns in 1d10 days if his jar survives."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "4. Sheriff",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Sheriff_Front_Office.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Sheriff Front Office",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud on entering",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A rack of patched coats hangs beside a board of complaints about missing cargo and unpaid wages. Beyond a battered desk, a warforged with scarred metal plates and a brass badge looks up from a ledger. He closes it. “What can I do for you?”"
+                  ]
+                }
+              ]
+            },
+            "Sheriff is a practical lawman, protective of the workers and patient with honest visitors. He arrived after the original containment. His duties include settling salvage disputes and inspecting the company's restricted grounds. He has helped lead the resistance and seen Voss return after death.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Sheriff.png"
+              },
+              "width": 1312,
+              "height": 1199,
+              "title": "Sheriff",
+              "maxWidth": 540
+            },
+            "If Jenny sent word, Sheriff knows only that visitors are asking about the crystal. Otherwise he asks what brings them in. If they mention the Pit or confirm their interest in the Aether Core, he checks the window, shuts the front door and says, “Come on back. We can talk there.”",
+            "If they just want a permit or directions, Sheriff can give authorization for the outer yard; he doesn't disclose the resistance's plans to strangers who have no interest in the crystal. The crew can leave at any time. If they ask to talk further, continue in area 4A."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "4A. A private conversation",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Sheriff_Private_Room.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Sheriff Private Room",
+              "maxWidth": 540
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "A shuttered window and a single lamp light a scarred wooden table. Sheriff takes a small brass key from a drawer and lays it between you. “I've got something you'll need if you're serious about getting that crystal out.”"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The key",
+              "entries": [
+                "Sheriff could enter the company offices in the course of his duties. During a recent dispute over unpaid wages, he brought the confiscation ledger for Voss to sign; when Voss stepped into the reception room with his clerk to locate a disputed shipping receipt, Sheriff spotted the brass key in an open drawer and pocketed it. Voss had shown him the key during an earlier yard inspection, explaining that there was no spare. Voss rarely opens the collar and has not noticed its absence.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“See this? It's the key to the collar. Turn it, then lift the stone. Soon as you do, that light goes out. The beast can come through as easy as you or me. Best make sure it can't.”"
+                  ]
+                },
+                "Sheriff lets the crew take the key. If asked about the sphere: “You and anything you're carrying can go in, but nothing comes out. You can't shoot through it, either.” He has seen the bulette try to burrow under it and fail."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "A favor",
+              "entries": [
+                "Once the crew understands the risk, Sheriff asks if they would hear him out about Voss. “You're going down there anyway. There's something else I'd like you to look for.” If the crew refuses, he respects that decision; skip to Departure for the Pit in 4B and omit the hatch directions. If they agree, explain his suspicion in 4B."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "4B. The resistance's plan",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Why Voss won't stay dead",
+              "entries": [
+                "Sheriff rests both hands on the table. “We've tried to get rid of him before. I was there when he died. Twice. And twice he walked back into his office.”",
+                "Let the crew respond. If they ask why or don't recognize the implication, Sheriff names the problem: “He's a lich. He keeps his soul in a jar. You can smash his body to pieces, but it won't stick till that jar's destroyed.”",
+                "After one failed uprising, Sheriff saw Voss leave the town and go to the Pit. He followed at a distance; Voss inspected a brass plate behind the east wreck and slipped through it. Sheriff didn't enter. He suspects the jar is behind that plate; the crew must find out.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“Look, you get your crystal. But if you can find that jar and break it, we'll have a chance to finish this.” He explains that he cannot be seen disappearing into the yard; Voss knows the lawman's movements. Visitors already seeking salvage have a legitimate reason to be there."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The resistance's plan",
+              "entries": [
+                "If the crew asks how the townspeople can fight a lich, Sheriff explains that during the last revolt a ward in the repair bay temporarily suppressed Voss's magic. The ward burned out, and Voss believes it was destroyed completely. A retired mage has rebuilt it under the bay machinery. Workers intend to lure Voss there over an export-contract dispute, hold the exits and activate the ward. They will wait for the crew's report; they will not rise while an unrestrained bulette threatens them.",
+                "The crew is free to take the Core alone, investigate the jar first, or leave. The crew can take the Core without the favor. The liberation reward depends on actually freeing Salvation; advancement depends on the Core and resolving the guardian."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Departure for the Pit",
+              "entries": [
+                "Sheriff walks outside and points down the yard road.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "“Past the old hoists you'll see a big bell. I'll send word to the two men at the chain to let you through. Follow the track till you reach the cavern. Meet me at the bell when you come back.”"
+                  ]
+                },
+                "If they accepted his favor, he adds, “That hatch I told you about is behind the wreck on the far side. Stay outside the light to get to it.”",
+                "He sends a dock runner ahead to give the company workers his authorization. Use the town map (13–17) and area 5. If the crew warns Voss, the company tightens the checkpoint and Voss avoids the repair bay; the immediate uprising is cancelled. Sheriff can still point out the detour around the outer wrecks. See 7B for delayed resolution."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "5. The shipwreck graveyard",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Shipwreck_Graveyard.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Shipwreck Graveyard",
+              "maxWidth": 540
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "Broken prows tilt out of the orange dust like the ribs of enormous creatures. Narrow tracks wind downhill past abandoned hoists and a chain of flickering lamps. A faint vibration runs through the soles of your boots."
+              ]
+            },
+            "The original salvage yard once dismantled entire wrecks. Since the bulette was trapped, much of it has fallen into disuse; the company still stores hulls and inspects the outer grounds. A cart at the bell holds cages of live yard vermin. The workers explain that when they release the animals toward the light, they cross into the ring and cannot come back. It feeds the beast. None of the workers enters.",
+            {
+              "type": "entries",
+              "name": "The checkpoint",
+              "entries": [
+                "At the edge of the old yard (Town Map, 13–16), a bell hangs in a crane frame. Beyond the bell, a chain between two posts marks the checkpoint. Two company workers step into the yard track. One holds up his hand: “Hold there. This is a restricted yard. Who sent you?”",
+                "Sheriff's authorization is sufficient unless Voss has explicitly tightened the checkpoint; if accepted, the workers unhook the chain and point down the track through the wrecks toward the western cavern entrance (17). If Voss has revoked access, the workers refuse even Sheriff's runner; use the visible outer detour. A crew without authorization may offer a credible cover story. If the workers are uncertain, use a DC 12 Charisma (Persuasion or Deception, as appropriate) check. On a failure they refuse passage and point back toward town. A gap between two discarded hulls beside the chain leads along the outer wrecks and rejoins the track beyond the checkpoint, adding five minutes. The crew can see the gap from the road; taking it without authorization risks the company noticing their trespass if the workers see them. The crew can also return to Sheriff."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Among the wrecks",
+              "entries": [
+                "These optional hazards occur along the track beyond the checkpoint; use one if the crew has time to explore the wrecks.",
+                "{@b Unstable hull.} A leaning hulk groans as a chain slips loose; a heavy section sags across the path. Prop it up with a DC 12 Strength check or a suitable tool check. Rope and dependable teamwork also work. Failure or going around adds five minutes.",
+                "{@b Injured salvager.} A worker sits beside a cart, pressing a rag against a cut arm. “Caught it on a sheet of brass.” A bandage, water or healing earns his thanks; he points out the safe track past the hoists."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The end of the track",
+              "entries": [
+                "The path narrows between weathered hulls and enters a short rock tunnel. Beyond its mouth the cavern floor opens up; a violet light glows ahead. Stop the characters here before anyone crosses the containment boundary. Continue at 5A."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "5A. The Pit threshold",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Pit_Threshold_View.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Pit Threshold View",
+              "maxWidth": 540
+            },
+            "{@b View from the west:} Only the part of the sphere above the floor is visible; it continues below ground. Use the keyed map for exact positions.",
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                "The tunnel opens onto a broad cavern of red stone. On either side of the western approach, steps climb to raised wooden salvage decks. Against the far wall lies a shattered ship. A violet crystal glows in a brass collar at the cavern's center. Blue-green light arches up from the sand into a sphere, enclosing three disturbed patches of earth. A little scavenging beetle scrabbles against the light from within, then turns away. Beneath the eastern patch of sand comes a low scraping sound."
+              ]
+            },
+            "A brass plaque at the mouth of the cavern is scratched but readable: “CONTAINMENT ACTIVE. LIVING CREATURES AND CARRIED GEAR MAY ENTER. NOTHING MAY EXIT. DO NOT REMOVE CRYSTAL.” The enclosing light continues into the rock; the beetle cannot crawl through it. The warning is apparent before any character crosses.",
+            "Show the player arena (Map 1). If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
+            {
+              "type": "entries",
+              "name": "Examining the field",
+              "entries": [
+                "The light is a full sphere extending above and below ground. Its rules:",
+                {
+                  "type": "list",
+                  "items": [
+                    "Living creatures (including warforged and living fiends) may enter with worn or carried objects. Neither creatures nor objects can exit; even teleportation and forced movement fail. Undead cannot enter.",
+                    "Unaccompanied objects, weapons, projectiles and spell effects cannot pass in either direction. The field gives total cover across its boundary; sight and ordinary sound pass. Carry a Tiny cannon in, then deploy it.",
+                    "A full sphere, not a Wall of Force spell. Dispel Magic alone cannot end it; its burrows lie inside."
+                  ]
+                },
+                "{@b At the pedestal.} A character examining the collar finds a keyhole and a glyph showing a crystal above a broken circle. The mechanism must be unlocked and the crystal lifted to collapse the field. A DC 12 Intelligence (Arcana) or suitable tool check reveals that stored force will lash whoever lifts the crystal."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Choosing an approach",
+              "entries": [
+                "Enter to fight or follow the southern path around to the eastern wreck (7A). Explain the one-way entry and blocked attacks before crossing.",
+                "The beast starts underground at B2. Footsteps or banging scrap draw it toward the disturbance. Roll initiative when a character enters or deliberately lures it out. Investigating the east wreck quietly does not start combat. Use the encounter on the next spread."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6A-2. Coordinate key",
+          "entries": [
+            "{@b DM ONLY · 1 SQUARE = 5 FT}",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_DM.png"
+              },
+              "width": 2600,
+              "height": 2430,
+              "title": "DM-only coordinate key",
+              "maxWidth": 540
+            },
+            {
+              "type": "table",
+              "colLabels": [
+                "Mark",
+                "Location on 48 × 36 mat"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "West entrance C5–6/R17–18"
+                ],
+                [
+                  "B1 / B2 / B3",
+                  "C16–17/R11; C29–30/R16–17; C15/R24"
+                ],
+                [
+                  "C / D",
+                  "Core C21/R18; two decks 10 ft above the floor"
+                ],
+                [
+                  "S / P",
+                  "East hatch C35/R18; jar dais C43/R18"
+                ]
+              ]
+            },
+            "Field diameter 19 squares (95 ft). Vault C39–47/R14–22, 9×9 including border."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6. The Pit: combat dashboard",
+          "entries": [
+            "{@b Ancient Pit Bulette • Large (2 × 2) • AC 17 • Initiative +0}",
+            {
+              "type": "entries",
+              "name": "Objective and setup",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "Lay out the illustrated arena, keeping the hidden vault out of sight. Use Map 1 on the facing page for DM placement.",
+                    "Place the bulette at C29–30/R16–17 in the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
+                    "Choose starting HP before initiative: 120 standard; 94 for a depleted or smaller crew; 135 for a deliberately harder encounter.",
+                    "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the field."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "At the table",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Ability",
+                    "Resolution"
+                  ],
+                  "rows": [
+                    [
+                      "Multiattack",
+                      "2 Bites. Each +7 to hit, reach 5 ft; 2d12+4 piercing per hit. Roll separately."
+                    ],
+                    [
+                      "Rupture",
+                      "Once per combat replaces one Bite. One grounded creature, same solid surface, inside sphere, within 15 ft: automatic 2d8 bludgeoning; no attack roll or save. Other Bite normal."
+                    ],
+                    [
+                      "Deadly Leap",
+                      "Instead of Multiattack: spend 5 ft movement to jump up to 15 ft into occupied space. Each eligible Large or smaller creature makes DC 15 DEX save; roll 3d12 bludgeoning once. Failure: full + prone; success: half, round down + push 5 ft."
+                    ],
+                    [
+                      "Bonus Leap",
+                      "Spend 10 ft movement to jump up to 30 ft. No damage."
+                    ]
+                  ]
+                },
+                "Movement: 40 ft total walking/burrowing; 5 ft down and 5 ft up. Split movement around attacks; bonus Leap costs 10 ft. Underground: total cover. No burrowing through rock or the sphere. Check a legal adjacent 2 × 2 landing before Deadly Leap (6D)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Critical decisions",
+              "entries": [
+                "When the bulette reaches half starting HP, describe its damaged plates and bloodied sand. No rules change. If slain or restrained so it cannot escape after the field drops, proceed to extraction (6E). If the Core is removed prematurely, the field collapses and the living guardian can take its normal next move outside.",
+                "{@b Starting HP:} ______  {@b Current HP:} ______  {@b Rupture used:} [    ]",
+                "{@b Core:} seated / unlocked / extracted / reseated",
+                "{@b Guardian:} contained / secured / defeated / escaped",
+                "{@b Jar:} intact / carried / destroyed"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6A. Illustrated DM mat guide",
+          "entries": [
+            "{@b MAP 1 · DM ONLY · 48 × 36 MAT · 5 FT PER SQUARE}",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_Mat.png"
+              },
+              "width": 3264,
+              "height": 2712,
+              "title": "DM-only illustrated mat — reveal vault only on discovery",
+              "maxWidth": 540
+            },
+            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; the coordinate key immediately precedes the dashboard."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6B. Locations in the Pit",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Pit_Atmosphere.png"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Pit Atmosphere",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Interacting with the terrain",
+              "entries": [
+                "{@b A. West entrance (C5–6/R17–18).} The stone threshold overlooks the ring. Living creatures can enter with their gear or follow the rim toward the east wreck. Attacks cannot cross the light; creatures cannot exit while the Core is seated.",
+                "{@b B1–B3. Burrows (C16–17/R11; C29–30/R16–17; C15/R24).} Dust trickles into the dark holes. Their crumbling rims are difficult terrain; the deep openings are not walking routes. When the bulette burrows, mark its location and measure its path. It spends 5 ft to descend and 5 ft to ascend, within the combined 40 ft movement budget. It has total cover underground. Describe the moving ridges of sand; characters may Ready attacks for its emergence within reach or range. It can break through soft floor, not solid rock or the sphere.",
+                "{@b C. Aether Core (C21/R18).} The violet crystal rests in the locked brass collar. A creature within reach may unlock it with the stolen key, then lift it using two separate Utilize actions (6E). The field vanishes on removal. Reseating the crystal restores the sphere but does not recapture creatures outside it.",
+                "{@b D. Salvage decks.} These NW and SW wooden decks stand 10 ft above the floor, reached by stairs. Rubble is difficult terrain; stairs and the clear floor use normal movement. A fall of 10 ft deals 1d6 bludgeoning damage and causes Prone unless no damage is taken. Flying creatures or those on a separate solid surface are ineligible for Seismic Rupture from the floor. Judge cover from actual deck edges, boulders and wrecks.",
+                "{@b S. East wreck (hatch C35/R18).} The wrecked hull curves around the eastern wall. A clear path around the southern perimeter reaches it without crossing the sphere. Sheriff's directions identify the concealed inspection plate (7A).",
+                "{@b P. Hidden vault (dais C43/R18).} A narrow passage opens into a 9 × 9 chamber (including border), outside the sphere. Reveal the vault only upon discovery. See 7A."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Using the map",
+              "entries": [
+                "The ring is 19 squares (95 ft) in diameter. Use the full DM mat to locate the features and the coordinate key (6A-2) for exact coordinates. The separate player map shows the 32 × 24 arena without the secret vault or DM-only annotations."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6C. Running the guardian",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Ancient_Pit_Bulette.png"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "Ancient Pit Bulette",
+              "maxWidth": 540
+            },
+            "The bulette treats the Core as its territory. It understands tremors and threats, not the collar. It attacks intruders, then circles back toward the pedestal. Once a creature falls, it turns to another moving threat.",
+            {
+              "type": "entries",
+              "name": "Each turn",
+              "entries": [
+                "{@b 1. Move.} Use as much of its 40 ft movement as terrain permits. From B2, burrow toward the Core or a reachable intruder. Ascend for 5 ft. Sand erupts as its armor breaks the surface. Prioritize creatures approaching or handling the collar; do not remain rooted there.",
+                "{@b 2. Attack.} Bite twice, or use Deadly Leap against a cluster. Save Seismic Rupture for the wielder of the powerful laser rifle when grounded, on the same surface, within 15 ft. It slams its forelimbs down and a crack races toward the target. If that target is ineligible, keep Rupture in reserve. Do not invent a longer reach.",
+                "{@b 3. Reposition.} Split the remaining movement around attacks. Leap as a bonus action to cover ground (10 ft cost); descend for 5 ft when possible, moving back toward the Core. Describe surface tremors. It cannot attack from total cover underground; let characters Ready attacks for a visible, in-range emergence and take legal opportunity attacks when it leaves reach. No extra attacks or free movement."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Changes during the fight",
+              "entries": [
+                "{@b Bloodied.} At half starting HP, one armored plate hangs loose. No rules change.",
+                "{@b Outside.} Neither side can attack through the sphere. A disturbance can draw the beast to the boundary; the crew must enter to fight it or devise a way to restrain it from within.",
+                "{@b Premature extraction.} The field vanishes; if alive and unrestrained, the bulette can escape on its next turn (6E)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Record the fight",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Round",
+                    "HP left",
+                    "Position / conditions"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "______",
+                      "__________________"
+                    ],
+                    [
+                      "2",
+                      "______",
+                      "__________________"
+                    ],
+                    [
+                      "3",
+                      "______",
+                      "__________________"
+                    ],
+                    [
+                      "4",
+                      "______",
+                      "__________________"
+                    ],
+                    [
+                      "5+",
+                      "______",
+                      "__________________"
+                    ]
+                  ]
+                },
+                "{@b Rupture used:} [    ]  {@b Bloodied:} [    ]"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6D. The Ancient Pit Bulette",
+          "entries": [
+            "{@b Large Monstrosity, Unaligned • Base CR 5 (1,800 XP)}",
+            "{@b AC} 17 • {@b HP} 120 (fixed; see 6) • {@b Initiative} +0",
+            "{@b Speed} 40 ft, Burrow 40 ft (combined movement budget)",
+            {
+              "type": "table",
+              "colLabels": [
+                "STR",
+                "DEX",
+                "CON",
+                "INT",
+                "WIS",
+                "CHA"
+              ],
+              "rows": [
+                [
+                  "19 (+4)",
+                  "11 (+0)",
+                  "21 (+5)",
+                  "2 (-4)",
+                  "10 (+0)",
+                  "5 (-3)"
+                ]
+              ]
+            },
+            "{@b Skills} Perception +6. {@b Senses} darkvision 60 ft, tremorsense 120 ft, passive Perception 16. {@b Languages} none. {@b PB} +3.",
+            {
+              "type": "entries",
+              "name": "Actions",
+              "entries": [
+                "{@b Multiattack.} The bulette makes two Bite attacks. Once per combat, it can replace one Bite with Seismic Rupture.",
+                "{@b Bite.} Melee attack: +7 to hit, reach 5 ft, one target. Hit: 17 (2d12+4) piercing damage. Resolve each attack and damage roll separately.",
+                "{@b Deadly Leap.} Spend 5 ft of movement to leap up to 15 ft into a space occupied by one or more Large or smaller creatures. Each affected creature makes a DC 15 Dexterity saving throw. Roll 3d12 bludgeoning damage once for the group. Failure: full damage and Prone. Success: half damage (round down) and pushed 5 ft away. Before leaping, check that a legal adjacent 2 × 2 footprint remains even if all targets fail. Settle there without overlap. A pushed creature stops at the nearest legal square inside the sphere if blocked; no extra damage. Deadly Leap is a separate Action, not part of Multiattack. Objects, including an Eldritch Cannon, are not eligible creatures.",
+                "{@b Seismic Rupture (once per combat; homebrew).} In place of one Bite, one grounded creature on the same solid surface within 15 ft and inside the sphere automatically takes 2d8 bludgeoning damage. No attack roll or saving throw. Flying creatures and creatures on a separate solid surface are unaffected. Shield cannot stop Rupture. The other Bite is made normally against an eligible target."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Bonus action",
+              "entries": [
+                "{@b Leap.} Spend 10 ft of movement to jump up to 30 ft. It does not deal damage; the bulette cannot jump beyond the powered sphere."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Running the creature",
+              "entries": [
+                "Burrowing and walking share the 40 ft budget. The field extends underground. Rebuke the Violent can react to a Bite damaging another creature; not Rupture or Deadly Leap. CR is the base rating; HP and Rupture are scenario adjustments. See 6C for tactics."
+              ]
+            },
+            {
+              "type": "statblock",
+              "prop": "monster",
+              "name": "Ancient Pit Bulette",
+              "source": "AHLS02"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6E. Releasing the Core",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Aether_Core_Sphere_DM.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Aether Core Sphere DM",
+              "maxWidth": 540
+            },
+            "{@b DM cutaway:} The sphere extends below the cavern floor. This is a reference for the field’s three-dimensional shape, not a player map.",
+            "The violet crystal feeds light into the locked brass collar. The bulette cannot manipulate its lock or force it open. An examination reveals the glyphs and keyhole (5A); a DC 12 Arcana or suitable tool check exposes stored force. Do not announce the risk of backlash unless they examine the apparatus. The field collapse is separate, known information.",
+            {
+              "type": "entries",
+              "name": "Extraction",
+              "entries": [
+                "{@b 1. Unlock.} A character next to the collar uses the stolen key as a Utilize action. No roll. The collar's lights shift amber. The crystal remains seated and the field remains active.",
+                "{@b 2. Lift.} A second adjacent Utilize action removes the Core. The operator makes a DC 14 Constitution saving throw as the apparatus discharges. Roll 2d6 force damage once: failure takes full damage; success takes half (round down). The operator retains the crystal unless incapacitated, in which case it drops in their space. At 0 HP use normal unconsciousness, death saves and healing rules. The sphere collapses immediately regardless of the result. This is one backlash event per extraction, not ongoing damage. The crystal is not destroyed or drained.",
+                "{@b 3. Leave.} All creatures can now cross the boundary. If the guardian lives and is unrestrained, it may escape on its next normal turn. If the crew has secured it with a cage, restraint or spell, that method must hold after the field collapses. A short-duration spell only buys its duration."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Complications",
+              "entries": [
+                "{@b No key.} A character may spend 1 minute studying the collar, then make a DC 18 Dexterity check with Thieves' Tools or Intelligence check with relevant tools. Failure leaves it locked; retry after another minute. No additional damage.",
+                "{@b Reseating the Core.} From within 5 ft, use a Utilize action to put the crystal back. No backlash on insertion. The sphere reforms immediately; creatures already outside it are not recaptured. The collar remains unlocked unless relocked with the key. Pick up a dropped Core with a normal object interaction.",
+                "{@b Core removed.} The crystal alone does not create the field; the apparatus needs it. Inspecting the collar reveals that it draws power from the crystal. Detect Magic reveals active magic; Identify reveals the Core’s function, not future coordinates. Ordinary blows do not operate the powered lock; adjudicate unusual magic before commitment. The Core is part of the Helm of Authority; Sheriff knows only the prison mechanism."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Leaving the cavern",
+              "entries": [
+                "Carry the Core out along the west track to the bell (7B), or skirt the ring to the east wreck (7A). If the beast escapes, Sheriff evacuates the town (7B)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7A. The spirit jar",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The hidden hatch",
+              "entries": [
+                "The east wreck (C35/R18) presses against the cavern wall outside the ring. Follow the southern perimeter or circle the ring from the north. Sheriff's directions identify the concealed inspection plate behind the wreck without a roll. Otherwise a DC 13 Intelligence (Investigation) or Wisdom (Perception) check locates it; after five minutes of searching, hinge marks reveal it even on a failed check.",
+                {
+                  "type": "entries",
+                  "name": "Read aloud when the hatch is found",
+                  "entries": [
+                    {
+                      "type": "insetReadaloud",
+                      "entries": [
+                        "Behind the wreck's buckled plating, a strip of worn brass catches the light. Scrape marks curve away from a recessed latch. A thin seam disappears behind the wreck."
+                      ]
+                    }
+                  ]
+                },
+                "Lift the latch by hand. Reveal only the narrow eastward passage, not the whole vault until the characters enter. Voss hid his spirit jar here, relying on the restricted grounds, the bulette and the secret hatch for protection; no other creature guards it."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Inside the vault",
+              "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Spirit_Jar_Vault.png"
+                  },
+                  "width": 1448,
+                  "height": 1086,
+                  "title": "Spirit Jar Vault",
+                  "maxWidth": 540
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Beyond the narrow passage lies a square chamber of dark red stone. Lamps burn in its four corners. On a low dais stands a brass reliquary. Within it a dark glass vessel throbs with a cold point of light. For an instant, a young man's face appears in the glass."
+                  ]
+                },
+                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See area 7A-1 to interact with it."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7A-1. The reliquary",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Spirit_Jar.png"
+              },
+              "width": 1312,
+              "height": 1199,
+              "title": "Spirit Jar",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud on examining the dais",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Brass clamps grip the dark glass. Their catch levers are mounted on either side of the vessel. Nothing else moves in the room."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Taking or destroying the jar",
+              "entries": [
+                "Release the clamps with one Utilize action. Once exposed, lift the vessel with a normal object interaction or smash it with a suitable weapon or tool outside initiative. In combat it is an object: AC 15, HP 15, immunity to poison and psychic damage, vulnerability to radiant damage if the effect can target objects.",
+                "When the vessel breaks, the light inside goes out. There is no alarm or explosion. Voss's current body survives, but he cannot rejuvenate. With an intact jar his destroyed body reforms in 1d10 days."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Back to the surface",
+              "entries": [
+                "Return through the passage and hatch. If the Core is seated, the crew can skirt the field back to the west threshold to confront the guardian (6), or report to Sheriff at the bell while the guardian remains contained (7B). If they have the Core, they can take both objects back to the bell. Sheriff can destroy the jar when it is handed to him. They need not destroy it in the vault."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7B. Report to Sheriff",
+          "entries": [
+            "The crew returns along the west track to the salvage bell. Sheriff waits near the crane or meets returning visitors at the checkpoint; if they bypassed his office, he has heard the workers' report of activity in the yard. He asks what happened in the cavern, whether the beast is safe, and if they found anything else.",
+            "If the crew hands him the intact jar, he identifies it and asks whether he may destroy it. If they consent, he puts it on the ground and smashes it. If they want to keep it, he explains why that leaves Voss immortal; he will not steal it from them.",
+            {
+              "type": "entries",
+              "name": "Resolve the situation",
+              "entries": [
+                "Check these conditions in order.",
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Guardian escaped:} Sheriff orders an evacuation. Postpone any pending uprising; if Voss is already permanently dead, the town remains free. The crew may intercept the beast before it reaches the town. Sheriff directs families toward the open landing field, away from the yard.",
+                    "{@b Jar intact:} Sheriff holds the uprising. The crew can return through the checkpoint for the jar or depart. He explains that Voss can return even if his body is destroyed.",
+                    "{@b Voss warned, jar destroyed, body alive:} “He won't come near the bay now. I'm not risking my people.” Sheriff delays until a credible new ruse draws Voss to the ward, or the crew defeats him directly (3C).",
+                    "{@b Jar destroyed, guardian safe:} If Voss lives and has not been warned, Sheriff rings the bell three times and heads uphill; continue at 7C. If Voss's body is already destroyed, locals reclaim the town without another fight; continue at 7D. Do not repeat an uprising already won."
+                  ]
+                },
+                "A contained living bulette is safe for this decision while the sphere remains intact. If the crew leaves without freeing the town, it remains under company rule unless the established resistance conditions have been met. Do not announce a victory the crew has not made possible."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7C. The uprising",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Uprising.png"
+              },
+              "width": 1752,
+              "height": 897,
+              "title": "Salvation Uprising",
+              "maxWidth": 540
+            },
+            "Sheriff strikes the bell three times. Workers nearby put down their tools and start uphill. “Come on. We've got our chance. Help the families clear the road if you can.”",
+            {
+              "type": "entries",
+              "name": "Read aloud if the crew follows to the market",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "At the market square, the buying counter is deserted. A woman calls to her children from a doorway. Two workers drag a crate toward the repair bay while another waves families toward the landing field."
+                  ]
+                }
+              ]
+            },
+            "Point out these routes on the town map. Let the crew decide whether to help, watch, or leave.",
+            {
+              "type": "entries",
+              "name": "Give the crew something to do",
+              "entries": [
+                "{@b Guide the families.} A local asks the crew to help bring families from the southern courts through the square and up the landing road to the open berths. No check on an unobstructed route. If the crew agrees, show them where the families are gathering and where they will go.",
+                "{@b Hold the road.} At the repair bay approach, a salvager calls for a hand moving crates. Volunteers use them to block the exits while leaving a route away from the bay for civilians. No check with adequate help."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7C-1. The repair bay",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Repair_Bay.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Salvation Repair Bay",
+              "maxWidth": 540
+            },
+            {
+              "type": "entries",
+              "name": "Read aloud if approaching the repair bay",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The high roof of the bay rises over hull plates and hanging tackle. Crates are being dragged across the entrance, leaving the lane clear for departing workers. Voices carry from the open workshop."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The confrontation",
+              "entries": [
+                "At the bay, the dock foreman hands a clerk a disputed export tally and insists that Voss see the cargo before it is loaded. The clerk returns across the square and brings back Voss, who has no reason to believe his jar has been destroyed. As Voss enters the bay, the retired mage activates the concealed antimagic ward under the machinery. Veterans block the exits and Sheriff leads the attack. Unless the crew intervenes, the veterans destroy Voss's body and the ward burns out, as planned. Skip the ambush if the body has already been destroyed.",
+                "If the crew elects to enter the fight, explain the ward before they cross the threshold: while active, it suppresses magic inside the reinforced bay only, for up to 1 minute; use the effects of Antimagic Field within that space. The mage controls it and can deactivate it early. It does not suppress magic in the open yard or on the market road. Let the crew decide whether to help inside or hold the exits. For direct combat, use the 2025 Lich and Guard references; do not add a compulsory second boss encounter. If their actions disrupt the ward or let Voss escape, do not declare him defeated. Sheriff regroups at the landing field and plans a new opportunity; the town remains under company control. Once Voss is permanently dead, continue at 7D."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "7D. A free Salvation",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "What changes",
+              "entries": [
+                "Once Voss is permanently dead, the locals take control of the docks, stores and export vessels. Sheriff meets the crew at the landing field, his coat scorched only if he led the ambush.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, Sheriff comes over to the ship. “He's gone. For good this time.”"
+                  ]
+                },
+                "Sheriff pays the crew 100 gp total once on behalf of the freed settlement. Jenny and the workers deliver supplies; docking, routine repairs and provisions are covered. If the crew helped with the uprising, have one of the workers they assisted bring the supplies to the Dragonfly. Workers can now sell their own salvage and shop with their own earnings. Salvation is a friendly port.",
+                "If the Core remains seated, Sheriff opens the gate and the crew may return to the Pit (5A). No liberation reward while Voss rules. The crew may live with the consequences of the choice they made and depart without freeing Salvation; do not make an additional payment or a false victory speech."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Leaving town",
+              "entries": [
+                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with area 8 once the crew is ready to depart."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "8. The next destination",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Dragonfly_Chart_Table.png"
+              },
+              "width": 1536,
+              "height": 1024,
+              "title": "Dragonfly Chart Table",
+              "maxWidth": 540
+            },
+            "The uphill road leads back through the market to the Dragonfly. If the crew helped free the settlement and hasn't already received the reward, Jenny and the locals meet the crew at the ship with the supplies and Sheriff's single payment from 7D. Otherwise they can depart once their business is finished.",
+            {
+              "type": "entries",
+              "name": "The next component",
+              "entries": [
+                "When the Aether Core is aboard, the navigator and science officer decipher its inscription using Nyx's manuscript and plot the new coordinates on her adapted Wildspace Orrery, as they did with the Gyroscope on Bral. This requires no ability check. The coordinates lead to a gambling resort whose proprietor holds the Resonant Crown. This information is for the DM; the crew learns what is there on arrival.",
+                {
+                  "type": "entries",
+                  "name": "Read aloud when they decode the inscription",
+                  "entries": [
+                    {
+                      "type": "insetReadaloud",
+                      "entries": [
+                        "At the chart table, the markings on the Core resolve into another set of coordinates: sector M-08, third planet, first moon. You align the corresponding rings of the orrery, and a new course appears on the chart."
+                      ]
+                    }
+                  ]
+                },
+                "If the crew leaves without the Core, this route is not discovered and the lead remains on Salvation."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Advancement",
+              "entries": [
+                "Characters advance to level 5 after retrieving the Core and resolving the guardian's threat. Destroying the jar and overthrowing Voss are additional achievements, not prerequisites. If they leave with an escaped guardian still threatening the town, the milestone has not been fulfilled."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Session record",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "Core holder / status: ___________________",
+                    "Guardian: contained / secured / defeated / escaped",
+                    "Jar: intact / carried / destroyed",
+                    "Salvation: company rule / free / evacuation",
+                    "Level advancement: ___________________",
+                    "Next lead: ___________________"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Credits and rules",
+              "entries": [
+                "Offscreen Worlds • An Honest Living, Chapter II.",
+                "Rules edition: Dungeons & Dragons 2024. Creature references: Bulette and Lich, 2025 Monster Manual. The Ancient Pit Bulette's HP and Seismic Rupture, the containment field and the spirit jar procedure are scenario-specific.",
+                "This work includes material adapted from System Reference Document 5.2.1 by Wizards of the Coast LLC, under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6A-1. The Pit: player arena",
+          "entries": [
+            "{@b MAP 1 · PLAYER-SAFE · 32 × 24 SQUARES · 5 FT PER SQUARE}",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_Player.png"
+              },
+              "width": 2048,
+              "height": 1536,
+              "title": "The Pit — player arena only",
+              "maxWidth": 540
+            },
+            "The western opening, two raised salvage decks, three burrows, eastern wreck and containment ring are visible. The central crystal sits on its brass mounting collar. The concealed passage and vault are absent. The original full-resolution image is supplied separately for player display."
+          ]
+        }
+      ]
+    }
+  ],
+  "item": [
+    {
+      "name": "Vibrofoil",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d8",
+      "dmgType": "P",
+      "property": [
+        "F|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "A recovered Vibrofoil is a martial melee weapon dealing 1d8 Piercing damage, with Finesse and Vex. It weighs 2 lb. Dax’s attack includes his own mastery; Executioner’s Strike is his feature, not a weapon property."
+      ],
+      "weight": 2
+    },
+    {
+      "name": "Electrosabre",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "L",
+      "property": [
+        "F|XPHB",
+        "L|XPHB"
+      ],
+      "mastery": [
+        "Nick|XPHB"
+      ],
+      "entries": [
+        "A solid metal blade with an electrical enhancement."
+      ]
+    },
+    {
+      "name": "Heavy Blaster",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d10",
+      "dmgType": "O",
+      "property": [
+        "A|XPHB",
+        "LD|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "30/90"
+    },
+    {
+      "name": "Vibro Cutter",
+      "source": "AHLS01",
+      "type": "M|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "P",
+      "property": [
+        "F|XPHB",
+        "L|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "A solid metal blade with a technological enhancement. The spy’s Poison damage is not a weapon property."
+      ]
+    },
+    {
+      "name": "Light Blaster",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d6",
+      "dmgType": "O",
+      "property": [
+        "A|XPHB",
+        "L|XPHB",
+        "LD|XPHB"
+      ],
+      "mastery": [
+        "Vex|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "30/120"
+    },
+    {
+      "name": "Precision Laser Carbine",
+      "source": "AHLS01",
+      "type": "R|XPHB",
+      "rarity": "none",
+      "weaponCategory": "martial",
+      "dmg1": "1d8",
+      "dmgType": "R",
+      "property": [
+        "A|XPHB",
+        "H|XPHB",
+        "2H|XPHB"
+      ],
+      "mastery": [
+        "Slow|XPHB"
+      ],
+      "entries": [
+        "Each shot consumes one charge. Track remaining charges; no extra reload action beyond the listed properties."
+      ],
+      "range": "150/600"
+    }
+  ],
+  "monster": [
+    {
+      "name": "Dax Sarr",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": {
+        "type": "humanoid",
+        "tags": [
+          "Astral Elf"
+        ]
+      },
+      "alignment": [
+        "N",
+        "E"
+      ],
+      "ac": [
+        18
+      ],
+      "hp": {
+        "average": 178,
+        "formula": "21d8 + 84"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 14,
+      "dex": 20,
+      "con": 18,
+      "int": 16,
+      "wis": 16,
+      "cha": 18,
+      "passive": 17,
+      "languages": [
+        "Common",
+        "Elvish"
+      ],
+      "cr": "10",
+      "save": {
+        "dex": "+9",
+        "con": "+8",
+        "wis": "+7"
+      },
+      "skill": {
+        "acrobatics": "+9",
+        "athletics": "+6",
+        "deception": "+8",
+        "perception": "+7"
+      },
+      "senses": [
+        "darkvision 60 ft."
+      ],
+      "trait": [
+        {
+          "name": "Fey Ancestry",
+          "entries": [
+            "Dax has Advantage on saving throws to avoid or end the {@condition charmed} condition, and magic can’t put him to sleep."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (2/Day)",
+          "entries": [
+            "If Dax fails a saving throw, he can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Executioner’s Strike (1/Day)",
+          "entries": [
+            "When Dax hits a creature with his Vibrofoil on his first turn of combat, if that creature hasn’t taken a turn, it takes an extra 25 Piercing damage."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Dax makes three Vibrofoil attacks."
+          ]
+        },
+        {
+          "name": "Vibrofoil",
+          "entries": [
+            "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}14 ({@damage 2d8 + 5}) Piercing damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Starlight Step (3/Long Rest)",
+          "entries": [
+            "Dax teleports up to 30 feet to an unoccupied space he can see."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Parry",
+          "entries": [
+            "Trigger: Dax is hit by a melee attack while wielding his Vibrofoil. Response: He adds 3 to his AC against that attack, potentially causing it to miss."
+          ]
+        }
+      ],
+      "legendaryActions": 2,
+      "legendary": [
+        {
+          "name": "Duelist’s Strike",
+          "entries": [
+            "Dax makes one Vibrofoil attack. He can’t take this action again until the start of his next turn."
+          ]
+        },
+        {
+          "name": "Evasive Footwork",
+          "entries": [
+            "Dax moves up to half his Speed without provoking Opportunity Attacks."
+          ]
+        }
+      ],
+      "initiative": {
+        "proficiency": 1
+      }
+    },
+    {
+      "name": "Detention Guard",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        16
+      ],
+      "hp": {
+        "average": 11,
+        "formula": "2d8 + 2"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 13,
+      "dex": 12,
+      "con": 12,
+      "int": 10,
+      "wis": 11,
+      "cha": 10,
+      "passive": 12,
+      "languages": [
+        "Common",
+        "Elvish"
+      ],
+      "cr": "1/8",
+      "skill": {
+        "perception": "+2"
+      },
+      "action": [
+        {
+          "name": "Spear",
+          "entries": [
+            "{@atk mw,rw} {@hit 3} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d6 + 1}) Piercing damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kenji Sato",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        15
+      ],
+      "hp": {
+        "average": 52,
+        "formula": "8d8 + 16"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 15,
+      "dex": 16,
+      "con": 14,
+      "int": 14,
+      "wis": 11,
+      "cha": 14,
+      "passive": 10,
+      "languages": [
+        "Common",
+        "Thieves’ Cant"
+      ],
+      "cr": "2",
+      "save": {
+        "str": "+4",
+        "dex": "+5",
+        "wis": "+2"
+      },
+      "skill": {
+        "athletics": "+4",
+        "deception": "+4"
+      },
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Two attacks with Electrosabre or Heavy Blaster, in any combination (one blaster shot per action)."
+          ]
+        },
+        {
+          "name": "Electrosabre",
+          "entries": [
+            "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) Lightning damage."
+          ]
+        },
+        {
+          "name": "Heavy Blaster",
+          "entries": [
+            "{@atk rw} {@hit 5} to hit, range 30/90 ft., one target. {@h}8 ({@damage 1d10 + 3}) Force damage."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Parry",
+          "entries": [
+            "Reaction to a melee hit while wielding the blade; +2 AC against the attack."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spy",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        12
+      ],
+      "hp": {
+        "average": 27,
+        "formula": "6d8"
+      },
+      "speed": {
+        "walk": 30,
+        "climb": 30
+      },
+      "str": 10,
+      "dex": 15,
+      "con": 10,
+      "int": 12,
+      "wis": 14,
+      "cha": 16,
+      "passive": 16,
+      "languages": [
+        "Common",
+        "Shou"
+      ],
+      "cr": "1",
+      "skill": {
+        "deception": "+5",
+        "insight": "+4",
+        "investigation": "+5",
+        "perception": "+6",
+        "sleight of hand": "+4",
+        "stealth": "+6"
+      },
+      "action": [
+        {
+          "name": "Vibro Cutter",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) Piercing damage plus 7 ({@damage 2d6}) Poison damage."
+          ]
+        },
+        {
+          "name": "Light Blaster",
+          "entries": [
+            "{@atk rw} {@hit 4} to hit, range 30/120 ft., one target. {@h}5 ({@damage 1d6 + 2}) Force damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Cunning Action",
+          "entries": [
+            "Dash, Disengage, or Hide as a Bonus Action."
+          ]
+        }
+      ],
+      "initiative": {
+        "proficiency": 1
+      }
+    },
+    {
+      "name": "Scout",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": "humanoid",
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        13
+      ],
+      "hp": {
+        "average": 16,
+        "formula": "3d8 + 3"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 11,
+      "dex": 14,
+      "con": 12,
+      "int": 11,
+      "wis": 13,
+      "cha": 11,
+      "passive": 15,
+      "languages": [
+        "Common",
+        "Shou"
+      ],
+      "cr": "1/2",
+      "skill": {
+        "nature": "+4",
+        "perception": "+5",
+        "stealth": "+6",
+        "survival": "+5"
+      },
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Two attacks using Vibro Cutter or Precision Laser Carbine."
+          ]
+        },
+        {
+          "name": "Vibro Cutter",
+          "entries": [
+            "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) Piercing damage."
+          ]
+        },
+        {
+          "name": "Precision Laser Carbine",
+          "entries": [
+            "{@atk rw} {@hit 4} to hit, range 150/600 ft., one target. {@h}6 ({@damage 1d8 + 2}) Radiant damage."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nyx Drummer",
+      "source": "AHLS01",
+      "size": [
+        "M"
+      ],
+      "type": {
+        "type": "ooze",
+        "tags": [
+          "Plasmoid"
+        ]
+      },
+      "alignment": [
+        "N"
+      ],
+      "ac": [
+        12
+      ],
+      "hp": {
+        "average": 27,
+        "formula": "6d8"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 10,
+      "dex": 14,
+      "con": 10,
+      "int": 10,
+      "wis": 14,
+      "cha": 10,
+      "passive": 12,
+      "languages": [
+        "Common"
+      ],
+      "cr": {
+        "cr": "0",
+        "xp": 0
+      },
+      "resist": [
+        "acid",
+        "poison"
+      ],
+      "senses": [
+        "darkvision 60 ft."
+      ],
+      "trait": [
+        {
+          "name": "Amorphous",
+          "entries": [
+            "Can pass through a 1-inch opening if wearing and carrying nothing."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Unarmed Strike",
+          "entries": [
+            "{@atk mw} {@hit 2} to hit, reach 5 ft., one target. {@h}1 Bludgeoning damage. Normally avoids fighting."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ancient Pit Bulette",
+      "source": "AHLS02",
+      "size": [
+        "L"
+      ],
+      "type": "monstrosity",
+      "alignment": [
+        "U"
+      ],
+      "ac": [
+        17
+      ],
+      "hp": {
+        "special": "120 (fixed; see encounter scaling)"
+      },
+      "speed": {
+        "walk": 40,
+        "burrow": 40
+      },
+      "str": 19,
+      "dex": 11,
+      "con": 21,
+      "int": 2,
+      "wis": 10,
+      "cha": 5,
+      "skill": {
+        "perception": "+6"
+      },
+      "senses": [
+        "darkvision 60 ft.",
+        "tremorsense 120 ft."
+      ],
+      "passive": 16,
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Salvation encounter adjustment",
+          "entries": [
+            "Use fixed 120 HP by default, or 94/135 before initiative based on the party. CR 5 is the official base rating; custom HP has not been assigned a recalculated CR. The creature cannot cross the powered spherical boundary."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Makes two Bite attacks. Once per combat, it may replace one Bite with Seismic Rupture (not an additional attack)."
+          ]
+        },
+        {
+          "name": "Bite",
+          "entries": [
+            "{@atk mw} {@hit 7} to hit, reach 5 feet, one target. {@h}17 ({@damage 2d12 + 4}) piercing damage."
+          ]
+        },
+        {
+          "name": "Seismic Rupture (1/Combat)",
+          "entries": [
+            "Replace one Bite in Multiattack. One grounded creature within 15 feet on the same solid surface and inside the containment sphere automatically takes {@damage 2d8} bludgeoning damage. No attack roll or saving throw. Flying creatures are unaffected. The other Bite is made normally."
+          ]
+        },
+        {
+          "name": "Deadly Leap",
+          "entries": [
+            "Spend 5 feet of movement to jump up to 15 feet into a space holding one or more Large or smaller creatures. Each makes a {@dc 15} Dexterity save. Roll {@damage 3d12} bludgeoning damage once for all affected creatures. Failure: full damage and {@condition prone}. Success: half damage (round down) and pushed 5 feet away. Check for a legal adjacent 2 × 2 footprint even if all targets fail; settle there without overlap. If the push is blocked, stop at the nearest legal square inside the sphere; no extra damage."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Leap",
+          "entries": [
+            "Spend 10 feet of movement to jump up to 30 feet."
+          ]
+        }
+      ],
+      "environment": [
+        "hill",
+        "mountain"
+      ]
+    }
+  ]
+}
