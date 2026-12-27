@@ -19,7 +19,7 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "0.15",
+        "version": "0.16",
         "dateReleased": "2026-12-26"
       }
     ],
@@ -2098,7 +2098,7 @@
               "name": "Choosing an approach",
               "entries": [
                 "Enter to fight or follow the southern path around to the eastern wreck (7A). Explain the one-way entry and blocked attacks before crossing.",
-                "The beast starts underground at B2. Footsteps or banging scrap draw it toward the disturbance. Roll initiative when a character enters or deliberately lures it out. Investigating the east wreck quietly does not start combat. Use the encounter on the next spread."
+                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use the encounter on the next spread."
               ]
             }
           ]
@@ -2160,8 +2160,8 @@
                   "type": "list",
                   "items": [
                     "Lay out the illustrated arena, keeping the hidden vault out of sight. Use Map 1 on the facing page for DM placement.",
-                    "Place the bulette at C29–30/R16–17 in the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
-                    "Choose starting HP before initiative: 120 standard; 94 for a depleted or smaller crew; 135 for a deliberately harder encounter.",
+                    "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
+                    "Choose starting HP before initiative: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter (untested). Target five to six rounds; simplified simulation averaged 5.57 rounds at 210 HP, not a full tactical validation.",
                     "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the field."
                   ]
                 }
@@ -2287,7 +2287,7 @@
               "type": "entries",
               "name": "Each turn",
               "entries": [
-                "{@b 1. Move.} Use as much of its 40 ft movement as terrain permits. From B2, burrow toward the Core or a reachable intruder. Ascend for 5 ft. Sand erupts as its armor breaks the surface. Prioritize creatures approaching or handling the collar; do not remain rooted there.",
+                "{@b 1. Move.} Use as much of its 40 ft movement as terrain permits. On its first turn it starts exposed above B2; move toward the Core or a reachable intruder. On later turns, if underground, ascend for 5 ft. Prioritize creatures approaching or handling the collar; do not remain rooted there.",
                 "{@b 2. Attack.} Bite twice, or use Deadly Leap against a cluster. Save Seismic Rupture for the wielder of the powerful laser rifle when grounded, on the same surface, within 15 ft. It slams its forelimbs down and a crack races toward the target. If that target is ineligible, keep Rupture in reserve. Do not invent a longer reach.",
                 "{@b 3. Reposition.} Split the remaining movement around attacks. Leap as a bonus action to cover ground (10 ft cost); descend for 5 ft when possible, moving back toward the Core. Describe surface tremors. It cannot attack from total cover underground; let characters Ready attacks for a visible, in-range emergence and take legal opportunity attacks when it leaves reach. No extra attacks or free movement."
               ]
@@ -2350,7 +2350,7 @@
           "name": "6D. The Ancient Pit Bulette",
           "entries": [
             "{@b Large Monstrosity, Unaligned • Base CR 5 (1,800 XP)}",
-            "{@b AC} 17 • {@b HP} 120 (fixed; see 6) • {@b Initiative} +0",
+            "{@b AC} 17 • {@b HP} 210 (fixed; see 6) • {@b Initiative} +0",
             "{@b Speed} 40 ft, Burrow 40 ft (combined movement budget)",
             {
               "type": "table",
@@ -3326,7 +3326,7 @@
         17
       ],
       "hp": {
-        "special": "120 (fixed; see encounter scaling)"
+        "special": "210 (fixed; see encounter scaling)"
       },
       "speed": {
         "walk": 40,
@@ -3351,7 +3351,7 @@
         {
           "name": "Salvation encounter adjustment",
           "entries": [
-            "Use fixed 120 HP by default, or 94/135 before initiative based on the party. CR 5 is the official base rating; custom HP has not been assigned a recalculated CR. The creature cannot cross the powered spherical boundary."
+            "Use fixed 210 HP by default, or 150/240 before initiative based on the party (240 untested). CR 5 is the official base rating; custom HP has not been assigned a recalculated CR. The creature cannot cross the powered spherical boundary."
           ]
         }
       ],
