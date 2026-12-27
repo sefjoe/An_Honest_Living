@@ -19,13 +19,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "0.16",
+        "version": "0.17",
         "dateReleased": "2026-12-26"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798302240
+    "dateLastModified": 1798397820
   },
   "adventure": [
     {
@@ -139,7 +139,8 @@
         {
           "name": "An Honest Living",
           "headers": [
-            "Chapter II: Salvation"
+            "Chapter II: Salvation",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -148,17 +149,22 @@
             "Background",
             "The secret of Salvation",
             "Running the chapter",
-            "Before the players arrive"
+            "Before the players arrive",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "1. Aboard the Dragonfly"
+          "name": "1. Aboard the Dragonfly",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
           "name": "1.1. The captain's quarters",
           "headers": [
             "Read aloud when someone enters",
-            "Approaching the moon"
+            "Approaching the moon",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -166,7 +172,8 @@
           "headers": [
             "Personal property",
             "Papers belonging to the Dragonfly",
-            "Handout A: Chris's will"
+            "Handout A: Chris's will",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -175,28 +182,37 @@
             "Read aloud on approach",
             "The dock children",
             "A custom of mourning",
-            "Finding a way through town"
+            "Finding a way through town",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "Town map: Salvation"
+          "name": "Town map: Salvation",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
-          "name": "Market district: close view"
+          "name": "Market district map",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
           "name": "2A. The salvage market",
           "headers": [
             "A day's work",
             "Speaking with the workers",
-            "Beyond the stalls"
+            "Beyond the stalls",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "2B. Exploring Salvation",
           "headers": [
             "Places to visit",
-            "News and local reactions"
+            "News and local reactions",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -204,13 +220,15 @@
           "headers": [
             "Read aloud on entering",
             "At a nearby table",
-            "Moving on"
+            "Moving on",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "3. Jenny's Scrap",
           "headers": [
-            "Read aloud on approach"
+            "Read aloud on approach",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -219,13 +237,15 @@
             "Read aloud when the crew enters",
             "Read aloud when the Core is identified",
             "What Jenny knows",
-            "Supplies and directions"
+            "Supplies and directions",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "3B. Edran Voss",
           "headers": [
-            "An invitation"
+            "An invitation",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -233,20 +253,23 @@
           "headers": [
             "What Voss wants",
             "Voss's answers",
-            "Leaving the office"
+            "Leaving the office",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "4. Sheriff",
           "headers": [
-            "Read aloud on entering"
+            "Read aloud on entering",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "4A. A private conversation",
           "headers": [
             "The key",
-            "A favor"
+            "A favor",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -254,7 +277,8 @@
           "headers": [
             "Why Voss won't stay dead",
             "The resistance's plan",
-            "Departure for the Pit"
+            "Departure for the Pit",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -262,35 +286,51 @@
           "headers": [
             "The checkpoint",
             "Among the wrecks",
-            "The end of the track"
+            "The end of the track",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "5A. The Pit threshold",
           "headers": [
             "Examining the field",
-            "Choosing an approach"
+            "Choosing an approach",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6A-2. Coordinate key"
+          "name": "6A-1. Pit player arena (player map)",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
           "name": "6. The Pit: combat dashboard",
           "headers": [
             "Objective and setup",
             "At the table",
-            "Critical decisions"
+            "Critical decisions",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6A. Illustrated DM mat guide"
+          "name": "6A. Pit illustrated DM mat (DM only)",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "6A-2. Pit coordinate key (DM only)",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
           "name": "6B. Locations in the Pit",
           "headers": [
             "Interacting with the terrain",
-            "Using the map"
+            "Using the map",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -298,7 +338,8 @@
           "headers": [
             "Each turn",
             "Changes during the fight",
-            "Record the fight"
+            "Record the fight",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -306,7 +347,8 @@
           "headers": [
             "Actions",
             "Bonus action",
-            "Running the creature"
+            "Running the creature",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -314,14 +356,16 @@
           "headers": [
             "Extraction",
             "Complications",
-            "Leaving the cavern"
+            "Leaving the cavern",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "7A. The spirit jar",
           "headers": [
             "The hidden hatch",
-            "Inside the vault"
+            "Inside the vault",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -329,34 +373,39 @@
           "headers": [
             "Read aloud on examining the dais",
             "Taking or destroying the jar",
-            "Back to the surface"
+            "Back to the surface",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "7B. Report to Sheriff",
           "headers": [
-            "Resolve the situation"
+            "Resolve the situation",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "7C. The uprising",
           "headers": [
             "Read aloud if the crew follows to the market",
-            "Give the crew something to do"
+            "Give the crew something to do",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "7C-1. The repair bay",
           "headers": [
             "Read aloud if approaching the repair bay",
-            "The confrontation"
+            "The confrontation",
+            "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "7D. A free Salvation",
           "headers": [
             "What changes",
-            "Leaving town"
+            "Leaving town",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -365,11 +414,9 @@
             "The next component",
             "Advancement",
             "Session record",
-            "Credits and rules"
+            "Credits and rules",
+            "DM navigation — next scene / reference"
           ]
-        },
-        {
-          "name": "6A-1. The Pit: player arena"
         }
       ],
       "storyline": "An Honest Living"
@@ -1282,6 +1329,19 @@
                 "{@b DUNGEON MASTER EDITION • SPELLJAMMER • LEVEL 4}",
                 "A salvage town. A tyrant who cannot die. A guardian that must never escape."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Adventure overview|AHLS02|1}",
+                    "{@adventure Start aboard the Dragonfly|AHLS02|2}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1337,6 +1397,25 @@
                 },
                 "{@b Pacing.} Plan roughly four hours: about an hour in town, 60–75 minutes for mobile guardian combat, plus the ship, approach, vault and resolution. Omit the optional audience or extra yard obstacle if short on time."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Start: aboard the Dragonfly|AHLS02|2}",
+                    "{@adventure Jump to arrival|AHLS02|5}",
+                    "{@adventure Sheriff|AHLS02|15}",
+                    "{@adventure Pit threshold|AHLS02|19}",
+                    "{@adventure Combat|AHLS02|21}",
+                    "{@adventure Resolution|AHLS02|30}",
+                    "{@adventure Departure|AHLS02|34}",
+                    "{@adventure Town map|AHLS02|6}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1362,7 +1441,21 @@
                 "The Dragonfly creaks softly as she sails through Wildspace. At the chart table the orrery marks a course toward the second moon of K-17's sixth planet. The coordinates you deciphered on Bral point to that moon. Somewhere there is the Aether Core, the next component of the Helm of Authority. The captain's chair is empty."
               ]
             },
-            "The ship's ownership papers are still in Chris's quarters. When someone needs them or asks about his things, take the crew below; the choice of captain is theirs. They can postpone the decision and visit the cabin later (1.1). If no one wishes to search the cabin, continue to the arrival in area 2."
+            "The ship's ownership papers are still in Chris's quarters. When someone needs them or asks about his things, take the crew below; the choice of captain is theirs. They can postpone the decision and visit the cabin later (1.1). If no one wishes to search the cabin, continue to the arrival in area 2.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If visiting Chris's cabin|AHLS02|3}",
+                    "{@adventure Belongings and will handout|AHLS02|4}",
+                    "{@adventure If skipping the cabin / when ready to land|AHLS02|5}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -1394,12 +1487,25 @@
             },
             "Chris was born aboard this vessel to traveling performers. He inherited the Dragonfly when his family died, at seventeen. His belongings date from those years and the voyages since.",
             "{@b The letter.} Opening the envelope reveals Chris's last will and testament. Give the players Handout A, or read the text in area 1A. They may open and read it privately or take it to the other crew members.",
-            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See area 1A for the full inventory. His carried equipment remains on Bral.",
+            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See {@adventure area 1A|AHLS02|4} for the full inventory. His carried equipment remains on Bral.",
             {
               "type": "entries",
               "name": "Approaching the moon",
               "entries": [
-                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at area 2 when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
+                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at {@adventure area 2|AHLS02|5} when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Inventory and Chris's will|AHLS02|4}",
+                    "{@adventure When the moon is reached: land|AHLS02|5}"
+                  ]
+                }
               ]
             }
           ]
@@ -1459,6 +1565,19 @@
                 },
                 "The letter passes the Dragonfly to the crew collectively, who choose their captain. It is not a pardon for the charges on Bral. Any belongings the crew does not take remain aboard. Handout A is also provided separately for the players."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Return to cabin|AHLS02|3}",
+                    "{@adventure When finished aboard: land|AHLS02|5}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1499,7 +1618,7 @@
                     "A child with four arms catches the docking rope with two and waves a tin of polish with the others. “Shine your ship, Captain? Best shine on this rock.” Behind the child, workers cut plates from a shattered vessel. The air smells of hot metal, oil and fresh bread."
                   ]
                 },
-                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager (area 3).",
+                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager ({@adventure area 3|AHLS02|11}).",
                 "The child leads willing visitors through the market (2A). If the crew prefers to find Jenny on their own, the child points across the stalls to her crooked shop sign."
               ]
             },
@@ -1516,6 +1635,23 @@
               "name": "Finding a way through town",
               "entries": [
                 "Show the Town Map. The main road runs inland from the landing field into the market (8), with the Gray Beyond Tavern (3) and repair bay (4) by the berths. Homes fill the lanes behind the shops. Jenny's shop (12) lies across the square, past the stalls; Sheriff’s office stands north of the square and the company offices stand on its south side. The yard road forks downhill past the old hoists. Ask the clerk about old wrecks and he directs the crew to Jenny or the company offices (2B)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Show town map|AHLS02|6}",
+                    "{@adventure Market close-up|AHLS02|7}",
+                    "{@adventure Follow the children through the salvage market|AHLS02|8}",
+                    "{@adventure Explore independently|AHLS02|9}",
+                    "{@adventure Visit the tavern|AHLS02|10}",
+                    "{@adventure Seek company audience|AHLS02|13}"
+                  ]
+                }
               ]
             }
           ]
@@ -1535,12 +1671,30 @@
               "title": "Salvation town map — player-safe",
               "maxWidth": 540
             },
-            "The residential lanes and family courts surround the public market. Workers' bunkhouses occupy the southwest edge of the landing field. The public yard road runs past the hoists, bell and checkpoint toward the Pit (17). No tactical scale is implied."
+            "The residential lanes and family courts surround the public market. Workers' bunkhouses occupy the southwest edge of the landing field. The public yard road runs past the hoists, bell and checkpoint toward the Pit (17). No tactical scale is implied.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Return to the landing scene|AHLS02|5}",
+                    "{@adventure Buying counter and bakery (5–8)|AHLS02|8}",
+                    "{@adventure Tavern (3)|AHLS02|10}",
+                    "{@adventure Jenny's shop (12)|AHLS02|11}",
+                    "{@adventure Sheriff (9)|AHLS02|15}",
+                    "{@adventure Company offices (11)|AHLS02|13}",
+                    "{@adventure Yard road / checkpoint (13–17)|AHLS02|18}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
           "type": "section",
-          "name": "Market district: close view",
+          "name": "Market district map",
           "entries": [
             {
               "type": "image",
@@ -1553,7 +1707,25 @@
               "title": "Market district — player-safe",
               "maxWidth": 540
             },
-            "Follow the route from the landing field (1) past the company buying counter (5) and independent bread stall (6), through the market square (8), to Jenny's shop (12). Sheriff's office (9) is on the north side and the company offices (11) on the south side."
+            "Follow the route from the landing field (1) past the company buying counter (5) and independent bread stall (6), through the market square (8), to Jenny's shop (12). Sheriff's office (9) is on the north side and the company offices (11) on the south side.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Full town map|AHLS02|6}",
+                    "{@adventure Market scene (5–8)|AHLS02|8}",
+                    "{@adventure Tavern (3)|AHLS02|10}",
+                    "{@adventure Jenny's shop (12)|AHLS02|11}",
+                    "{@adventure Sheriff (9)|AHLS02|15}",
+                    "{@adventure Company offices (11)|AHLS02|13}",
+                    "{@adventure Yard road / checkpoint (13–17)|AHLS02|18}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -1606,6 +1778,23 @@
               "entries": [
                 "The child points to the crooked sign beyond the stalls: “That's Gran's!” Without an escort, follow the salvager's directions or town map. Continue at Jenny's shop (3), or 2B if exploring."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Show market map|AHLS02|7}",
+                    "{@adventure Follow the child or directions to Jenny|AHLS02|11}",
+                    "{@adventure Explore the town|AHLS02|9}",
+                    "{@adventure Accept company audience|AHLS02|13}",
+                    "{@adventure Visit Sheriff directly|AHLS02|15}",
+                    "{@adventure Follow the public yard road|AHLS02|18}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1618,7 +1807,7 @@
               "name": "Places to visit",
               "entries": [
                 "{@b Landing field (1–2, 4).} Rope posts ring the berths. Shipwrights straighten bent fittings in the repair bay; dock workers are hauling cargo beside the company booth. Docking costs 5 gp. The clerk arranges repairs, supplies and directions. The children know Jenny; the clerk knows access to the Pit is restricted.",
-                "{@b Gray Beyond Tavern (3).} Just off the landing road; use area 2C if the crew goes inside.",
+                "{@b Gray Beyond Tavern (3).} Just off the landing road; use {@adventure area 2C|AHLS02|10} if the crew goes inside.",
                 "{@b Salvage market (5–8).} Independent stalls sell ordinary repair materials, gear and food at listed PHB prices. Company outlets take their own credit. See the exchange at the neighboring buying counter and bread stall (2A). Merchants can point out Jenny's.",
                 "{@b Jenny's Scrap (12).} The curved hull beyond the stalls houses Jenny's fittings and tools. She remembers the Core (3).",
                 "{@b Sheriff's office (9).} A battered desk and handwritten complaints are visible through the window. Sheriff hears wage and cargo disputes and will discuss the crystal privately (4).",
@@ -1633,6 +1822,25 @@
               "entries": [
                 "Workers remember failed revolts; Jenny remembers the original disaster. Sheriff knows why Voss kept returning.",
                 "If the crew asks openly at the company counter, a clerk reports the inquiry to Voss and offers an audience. Sheriff hears of visitors seeking the Pit from the dock children or local workers. If they skip his office, he approaches in the market or sends a dock worker: “If you're after the crystal, speak to me before you go down there.” The public notice also gives a direct route to the yard (5)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Show full town map|AHLS02|6}",
+                    "{@adventure Market|AHLS02|8}",
+                    "{@adventure Tavern|AHLS02|10}",
+                    "{@adventure Jenny|AHLS02|11}",
+                    "{@adventure Sheriff|AHLS02|15}",
+                    "{@adventure Voss|AHLS02|13}",
+                    "{@adventure Direct route to the Pit|AHLS02|18}",
+                    "{@adventure Back to the landing field|AHLS02|5}"
+                  ]
+                }
               ]
             }
           ]
@@ -1678,6 +1886,21 @@
               "entries": [
                 "The keeper points to the landing road for the ship, across the square for Jenny, or to Sheriff's office on the north side. None of these conversations is required to locate the Core."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Ask directions to Jenny|AHLS02|11}",
+                    "{@adventure Follow the tip about getting a pass|AHLS02|15}",
+                    "{@adventure Market|AHLS02|8}",
+                    "{@adventure Return to the landing field|AHLS02|5}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1721,7 +1944,20 @@
               "maxWidth": 540
             },
             "Grandma Jenny is an elderly dwarf and retired salvager. She adopted the thri-kreen children who now polish ships for pocket money. She was young when Voss imprisoned the bulette. She remembers how the town used to be and is proud of the people who have built lives out of old wrecks.",
-            "Jenny is warm but practical. Strangers asking about old salvage interest her; anyone proposing to endanger the town meets firm questions rather than immediate hostility. Her goodwill does not depend on buying something."
+            "Jenny is warm but practical. Strangers asking about old salvage interest her; anyone proposing to endanger the town meets firm questions rather than immediate hostility. Her goodwill does not depend on buying something.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Enter the shop|AHLS02|12}",
+                    "{@adventure Return to exploring the town|AHLS02|9}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -1782,6 +2018,21 @@
               "entries": [
                 "Jenny sells ordinary tools, rope, crowbars, iron spikes, oil, repair supplies (PHB prices) and two Potions of Healing (50 gp each; 2d4+2 HP). If they intend to visit the Pit, she points across the square: “Talk to Sheriff. He knows the grounds and can get you through the company gate.” She sends a grandchild ahead to tell him visitors are coming (4). The crew can go themselves or seek a company audience (3B)."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Follow Jenny's directions to Sheriff|AHLS02|15}",
+                    "{@adventure Visit the company offices instead|AHLS02|13}",
+                    "{@adventure Proceed independently to the old yard|AHLS02|18}",
+                    "{@adventure Explore elsewhere|AHLS02|9}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1832,6 +2083,21 @@
                 "Voss looks unmistakably like the adult wizard in the founder's statue, even though the statue commemorates events almost two centuries ago. The human form is an illusion concealing the lich. He sees the town as his creation and the Core as his property. He genuinely fears releasing the bulette; he is far more afraid of the crew discovering his jar.",
                 "If the crew only asks general questions, Voss answers politely; the clerk shows them back to the square when the audience ends. If they mention retrieving the crystal or detect undeath, see 3C. The audience is optional."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If they mention recovering the Core or detect undeath|AHLS02|14}",
+                    "{@adventure If they decline or leave: visit Sheriff|AHLS02|15}",
+                    "{@adventure Return to the square|AHLS02|9}",
+                    "{@adventure Go to the yard directly|AHLS02|18}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1870,6 +2136,21 @@
                 "If the crew accepts the bargain, Voss tells the clerk to arrange food and minor repairs and pays 50 gp total, expecting them to depart. If they refuse or later break the agreement, he directs the clerk to restrict the yard. He does not imprison visitors.",
                 "If Sheriff has received Jenny's message or heard about the inquiry from workers, he waits near the market and approaches after visitors leave the office. “If you're still thinking about that crystal, come by my office first.” Otherwise he can be found through local directions (2B, 2C). If the crew declines, the public road and notice give them a route to the Pit (5).",
                 "{@b If attacked.} Voss calls for his company guards and tries to drive the attackers off before retreating. Use the 2025 Lich (CR 21) and Guard stat blocks if combat occurs. Sheriff moves civilians to safety. This is a dangerous optional confrontation, not the chapter's balanced encounter. Voss returns in 1d10 days if his jar survives."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure After leaving the office: speak to Sheriff|AHLS02|15}",
+                    "{@adventure Go straight to the yard|AHLS02|18}",
+                    "{@adventure Continue exploring|AHLS02|9}",
+                    "{@adventure If they accept the bargain and choose to leave|AHLS02|34}"
+                  ]
+                }
               ]
             }
           ]
@@ -1914,7 +2195,21 @@
               "maxWidth": 540
             },
             "If Jenny sent word, Sheriff knows only that visitors are asking about the crystal. Otherwise he asks what brings them in. If they mention the Pit or confirm their interest in the Aether Core, he checks the window, shuts the front door and says, “Come on back. We can talk there.”",
-            "If they just want a permit or directions, Sheriff can give authorization for the outer yard; he doesn't disclose the resistance's plans to strangers who have no interest in the crystal. The crew can leave at any time. If they ask to talk further, continue in area 4A."
+            "If they just want a permit or directions, Sheriff can give authorization for the outer yard; he doesn't disclose the resistance's plans to strangers who have no interest in the crystal. The crew can leave at any time. If they ask to talk further, continue in area 4A.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If they discuss recovering the Core: go to the private room|AHLS02|16}",
+                    "{@adventure With or without authorization: proceed to the yard|AHLS02|18}",
+                    "{@adventure Go back into town|AHLS02|9}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -1957,6 +2252,20 @@
               "name": "A favor",
               "entries": [
                 "Once the crew understands the risk, Sheriff asks if they would hear him out about Voss. “You're going down there anyway. There's something else I'd like you to look for.” If the crew refuses, he respects that decision; skip to Departure for the Pit in 4B and omit the hatch directions. If they agree, explain his suspicion in 4B."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If they hear the favor: explain the resistance plan|AHLS02|17}",
+                    "{@adventure If they refuse the favor: use Departure for the Pit only|AHLS02|17}",
+                    "{@adventure If they already have directions and leave|AHLS02|18}"
+                  ]
+                }
               ]
             }
           ]
@@ -2001,6 +2310,20 @@
                 },
                 "If they accepted his favor, he adds, “That hatch I told you about is behind the wreck on the far side. Stay outside the light to get to it.”",
                 "He sends a dock runner ahead to give the company workers his authorization. Use the town map (13–17) and area 5. If the crew warns Voss, the company tightens the checkpoint and Voss avoids the repair bay; the immediate uprising is cancelled. Sheriff can still point out the detour around the outer wrecks. See 7B for delayed resolution."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Follow the yard road past the hoists and bell|AHLS02|18}",
+                    "{@adventure Pit threshold reference|AHLS02|19}",
+                    "{@adventure Return to Sheriff after the cavern|AHLS02|30}"
+                  ]
+                }
               ]
             }
           ]
@@ -2050,6 +2373,20 @@
               "entries": [
                 "The path narrows between weathered hulls and enters a short rock tunnel. Beyond its mouth the cavern floor opens up; a violet light glows ahead. Stop the characters here before anyone crosses the containment boundary. Continue at 5A."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Follow the track into the cavern|AHLS02|19}",
+                    "{@adventure Return to Sheriff for authorization|AHLS02|15}",
+                    "{@adventure Town map / yard road|AHLS02|6}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2076,7 +2413,7 @@
               ]
             },
             "A brass plaque at the mouth of the cavern is scratched but readable: “CONTAINMENT ACTIVE. LIVING CREATURES AND CARRIED GEAR MAY ENTER. NOTHING MAY EXIT. DO NOT REMOVE CRYSTAL.” The enclosing light continues into the rock; the beetle cannot crawl through it. The warning is apparent before any character crosses.",
-            "Show the player arena (Map 1). If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
+            "Show {@adventure the player arena (Map 1, player-safe)|AHLS02|20}. If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
             {
               "type": "entries",
               "name": "Examining the field",
@@ -2098,53 +2435,57 @@
               "name": "Choosing an approach",
               "entries": [
                 "Enter to fight or follow the southern path around to the eastern wreck (7A). Explain the one-way entry and blocked attacks before crossing.",
-                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use the encounter on the next spread."
+                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use {@adventure the combat dashboard (6)|AHLS02|21}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Show the player arena before crossing|AHLS02|20}",
+                    "{@adventure Enter the sphere or deliberately lure the beast: combat|AHLS02|21}",
+                    "{@adventure Quietly follow the perimeter to the east wreck|AHLS02|28}",
+                    "{@adventure Core lock and extraction procedure (reference)|AHLS02|27}"
+                  ]
+                }
               ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "6A-2. Coordinate key",
+          "name": "6A-1. Pit player arena (player map)",
           "entries": [
-            "{@b DM ONLY · 1 SQUARE = 5 FT}",
+            "{@b MAP 1 · PLAYER-SAFE · 32 × 24 SQUARES · 5 FT PER SQUARE}",
             {
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_DM.png"
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_Player.png"
               },
-              "width": 2600,
-              "height": 2430,
-              "title": "DM-only coordinate key",
+              "width": 2048,
+              "height": 1536,
+              "title": "The Pit — player arena only",
               "maxWidth": 540
             },
+            "The western opening, two raised salvage decks, three burrows, eastern wreck and containment ring are visible. The central crystal sits on its brass mounting collar. The concealed passage and vault are absent. The original full-resolution image is supplied separately for player display.",
             {
-              "type": "table",
-              "colLabels": [
-                "Mark",
-                "Location on 48 × 36 mat"
-              ],
-              "rows": [
-                [
-                  "A",
-                  "West entrance C5–6/R17–18"
-                ],
-                [
-                  "B1 / B2 / B3",
-                  "C16–17/R11; C29–30/R16–17; C15/R24"
-                ],
-                [
-                  "C / D",
-                  "Core C21/R18; two decks 10 ft above the floor"
-                ],
-                [
-                  "S / P",
-                  "East hatch C35/R18; jar dais C43/R18"
-                ]
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Back to the threshold|AHLS02|19}",
+                    "{@adventure Begin combat when triggered|AHLS02|21}",
+                    "{@adventure Go around the sphere to the wreck|AHLS02|28}"
+                  ]
+                }
               ]
-            },
-            "Field diameter 19 squares (95 ft). Vault C39–47/R14–22, 9×9 including border."
+            }
           ]
         },
         {
@@ -2159,7 +2500,7 @@
                 {
                   "type": "list",
                   "items": [
-                    "Lay out the illustrated arena, keeping the hidden vault out of sight. Use Map 1 on the facing page for DM placement.",
+                    "Lay out the illustrated arena, keeping the hidden vault out of sight. Use {@adventure Map 2: illustrated DM mat|AHLS02|22} for DM placement and {@adventure Map 3: coordinate key|AHLS02|23} for exact squares.",
                     "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
                     "Choose starting HP before initiative: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter (untested). Target five to six rounds; simplified simulation averaged 5.57 rounds at 210 HP, not a full tactical validation.",
                     "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the field."
@@ -2209,14 +2550,32 @@
                 "{@b Guardian:} contained / secured / defeated / escaped",
                 "{@b Jar:} intact / carried / destroyed"
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Player arena|AHLS02|20}",
+                    "{@adventure Illustrated DM mat (keep private)|AHLS02|22}",
+                    "{@adventure DM coordinate key|AHLS02|23}",
+                    "{@adventure Terrain and location key|AHLS02|24}",
+                    "{@adventure Guardian turn procedure|AHLS02|25}",
+                    "{@adventure Stat block|AHLS02|26}",
+                    "{@adventure When secured or defeated: release the Core|AHLS02|27}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "6A. Illustrated DM mat guide",
+          "name": "6A. Pit illustrated DM mat (DM only)",
           "entries": [
-            "{@b MAP 1 · DM ONLY · 48 × 36 MAT · 5 FT PER SQUARE}",
+            "{@b MAP 2 · DM ONLY · 48 × 36 MAT · 5 FT PER SQUARE}",
             {
               "type": "image",
               "href": {
@@ -2228,7 +2587,80 @@
               "title": "DM-only illustrated mat — reveal vault only on discovery",
               "maxWidth": 540
             },
-            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; the coordinate key immediately precedes the dashboard."
+            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; use {@adventure the coordinate key (Map 3)|AHLS02|23} for exact squares.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Back to combat dashboard|AHLS02|21}",
+                    "{@adventure Exact coordinates|AHLS02|23}",
+                    "{@adventure Terrain|AHLS02|24}",
+                    "{@adventure Player-safe arena|AHLS02|20}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "6A-2. Pit coordinate key (DM only)",
+          "entries": [
+            "{@b MAP 3 · DM ONLY · 1 SQUARE = 5 FT}",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_DM.png"
+              },
+              "width": 2600,
+              "height": 2430,
+              "title": "DM-only coordinate key",
+              "maxWidth": 540
+            },
+            {
+              "type": "table",
+              "colLabels": [
+                "Mark",
+                "Location on 48 × 36 mat"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "West entrance C5–6/R17–18"
+                ],
+                [
+                  "B1 / B2 / B3",
+                  "C16–17/R11; C29–30/R16–17; C15/R24"
+                ],
+                [
+                  "C / D",
+                  "Core C21/R18; two decks 10 ft above the floor"
+                ],
+                [
+                  "S / P",
+                  "East hatch C35/R18; jar dais C43/R18"
+                ]
+              ]
+            },
+            "Field diameter 19 squares (95 ft). Vault C39–47/R14–22, 9×9 including border.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Back to combat dashboard|AHLS02|21}",
+                    "{@adventure Illustrated DM mat|AHLS02|22}",
+                    "{@adventure Terrain and location descriptions|AHLS02|24}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -2263,6 +2695,21 @@
               "name": "Using the map",
               "entries": [
                 "The ring is 19 squares (95 ft) in diameter. Use the full DM mat to locate the features and the coordinate key (6A-2) for exact coordinates. The separate player map shows the 32 × 24 arena without the secret vault or DM-only annotations."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLS02|21}",
+                    "{@adventure Run the guardian|AHLS02|25}",
+                    "{@adventure Release the Core|AHLS02|27}",
+                    "{@adventure East wreck / hidden hatch|AHLS02|28}"
+                  ]
+                }
               ]
             }
           ]
@@ -2342,6 +2789,21 @@
                 },
                 "{@b Rupture used:} [    ]  {@b Bloodied:} [    ]"
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLS02|21}",
+                    "{@adventure Full stat block|AHLS02|26}",
+                    "{@adventure Terrain|AHLS02|24}",
+                    "{@adventure When the guardian is dealt with: extraction|AHLS02|27}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2403,6 +2865,20 @@
               "prop": "monster",
               "name": "Ancient Pit Bulette",
               "source": "AHLS02"
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLS02|21}",
+                    "{@adventure Tactics|AHLS02|25}",
+                    "{@adventure Extraction|AHLS02|27}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2446,6 +2922,20 @@
               "name": "Leaving the cavern",
               "entries": [
                 "Carry the Core out along the west track to the bell (7B), or skirt the ring to the east wreck (7A). If the beast escapes, Sheriff evacuates the town (7B)."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If the guardian is still active: combat dashboard|AHLS02|21}",
+                    "{@adventure Take the Core via the east wreck / investigate the jar|AHLS02|28}",
+                    "{@adventure Return to Sheriff at the bell (including escape fallout)|AHLS02|30}"
+                  ]
+                }
               ]
             }
           ]
@@ -2495,7 +2985,22 @@
                     "Beyond the narrow passage lies a square chamber of dark red stone. Lamps burn in its four corners. On a low dais stands a brass reliquary. Within it a dark glass vessel throbs with a cold point of light. For an instant, a young man's face appears in the glass."
                   ]
                 },
-                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See area 7A-1 to interact with it."
+                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See {@adventure area 7A-1|AHLS02|29} to interact with it."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Once the chamber is discovered: examine the reliquary|AHLS02|29}",
+                    "{@adventure Return to the threshold without entering the sphere|AHLS02|19}",
+                    "{@adventure Fight the guardian|AHLS02|21}",
+                    "{@adventure Report to Sheriff|AHLS02|30}"
+                  ]
+                }
               ]
             }
           ]
@@ -2541,6 +3046,20 @@
               "entries": [
                 "Return through the passage and hatch. If the Core is seated, the crew can skirt the field back to the west threshold to confront the guardian (6), or report to Sheriff at the bell while the guardian remains contained (7B). If they have the Core, they can take both objects back to the bell. Sheriff can destroy the jar when it is handed to him. They need not destroy it in the vault."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If the Core remains seated: fight the guardian|AHLS02|21}",
+                    "{@adventure Extract the Core after securing the guardian|AHLS02|27}",
+                    "{@adventure Return to Sheriff with the jar, or report destruction|AHLS02|30}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2565,6 +3084,22 @@
                   ]
                 },
                 "A contained living bulette is safe for this decision while the sphere remains intact. If the crew leaves without freeing the town, it remains under company rule unless the established resistance conditions have been met. Do not announce a victory the crew has not made possible."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If the jar remains intact or missing: return to the wreck|AHLS02|28}",
+                    "{@adventure If the guardian escaped and the crew intercepts it: combat reference|AHLS02|21}",
+                    "{@adventure Jar destroyed, guardian safe, Voss alive and unwarned: uprising|AHLS02|31}",
+                    "{@adventure If Voss is already permanently dead: free Salvation|AHLS02|33}",
+                    "{@adventure If the crew departs or the uprising must wait|AHLS02|34}"
+                  ]
+                }
               ]
             }
           ]
@@ -2605,6 +3140,20 @@
                 "{@b Guide the families.} A local asks the crew to help bring families from the southern courts through the square and up the landing road to the open berths. No check on an unobstructed route. If the crew agrees, show them where the families are gathering and where they will go.",
                 "{@b Hold the road.} At the repair bay approach, a salvager calls for a hand moving crates. Volunteers use them to block the exits while leaving a route away from the bay for civilians. No check with adequate help."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Show town map and civilian routes|AHLS02|6}",
+                    "{@adventure Follow the workers to the repair bay|AHLS02|32}",
+                    "{@adventure If they leave instead|AHLS02|34}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2642,6 +3191,20 @@
                 "At the bay, the dock foreman hands a clerk a disputed export tally and insists that Voss see the cargo before it is loaded. The clerk returns across the square and brings back Voss, who has no reason to believe his jar has been destroyed. As Voss enters the bay, the retired mage activates the concealed antimagic ward under the machinery. Veterans block the exits and Sheriff leads the attack. Unless the crew intervenes, the veterans destroy Voss's body and the ward burns out, as planned. Skip the ambush if the body has already been destroyed.",
                 "If the crew elects to enter the fight, explain the ward before they cross the threshold: while active, it suppresses magic inside the reinforced bay only, for up to 1 minute; use the effects of Antimagic Field within that space. The mage controls it and can deactivate it early. It does not suppress magic in the open yard or on the market road. Let the crew decide whether to help inside or hold the exits. For direct combat, use the 2025 Lich and Guard references; do not add a compulsory second boss encounter. If their actions disrupt the ward or let Voss escape, do not declare him defeated. Sheriff regroups at the landing field and plans a new opportunity; the town remains under company control. Once Voss is permanently dead, continue at 7D."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If Voss is permanently destroyed|AHLS02|33}",
+                    "{@adventure If Voss escapes or the ambush fails: regroup / report|AHLS02|30}",
+                    "{@adventure Return to the Dragonfly if departing|AHLS02|34}"
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -2668,7 +3231,20 @@
               "type": "entries",
               "name": "Leaving town",
               "entries": [
-                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with area 8 once the crew is ready to depart."
+                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with {@adventure area 8|AHLS02|34} once the crew is ready to depart."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure If the Core remains seated: return to Pit|AHLS02|19}",
+                    "{@adventure When ready: return to ship and depart|AHLS02|34}"
+                  ]
+                }
               ]
             }
           ]
@@ -2741,26 +3317,21 @@
                 "Rules edition: Dungeons & Dragons 2024. Creature references: Bulette and Lich, 2025 Monster Manual. The Ancient Pit Bulette's HP and Seismic Rupture, the containment field and the spirit jar procedure are scenario-specific.",
                 "This work includes material adapted from System Reference Document 5.2.1 by Wizards of the Coast LLC, under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/"
               ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "6A-1. The Pit: player arena",
-          "entries": [
-            "{@b MAP 1 · PLAYER-SAFE · 32 × 24 SQUARES · 5 FT PER SQUARE}",
-            {
-              "type": "image",
-              "href": {
-                "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_Player.png"
-              },
-              "width": 2048,
-              "height": 1536,
-              "title": "The Pit — player arena only",
-              "maxWidth": 540
             },
-            "The western opening, two raised salvage decks, three burrows, eastern wreck and containment ring are visible. The central crystal sits on its brass mounting collar. The concealed passage and vault are absent. The original full-resolution image is supplied separately for player display."
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Ship reference|AHLS02|2}",
+                    "{@adventure If they leave without the Core and return to Salvation|AHLS02|19}",
+                    "{@adventure Adventure overview|AHLS02|1}"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
