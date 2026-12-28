@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.5",
+        "version": "2.6",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798442009
+    "dateLastModified": 1798443342
   },
   "adventure": [
     {
@@ -459,11 +459,13 @@
           "headers": [
             "Starting the fight at the bell",
             "Encounter setup",
+            "Combat dashboard — weakened Voss",
             "Running Voss",
             "Sheriff — stat block",
             "Depleted Voss — encounter stat block",
             "Full-strength Voss — early attack reference",
             "Ending the confrontation",
+            "Searching Voss",
             "DM navigation — next scene / reference"
           ]
         },
@@ -4009,6 +4011,192 @@
             },
             {
               "type": "entries",
+              "name": "Combat dashboard — weakened Voss",
+              "entries": [
+                "{@b HP 73/97 • AC 14 • Initiative +3 • Speed 30 ft. • Spell attack +9 • Spell save DC 17}",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Track",
+                    "Starting state at the salvage bell"
+                  ],
+                  "rows": [
+                    [
+                      "Current HP",
+                      "73 / 97 → ________"
+                    ],
+                    [
+                      "Legendary Resistance",
+                      "1 left [ ] (mark when used; does not refresh each round)"
+                    ],
+                    [
+                      "Legendary action",
+                      "1 available [ ] (refresh at start of Voss's turn)"
+                    ],
+                    [
+                      "Level 1 slots",
+                      "4  [ ] [ ] [ ] [ ]"
+                    ],
+                    [
+                      "Level 2 slots",
+                      "3  [ ] [ ] [ ]"
+                    ],
+                    [
+                      "Level 3 slots",
+                      "1  [ ]"
+                    ],
+                    [
+                      "Level 4–7 slots",
+                      "Spent; unavailable"
+                    ],
+                    [
+                      "Concentration",
+                      "None at start. Spell: __________"
+                    ],
+                    [
+                      "Reconstitution",
+                      "Fire/Radiant since last turn: [ ]"
+                    ],
+                    [
+                      "Jar",
+                      "Intact / destroyed / unknown"
+                    ],
+                    [
+                      "Sheriff",
+                      "5/85 HP → ________ • initiative 10"
+                    ]
+                  ]
+                },
+                "Use these starting values only if the prior duel occurred as described. If the crew attacked earlier, use the full stat block and track actual resources. No legendary action before the first turn unless already available from the ongoing fight.",
+                {
+                  "type": "entries",
+                  "name": "Each round",
+                  "entries": [
+                    {
+                      "type": "list",
+                      "items": [
+                        "{@b Start of Voss's turn:} If Fire or Radiant damage suppressed his healing, skip the 10 HP recovery and clear the marker. Otherwise recover 10 HP, up to 97. If at 0 HP and unable to recover at this point, Voss dies; otherwise the healing brings him back. Refresh the one legendary action.",
+                        "{@b Voss's turn:} Move up to 30 ft and take one action. Choose Void Grasp, a cantrip, a spell with a remaining slot, or an ordinary action. No extra multiattack. He can use cover, retreat or move around opponents.",
+                        "{@b After another creature's turn:} If conscious and able to act, spend his single legendary action on Gravity Fold (teleport 15 ft to an unoccupied space he can see, no opportunity attack) or a cantrip that normally takes an action. No Astral Collapse or extra Void Grasp in this weakened profile.",
+                        "{@b When damaged:} Apply resistance/immunity first. If concentrating, roll CON +7 vs DC 10 or half damage taken (round down), whichever is greater, maximum DC 30. Unconsciousness ends concentration. Mark Fire/Radiant even if Voss has already spent his legendary action.",
+                        "{@b At the killing blow:} If positive HP would become 0, roll CON +7 vs DC 5 + damage taken, except on Radiant or a critical hit. Success leaves 1 HP. The remaining Legendary Resistance may turn that failed save into success, but cannot create a save where Cohesion is bypassed. If he reaches 0 HP, he is unconscious until the start-of-turn Reconstitution check; he makes no death saves. Absent suppression, he can rise again. Confirm the jar's destruction separately to prevent his later return."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Defense",
+                    "At the table"
+                  ],
+                  "rows": [
+                    [
+                      "Saves",
+                      "STR +0 • DEX +3 • CON +7 • INT +9 • WIS +8 • CHA +2"
+                    ],
+                    [
+                      "Resistances",
+                      "Necrotic; bludgeoning, piercing and slashing from nonmagical attacks"
+                    ],
+                    [
+                      "Immunities",
+                      "Poison damage; Charmed, Exhaustion, Frightened, Paralyzed, Poisoned"
+                    ],
+                    [
+                      "Senses",
+                      "Truesight 120 ft; passive Perception 18"
+                    ],
+                    [
+                      "Turn Resistance",
+                      "Advantage against effects that turn Undead"
+                    ]
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Action and spell quick reference",
+                  "entries": [
+                    "Save DC 17 and spell attack +9 throughout. All listed combat spells take one action unless noted. C = concentration; only one concentration spell at a time. A higher slot is spent instead of the base slot. For area damage, roll once and apply the same total to affected targets, halving on successful saves (round down) where stated. Full spell descriptions remain linked.",
+                    {
+                      "type": "table",
+                      "colLabels": [
+                        "Action / spell",
+                        "Range · effects · duration"
+                      ],
+                      "rows": [
+                        [
+                          "Void Grasp",
+                          "Melee +9, 5 ft; hit: 4d6 poison. Target CON save or Poisoned for 1 minute; repeat save at end of its turns."
+                        ],
+                        [
+                          "{@spell Chill Touch|XPHB} (0)",
+                          "Melee +9, touch; hit: 3d10 necrotic; healing blocked through end of Voss's next turn."
+                        ],
+                        [
+                          "{@spell Ray of Frost|XPHB} (0)",
+                          "Ranged +9, 60 ft; hit: 3d8 cold and speed −10 ft until start of Voss's next turn."
+                        ],
+                        [
+                          "{@spell Mind Sliver|XPHB} (0)",
+                          "60 ft, visible creature; INT save. Failure: 3d6 psychic and subtract 1d4 from its next save before end of Voss's next turn."
+                        ],
+                        [
+                          "{@spell Mage Hand|XPHB}, {@spell Prestidigitation|XPHB} (0)",
+                          "Utility cantrips; no direct damage."
+                        ],
+                        [
+                          "{@spell Chromatic Orb|XPHB} (1)",
+                          "90 ft, ranged +9; 3d8 chosen acid/cold/fire/lightning/poison/thunder, +1d8 per higher slot. Matching damage dice allow a leap to a different target within 30 ft; new attack and damage rolls. Max leaps = slot level; each target once. Requires Voss's 50 gp diamond."
+                        ],
+                        [
+                          "{@spell Magic Missile|XPHB} (1)",
+                          "120 ft, visible creatures. 3 automatic darts; assign each dart before rolling 1d4+1 force once, then apply that amount for every dart. +1 dart per higher slot. Shield blocks them."
+                        ],
+                        [
+                          "{@spell Thunderwave|XPHB} (1)",
+                          "15-ft cube from Voss, CON save; 2d8 thunder and pushed 10 ft on failure; half and no push on success. +1d8 per higher slot."
+                        ],
+                        [
+                          "{@spell Shatter|XPHB} (2)",
+                          "60 ft, 10-ft-radius sphere; CON save, 3d8 thunder or half; constructs have disadvantage. +1d8 at level 3."
+                        ],
+                        [
+                          "{@spell Web|XPHB} (2)",
+                          "60 ft, anchored 20-ft cube; C up to 1 h. Difficult terrain, lightly obscured; DEX save when entering first time each turn or starting there, failure Restrained. Action: STR (Athletics) DC17 to break free. Fire burns webs; see linked spell."
+                        ],
+                        [
+                          "{@spell Levitate|XPHB} (2)",
+                          "60 ft, C up to 10 min. Unwilling creature CON save; failure rises up to 20 ft, no normal ground movement while suspended. Can climb against fixed surfaces; Voss uses movement for self or Magic action to adjust another target by up to 20 ft. Ends with gentle descent."
+                        ],
+                        [
+                          "{@spell Ray of Enfeeblement|XPHB} (2)",
+                          "60 ft, CON save; C up to 1 min. Failure: disadvantage on STR-based D20 tests and −1d8 to damage rolls. Repeat save at end of each turn. Initial success: disadvantage on next attack before start of Voss's next turn."
+                        ],
+                        [
+                          "{@spell Fear|XPHB} (3)",
+                          "30-ft cone, WIS save; C up to 1 min. Failure: drop held objects, Frightened; Dash away each turn if possible. End-of-turn WIS repeat only when out of Voss's sight."
+                        ],
+                        [
+                          "{@spell Vampiric Touch|XPHB} (3)",
+                          "Self, melee +9 within reach; 3d6 necrotic, Voss heals half damage actually dealt (round down). C up to 1 min; repeat attack using Magic action, no extra slot."
+                        ],
+                        [
+                          "{@spell Bestow Curse|XPHB} (3)",
+                          "Touch, WIS save; C up to 1 min. On failure choose: disadvantage on one ability's checks/saves; disadvantage on attacks against Voss; WIS save each turn or Dodge; or extra 1d8 necrotic when Voss damages target with attack/spell."
+                        ],
+                        [
+                          "{@spell Animate Dead|XPHB} (3)",
+                          "1-minute casting time; not a normal one-turn combat action. Requires a suitable corpse or bones; no summoned minions in the default setup."
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
               "name": "Running Voss",
               "entries": [
                 "Voss is wounded, frightened of losing control, and wants to prevent the crew from helping Sheriff. At first he attempts to intimidate the intruders: “You have no idea what you're tearing apart.” If they confront him, he fights for space rather than staying on one square.",
@@ -4071,6 +4259,44 @@
             },
             {
               "type": "entries",
+              "name": "Searching Voss",
+              "entries": [
+                "After Voss's body has actually died (not merely dropped unconscious at 0 HP), the cracks in his skin darken and the last sparks of his magic gutter out. His body, clothes and personal effects remain. A character who searches him finds the following, without an ability check:",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Possession",
+                    "Use or value"
+                  ],
+                  "rows": [
+                    [
+                      "Star-patterned pendant",
+                      "Purple crystal arcane focus in a tarnished brass setting; usable as a normal arcane focus, not a magic item."
+                    ],
+                    [
+                      "Diamond",
+                      "A cut diamond worth 50 gp in a small component pouch; the material for Chromatic Orb, not consumed when cast."
+                    ],
+                    [
+                      "Voss Salvage Company signet",
+                      "Brass signet bearing the same mark as the reliquary, company scrip and official paperwork. Useful evidence of Voss's identity and authority."
+                    ],
+                    [
+                      "Key ring",
+                      "Keys to Voss's office and company supply office. None opens the Core's collar or bypasses the phylactery shield."
+                    ],
+                    [
+                      "Coin purse",
+                      "25 gp in ordinary coin."
+                    ]
+                  ]
+                },
+                "If he escapes or is still alive, he retains any possessions not actually taken from him. He carries no additional spellbook or magic item in this scene. Company property and records remain the settlement's assets, not a second treasure payout.",
+                "The dead body confirms the current incarnation is defeated, not that his return is impossible. If the crew destroyed the jar, the broken glass or their eyewitness account can establish that the Soul Anchor is gone."
+              ]
+            },
+            {
+              "type": "entries",
               "name": "DM navigation — next scene / reference",
               "entries": [
                 {
@@ -4097,13 +4323,15 @@
               "name": "When Salvation is free",
               "entries": [
                 "Use this scene only if Voss is permanently dead and the guardian is safe. If Voss escaped or can reform, or the guardian still threatens the settlement, resolve those consequences first or let the crew depart without declaring permanent liberation.",
+                "Give the crew a chance to tell Sheriff (or Jenny if he cannot speak for the resistance) what happened in the chamber and at the bell. They can show the fragments of the jar, describe its destruction and Voss's failed regeneration, or bring the company signet as evidence of his bodily defeat. The signet alone does not prove the phylactery is destroyed. Sheriff recognizes the significance of the jar's destruction; if he is dead, Jenny listens to the crew's eyewitness account. Do not demand a specific item or roll if the crew can explain what they actually witnessed.",
                 "The locals take control of the docks, stores and export vessels. If Sheriff survives and is conscious, he meets the crew at the landing field, his coat scorched if he fought Voss. Otherwise Jenny or a dockworker speaks on behalf of the settlement; give Sheriff appropriate care and honor the outcome played at the table.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
-                    "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, someone from the resistance comes over to the ship. “He's gone. For good this time.”"
+                    "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, someone from the resistance comes over to the ship. “So it’s true, then? The jar too?”"
                   ]
                 },
+                "Let the crew answer. If they confirm the jar was destroyed, the worker lets out a long breath. “For good this time.” If they have already told the resistance, omit the question and let the worker thank them instead.",
                 "Sheriff, or Jenny if he is unable, pays the crew 100 gp total once on behalf of the freed settlement. Jenny and the workers deliver supplies; docking, routine repairs and provisions are covered. If the crew helped during the uprising, let one of the workers they assisted bring the supplies to the Dragonfly. Workers can now sell their own salvage and shop with their own earnings. Salvation becomes a friendly port.",
                 "If the crew has not yet recovered the Core, the workers open the gate and let them return to the Pit. If the guardian was already defeated, resume at {@adventure the Core's extraction procedure|AHLCampaign|46} without repeating the fight. If it is still alive and the Core is seated, use {@adventure the Pit threshold|AHLCampaign|38} and actual guardian state. Do not give an additional payment."
               ]
