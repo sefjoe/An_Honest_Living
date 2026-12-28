@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.8",
+        "version": "2.9",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798474700
+    "dateLastModified": 1798475235
   },
   "adventure": [
     {
@@ -408,8 +408,8 @@
           "headers": [
             "The hidden hatch",
             "The shielded chamber door",
-            "Inside the vault",
-            "Next: examine the spirit jar",
+            "Inside the vault — after the shield falls",
+            "The open chamber",
             "DM navigation — next scene / reference"
           ]
         },
@@ -425,7 +425,7 @@
         {
           "name": "II. 7B. Return to the salvage bell",
           "headers": [
-            "Arrival at the bell — default scene",
+            "The duel at the bell",
             "What happened while the crew was away — DM only",
             "Alternate outcomes",
             "DM navigation — next scene / reference"
@@ -540,7 +540,7 @@
                     "Your latest job has brought you back to the Rock of Bral. The cargo is safely aboard, the customer is due at the public docks, and all that remains is to make the delivery and get paid. For once, it ought to be an easy day."
                   ]
                 },
-                "The characters know each other as the Dragonfly’s working crew and have shared past jobs with Chris. Assign their crew roles and establish one or two shared memories before beginning. See {@adventure Preparing to play|AHLCampaign|3} and {@adventure A Familiar Berth|AHLCampaign|4}. Do not reveal the following DM section to the players before the opening."
+                "The characters are the Dragonfly’s established crew, with shared history and assigned crew roles. See {@adventure Preparing to play|AHLCampaign|3} and {@adventure A Familiar Berth|AHLCampaign|4} for their roles and memories."
               ]
             },
             {
@@ -549,14 +549,14 @@
               "entries": [
                 "The delivery is a trap. Dax Sarr, an Astral Elf pirate and Chris’s former mentor, is hunting the four scattered pieces of the ancient Helm of Authority. His people murdered an Imperial scientist and framed the Dragonfly’s crew. At Bral, Sarr kills Chris and demands the Astral Gyroscope. When the Elven Navy intervenes, the crew has a chance to escape. The Navy knows the accusation, not the purpose of the Helm.",
                 "The crew can seek justice for Chris and freedom from the charges by finding the remaining components before Sarr does. Nyx Drummer’s manuscript explains how to read each inscription, and her adapted Wildspace Orrery plots the decoded course. The Gyroscope points to a nearby component, not to every component across Wildspace. Each recovered piece reveals the next location. Ultimately, the crew must return to Bral with a way to contest the charges and keep Sarr from assembling the Helm.",
-                "The four components are the Astral Gyroscope, Aether Core, Resonant Crown and Sovereign Key. The characters begin with the Gyroscope. Do not reveal later destinations before their clues have been found, and do not assume the crew’s responses to the people they encounter."
+                "The four components are the Astral Gyroscope, Aether Core, Resonant Crown and Sovereign Key. The characters begin with the Gyroscope; each inscription reveals the next destination."
               ]
             },
             {
               "type": "entries",
               "name": "How to use this adventure",
               "entries": [
-                "Begin with the chapter overview and preparation pages. Use the named scene links to follow whichever route the players choose, and the encounter dashboards for initiative, creature references and tactical maps. Show only player-safe maps; keep DM maps, hidden areas and spoilers private. Record the actual outcomes, resources, clues and unresolved choices at the end of each chapter before continuing.",
+                "Chapter overviews, scene links, combat dashboards, player-safe maps and DM-only keyed maps are provided throughout. The final scene of each chapter identifies the next lead.",
                 "The campaign’s reusable magical-drink table and optional tavern brawl appear once, in the appendices, and can be used regardless of location."
               ]
             },
@@ -702,17 +702,17 @@
             {
               "type": "list",
               "items": [
-                "Review the illustrations, Map 1 (18 × 14 squares, 5 feet per square), and creature statistics. Assign the five crew roles: first mate, engineer, medic, navigator and science officer. At least one spellcaster must be attuned to the helm. The first mate starts with one Sending Stone; Nyx has its mate. See Crew character creation below for starting gear and tool proficiencies.",
+                "Preparation: Map 1 (18 × 14 squares, 5 feet per square), illustrations and creature statistics. The five crew roles are first mate, engineer, medic, navigator and science officer. At least one spellcaster must be attuned to the helm. The first mate starts with one Sending Stone; Nyx has its mate. Crew character creation below lists starting gear and tool proficiencies.",
                 "Sarr knows the truth of the murder and the Helm; Keene knows the allegation but not the Helm. Nyx knows how to locate the next component; Naomi opposes the killing; Ozamata wants to protect his standing.",
-                "For five 3rd-level characters: prepare Nyx, Kenji Sato, two spies and two scouts. Pull all six miniatures below.",
-                "Allow about 3 hours. The opening betrayal is brief; the main combat is at Drummer’s Agency."
+                "For five 3rd-level characters, the agency encounter requires six figures: Nyx, Kenji Sato, two spies and two scouts.",
+                "Estimated length: about 3 hours. The dockside betrayal opens the chapter; the principal combat takes place at Drummer’s Agency."
               ]
             },
             {
               "type": "entries",
               "name": "Private DM miniature pull",
               "entries": [
-                "Only Drummer’s Agency needs the battle mat. Figures are closest available visual substitutes.",
+                "The Drummer’s Agency encounter uses the battle mat. The listed miniature figures are visual suggestions.",
                 {
                   "type": "table",
                   "colLabels": [
@@ -867,7 +867,7 @@
               "type": "entries",
               "name": "Life aboard the Dragonfly",
               "entries": [
-                "The characters already know one another. Choose one or two of the memories below to establish their shared history. Keep introductions and the briefing brief so the betrayal occurs within the opening five minutes.",
+                "The crew’s shared history includes the following memories of Chris.",
                 "{@b First mate.} Chris backed the first mate's decision to rescue stranded travelers, even though it cost them a lucrative contract. He took responsibility when the customer demanded compensation.",
                 "{@b Engineer.} The engineer once repaired the ship using spare parts and kitchen utensils. Chris still complains about the loss of his favorite cooking pot.",
                 "{@b Medic.} Chris once concealed an injury for two days to avoid delaying a delivery. He has broken his promise not to do it again more than once.",
@@ -880,7 +880,7 @@
               "type": "entries",
               "name": "The Gyroscope",
               "entries": [
-                "Chris explains that the sphere is part of a helm capable of commanding other ships. Until this job, he thought Dax’s stories were myths; rebuilding it makes him uneasy. Show the Gyroscope illustration. The navigator recognizes the notation but cannot interpret it without the manuscript. The rings quicken and point toward another Helm component when nearby.",
+                "Chris explains that the sphere is part of a helm capable of commanding other ships. Until this job, he thought Dax’s stories were myths; rebuilding it makes him uneasy. The navigator recognizes the notation but cannot interpret it without the manuscript. The rings quicken and point toward another Helm component when nearby.",
                 {
                   "type": "image",
                   "href": {
@@ -899,7 +899,7 @@
               "type": "entries",
               "name": "When Dax arrives",
               "entries": [
-                "Chris takes the gangplank down to the quay. Ask where the characters are when they hear Dax; their positions matter in the next scene. Continue directly to {@adventure Death at the Docks|AHLCampaign|5}."
+                "Chris takes the gangplank down to the quay. Dax's voice carries across the deck; the crew’s positions aboard or ashore determine their starting locations in {@adventure Death at the Docks|AHLCampaign|5}."
               ]
             },
             {
@@ -952,7 +952,7 @@
                 "A dock official in work clothes steps into her path. “Not on my quay without the prince's authority.”"
               ]
             },
-            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears. They know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. Begin normal play after the interruption. The cargo lane turns out of sight 25 feet from Sarr. Use the {@creature Detention Guard|AHLCampaign} stat block for the sailors. Keene directs them; if she joins combat, use the same statistics for her. Dax’s statistics also follow. Sarr seeks escape rather than a fight.",
+            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears and know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. The lane turns out of sight 25 feet from Sarr. The sailors use the {@creature Detention Guard|AHLCampaign} stat block, as does Keene if she fights. Sarr seeks escape rather than a fight.",
             {
               "type": "entries",
               "name": "Dax Sarr",
@@ -981,7 +981,7 @@
               "type": "entries",
               "name": "Running the scene",
               "entries": [
-                "After the betrayal and the Navy’s interruption, ask the crew how they respond. See Clear the Berth for the escape procedure."
+                "The dock official’s dispute delays Keene’s sailors. The escape procedure is in Clear the Berth."
               ]
             },
             {
@@ -996,7 +996,7 @@
               "type": "entries",
               "name": "Immediate choices",
               "entries": [
-                "Once the officer interrupts, ask each character what they do. A character can pursue Dax, attempt to recover Chris, repair the helm, release a line or block the gangplank. Do not assume their choices; use the listed positions and time pressure in {@adventure Clear the Berth|AHLCampaign|6}. If they confront Dax or the sailors, the stat blocks above are the reference."
+                "Dax is retreating, Chris lies at the foot of the gangplank, and the helm and both mooring lines still need attention. {@adventure Clear the Berth|AHLCampaign|6} gives the starting positions and time pressure; Dax’s and the sailors’ profiles are above."
               ]
             },
             {
@@ -1047,8 +1047,8 @@
               "title": "Dragonfly In Flight",
               "maxWidth": 540
             },
-            "{@b Escape procedure.} When the dock official intervenes, ask where each character is and what they do. Resolve in 6-second rounds, rolling Initiative if fighting begins. Reconnecting the helm takes one action and a {@dc 12} Intelligence check using Tinker's Tools (a spare set is at the helm). On a failure the repair still succeeds, but Keene orders the first sailor forward immediately (see Time pressure). Releasing each mooring line takes one action within reach; any character can do it. Once the helm is connected and both lines released, the attuned operator at the helm can depart as an action. Other characters can hold the plank, help, or improvise.",
-            "{@b Time pressure.} Keene finishes arguing at the end of round 1. Before combat begins, the first sailor boards at the end of round 2 (or at the end of a round in which the repair fails, if earlier). One more of the four sailors boards at the end of each subsequent round while the ship remains. In combat, sailors act on their Initiative instead, using Dash if needed; do not duplicate their movement or add sailors. They seek arrest, not execution. Chris weighs 140 pounds including his gear. A creature adjacent to him can pick him up as an action if it can carry that weight. Use normal carrying and movement rules. Resolve any sailors still aboard after departure normally.",
+            "{@b Escape procedure.} The dock official’s interruption begins a series of 6-second rounds; combat begins with initiative. Reconnecting the helm takes one action and a {@dc 12} Intelligence check using Tinker’s Tools (a spare set is at the helm). Failure still connects the helm, but Keene orders the first sailor forward (see Time pressure). Each mooring line takes one action to release from within reach. Once the helm is connected and both lines are released, the attuned operator at the helm can depart as an action.",
+            "{@b Time pressure.} Keene finishes arguing at the end of round 1. Before combat, the first sailor boards at the end of round 2, or at the end of the failed-repair round if earlier; one additional sailor boards per subsequent round until all four are aboard or the ship departs. In combat, this schedule is replaced by the sailors’ own initiative turns. They seek arrest, not execution. Chris weighs 140 pounds including gear; an adjacent creature that can carry him can pick him up as an action. Sailors aboard when the Dragonfly departs remain aboard.",
             {
               "type": "entries",
               "name": "Round tracker",
@@ -1074,7 +1074,7 @@
                     ]
                   ]
                 },
-                "Once initiative begins, the sailors act on their own turns instead. Do not also move them at round end. Use {@adventure Dax and the sailors’ stat blocks|AHLCampaign|5}."
+                "Once combat begins, sailors board on their initiative turns instead of the round-end schedule. See {@adventure Dax and the sailors’ stat blocks|AHLCampaign|5}."
               ]
             },
             {
@@ -1121,14 +1121,14 @@
                     "At Bral's trailing edge, a dark fissure opens between two buttresses of rock. Inside, a chain lantern casts amber light across a weathered timber landing, iron mooring rings, and a rust-streaked cargo winch. The air smells of old rope and oil. The stars narrow to a sliver behind you, and a stone passage climbs from the landing into the city."
                   ]
                 },
-                "The cavern is a privately controlled smuggler's berth to which Nyx has access. The crew can secure the ship here and follow the passage on foot into the Middle City, away from the public docks. If the crew recovered Chris’s body, allow a brief farewell here or aboard the ship before departure from Bral. Otherwise, the crew can remember him in their own way."
+                "The cavern is a privately controlled smuggler's berth to which Nyx has access. The crew can secure the ship here and follow the passage into the Middle City, away from the public docks. If Chris’s body was recovered, the sheltered berth is a place for a farewell before departure."
               ]
             },
             {
               "type": "entries",
               "name": "Arriving at the concealed berth",
               "entries": [
-                "Once the crew docks and secures the ship, the stair passage leads to the Middle City. The message and the chart are sufficient directions, not a required navigation roll. Continue to {@adventure the streets of Bral|AHLCampaign|8} once they leave the berth."
+                "The stair passage climbs from the berth to the Middle City. Nyx’s message and the ship’s chart identify the berth without a navigation check. See {@adventure the streets of Bral|AHLCampaign|8}."
               ]
             },
             {
@@ -1173,14 +1173,14 @@
                   "title": "Rock of Bral",
                   "maxWidth": 540
                 },
-                "Bral is ruled by Prince Andru, not the Imperial Elven Navy. Nyx’s agency is on a side street off the Great Market in the Middle City; any performer or merchant can direct the crew there. Sailors trading gossip have heard that an elven officer is looking for the Dragonfly, but no descriptions of its crew have reached them. If the crew needs ordinary provisions, use standard equipment prices; otherwise proceed to the agency."
+                "Bral is ruled by Prince Andru, not the Imperial Elven Navy. Nyx’s agency is on a side street off the Great Market in the Middle City; any performer or merchant can identify the address. Sailors have heard that an elven officer is looking for the Dragonfly, but no descriptions of its crew have reached them. Ordinary provisions are available at standard equipment prices."
               ]
             },
             {
               "type": "entries",
               "name": "Finding Drummer’s Agency",
               "entries": [
-                "A merchant or performer directs the visitors down a side street off the Great Market. When they find the address, describe the quieter storefront and riveted metal frame; through the street entrance they see the vacant reception and booking counter. No ability check is needed to ask directions. If they linger for supplies or conversation, use the ordinary provision prices and the sailor rumor above."
+                "Down a quieter side street off the Great Market, a riveted metal storefront houses the agency. Through the street entrance are a vacant reception area and booking counter. Merchants and performers provide directions freely."
               ]
             },
             {
@@ -1265,7 +1265,7 @@
               "type": "entries",
               "name": "Before the assassins arrive",
               "entries": [
-                "Ask where the characters are while Nyx goes to her office, whether anyone watches the doors, and whether they make preparations. The agency’s player-safe floor plan is available at {@adventure the player map|AHLCampaign|11}. Use {@adventure the combat dashboard|AHLCampaign|10} for the next event, honoring their declared precautions."
+                "The assassins arrive while Nyx is in her office. The crew’s locations and any secured entrances determine the encounter setup. See {@adventure the player map|AHLCampaign|11} and {@adventure the combat dashboard|AHLCampaign|10}."
               ]
             },
             {
@@ -1298,8 +1298,8 @@
                   "type": "list",
                   "items": [
                     "Protect Nyx and help her survive or escape. The attackers want Nyx; they do not attack fallen defenders.",
-                    "Show the {@adventure 18 × 14 player map|AHLCampaign|11}. Use {@adventure DM map and location key|AHLCampaign|12} for initial placements; honor any precautions.",
-                    "Use {@adventure Running the assassination attempt|AHLCampaign|13} to determine how the attackers enter and roll initiative; Nyx is a noncombatant."
+                    "{@adventure Player floor plan (18 × 14)|AHLCampaign|11}; {@adventure DM map and location key|AHLCampaign|12} (attacker starting positions and terrain).",
+                    "The entry sequence and initiative trigger are in {@adventure Running the assassination attempt|AHLCampaign|13}. Nyx is a noncombatant."
                   ]
                 }
               ]
@@ -1308,7 +1308,7 @@
               "type": "entries",
               "name": "Combat tracker — five PCs",
               "entries": [
-                "Roll Initiative for the five characters and all six NPCs. Track individual HP and charges; Nyx is a noncombatant. Use the linked profiles for attacks, saves and traits.",
+                "The encounter consists of five PCs, five attacking NPCs and Nyx. The following table lists initial HP, AC, initiative and ammunition charges, with links to creature profiles.",
                 {
                   "type": "table",
                   "colLabels": [
@@ -1363,7 +1363,7 @@
                     ]
                   ]
                 },
-                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, surviving assassins flee. Only collect coins, equipment and remaining charges from enemies actually defeated or captured."
+                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, survivors flee. The weapons, unused charges and coin of defeated or captured enemies are listed in the treasure section."
               ]
             },
             {
@@ -1497,7 +1497,7 @@
                         ]
                       ]
                     },
-                    "Place characters where they ended the conversation; honor precautions and adjust positions as needed."
+                    "Character starting squares are their positions when Nyx leaves for her office; secured entrances affect the attackers’ arrival."
                   ]
                 },
                 {
@@ -1556,7 +1556,7 @@
               "type": "entries",
               "name": "Running the encounter",
               "entries": [
-                "If the exterior entrances are unsecured, read the following. Otherwise, describe the attackers approaching or attempting entry, as appropriate.",
+                "The following describes the attack when the exterior entrances are unsecured. Barricaded or locked entrances delay entry as detailed under Precautions.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
@@ -1565,15 +1565,15 @@
                   ]
                 },
                 "Kenji Sato, a lean human with cropped black hair and a dark armored coat, leads the attack. He is a lieutenant in Ozamata's organization. He is a disciplined enforcer accustomed to his employer's orders being obeyed. He expects an unprotected broker, not a crew of armed adventurers.",
-                "Use {@creature Kenji Sato|AHLCampaign}, two {@creature Spy|AHLCampaign|spies} and two {@creature Scout|AHLCampaign|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. See Initial deployment above for their starting squares and Creatures and recovered weapons below for their statistics. Nyx starts at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked. Place the characters where they ended the conversation.",
-                "{@b Precautions.} Characters watching an entrance notice approaching attackers unless the attackers’ Dexterity ({@skill Stealth}) checks (spy and scout: {@d20 +6}; Sato: {@d20 +3}) beat the watchers’ Passive Perception. Roll Initiative when hostilities begin; surprised creatures have Disadvantage on Initiative. If an exterior door was secured, an attacker must use an action and succeed on a {@dc 13} Strength ({@skill Athletics}) check to force it (Sato: {@d20 +4}; spy: {@d20 +0}; scout: {@d20 +0}). Honor barricades and other preparations; adjust starting positions as needed."
+                "The attackers are {@creature Kenji Sato|AHLCampaign}, two {@creature Spy|AHLCampaign|spies} and two {@creature Scout|AHLCampaign|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. Their positions appear on the DM map. Nyx is at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked.",
+                "{@b Precautions.} An entrance watcher notices an approaching attacker unless the attacker’s Dexterity ({@skill Stealth}) check (spy/scout: {@d20 +6}; Sato: {@d20 +3}) beats the watcher’s Passive Perception. Surprise imposes disadvantage on initiative. A secured exterior door takes an action and a successful {@dc 13} Strength ({@skill Athletics}) check to force (Sato: {@d20 +4}; spy/scout: {@d20 +0}); barricades may delay access further."
               ]
             },
             {
               "type": "entries",
               "name": "During initiative",
               "entries": [
-                "Follow the enemy behavior in {@adventure Tactics and developments|AHLCampaign|14} and check the {@adventure combat dashboard|AHLCampaign|10} for HP, initial initiative bonuses and charges. The map shows the exits and routes; do not override the characters’ earlier choices."
+                "{@adventure Tactics and developments|AHLCampaign|14} describes the attackers’ behavior. {@adventure Combat dashboard|AHLCampaign|10} lists starting HP, initiative modifiers and charges."
               ]
             },
             {
@@ -1602,9 +1602,9 @@
               "type": "entries",
               "name": "Tactics",
               "entries": [
-                "{@b Sato and scouts.} Fight from reception, closing only when movement permits. Sato can fire his blaster once per Action; his other attack requires melee reach.",
-                "{@b Spies.} Approach Nyx through the hall or wardrobe. Use Cunning Action to Dash or Disengage. Forcing a locked door takes an action; it remains open.",
-                "{@b Nyx.} Dodge in her office. When threatened, if the hall route is clear, move toward the stage seam (N2). Unlock and open her hall door as an action if needed; otherwise Dash or Disengage as appropriate. She uses an action to remove her clothing and gear, then moves through the seam using Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
+                "{@b Sato and scouts.} They fight from reception and close when possible. Sato fires his blaster once per Action; his other attack requires melee reach.",
+                "{@b Spies.} They approach Nyx through the hall or wardrobe, using Cunning Action to Dash or Disengage. Forcing a locked door takes an action; a forced door remains open.",
+                "{@b Nyx.} She Dodges in her office. When threatened, she heads for the stage seam (N2) if the hall is clear, unlocking the hall door as an action if needed and using Dash or Disengage to escape. She spends an action removing her clothing and equipment before slipping through the seam with Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
                 "{@b Retreat.} When Sato falls or the attempt is hopeless, the assassins flee through the nearest accessible exterior door. They do not attack fallen defenders."
               ]
             },
@@ -1612,14 +1612,14 @@
               "type": "entries",
               "name": "Developments",
               "entries": [
-                "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). If Nyx reaches 0 Hit Points, she makes death saves. If the crew evacuates her, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the crew is defeated, the killers pursue Nyx and leave when she dies or escapes. Resolve dying characters normally."
+                "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). Nyx makes death saves at 0 HP. If evacuated, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the defenders fall, the killers pursue Nyx until she dies or escapes."
               ]
             },
             {
               "type": "entries",
               "name": "Continue when the encounter resolves",
               "entries": [
-                "If Nyx survives at the agency, Naomi arrives shortly afterward. If the crew evacuates her, Naomi sends word to the concealed berth; meet her there, then decide what to do. If the characters were defeated, resolve their actual conditions and Nyx’s fate before proceeding."
+                "Naomi arrives at the agency after the attack, or sends word to the concealed berth if Nyx escapes there. Her arrival begins the negotiation scene."
               ]
             },
             {
@@ -1854,7 +1854,7 @@
                   ]
                 },
                 "Ozamata Ku Murawa, a human merchant of Shou descent (a people from Kara-Tur), is one of Bral’s four Underbarons. He heads a prosperous trading house and the Shou thieves’ guild. He sits on the Council of Captains and controls the docks and much of the Low City. A stern and unforgiving man, he regrets his affair and fears losing Naomi, but regards Nyx’s actions as a challenge to his authority.",
-                "{@b Estate security.} Ozamata is heavily protected in his own estate. Make it apparent that the characters are vastly outnumbered. His guards intervene if violence breaks out."
+                "{@b Estate security.} Ozamata’s armed guards and two imposing bodyguards vastly outnumber the crew; more guards patrol the courtyard. They intervene if violence breaks out."
               ]
             },
             {
@@ -1877,7 +1877,7 @@
               "type": "entries",
               "name": "After the discussion",
               "entries": [
-                "If an agreement is reached, or Naomi ensures Nyx’s temporary safety, Nyx honors her bargain. Where Nyx has died, Naomi permits recovery of the manuscript and orrery. Move to the next scene for the actual reward and destination; do not assume the order was withdrawn if it was not."
+                "An agreement or Naomi’s temporary sanctuary fulfills Nyx’s bargain. If Nyx has died, Naomi permits recovery of the manuscript and orrery. Temporary sanctuary does not withdraw Ozamata’s order."
               ]
             },
             {
@@ -1969,7 +1969,7 @@
               "type": "entries",
               "name": "Chapter handoff",
               "entries": [
-                "Once the crew’s course is plotted and the characters have advanced to level 4, continue aboard the Dragonfly in {@adventure Chapter II — Salvation|AHLCampaign|21}. Preserve the actual choices about Chris, Nyx and the Ku Murawas. If the crew still needs the manuscript or orrery, return to the appropriate Bral scene rather than assuming they have it."
+                "The manuscript and orrery identify the course to {@adventure Chapter II — Salvation|AHLCampaign|21}. Characters advance to level 4 when they depart Bral with this lead."
               ]
             },
             {
@@ -2064,7 +2064,7 @@
                     "{@b Salvation (2–3):} Land, meet the dock children, witness life under Voss and locate the Core through Jenny or local inquiries.",
                     "{@b The bargain (4–4B):} Sheriff offers the key and tells the crew about the jar. Voss's audience is optional (3B–3C).",
                     "{@b The Pit (5–6E):} Reach the cavern, defeat or secure the guardian, then extract the Core. If the crew is helping Sheriff, visit the concealed vault beside the east wreck (7A–7A-1) before returning. They can investigate the east wreck earlier, but the shield prevents ordinary entry to the vault until the Core is removed.",
-                    "{@b Resolution (7B–8):} Return to the salvage bell and find Sheriff already fighting Voss. Resolve their clash and the fate of Salvation if the crew intervenes, then return to the Dragonfly to decode the next course. Advance to level 5 at the chapter's conclusion only if the Core is recovered and the guardian's threat resolved."
+                    "{@b Resolution (7B–8):} The stolen key brings Voss into conflict with Sheriff at the salvage bell. The crew’s intervention can liberate Salvation. The Aether Core’s inscription reveals the next course."
                   ]
                 }
               ]
@@ -2076,21 +2076,21 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24), DM mat (48 × 36), coordinate key. Keep the vault concealed.",
-                    "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core; jar and vault only on discovery.",
-                    "{@b Handout A:} Chris's will; keep it separate until the crew finds the envelope.",
+                    "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24); DM mat (48 × 36) with hidden vault and coordinate key.",
+                    "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core, spirit jar and vault markers.",
+                    "{@b Handout A:} Chris’s will, found inside the envelope in his quarters.",
                     "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Use {@creature Sheriff|AHLCampaign} for the lawman. Prepare two Medium minis/tokens for Voss and Sheriff, plus the salvage bell encounter map."
                   ]
                 },
-                "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. The guardian's defeat is a natural stopping point; use area 6E when play continues. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
+                "{@b Pacing.} Arrival, exploration and the Pit can fill a session. The guardian’s defeat is a natural pause. Extraction, the vault, the return to town, confrontation and departure take approximately 90–150 additional minutes before any further exploration."
               ]
             },
             {
               "type": "entries",
               "name": "Continuing after the Pit",
               "entries": [
-                "The guardian's defeat is a natural place to pause the chapter. Once the area is safe, the crew can take a short rest before handling the pedestal; apply normal recovery and retain spent resources. If play resumes here in a later session, carry forward the Core, key, jar, guardian and character states from the previous scene. No automatic long rest or level increase before the finale.",
-                "{@b Default continuation:} {@adventure Recover the Core|AHLCampaign|44} → {@adventure Find the east hatch|AHLCampaign|45} → {@adventure Destroy the jar|AHLCampaign|46} → {@adventure Return to the salvage bell|AHLCampaign|47} → {@adventure The salvage yard encounter|AHLCampaign|48} → {@adventure Voss and Sheriff at the bell|AHLCampaign|49} → {@adventure Resolve Salvation|AHLCampaign|50} → {@adventure Aboard the Dragonfly|AHLCampaign|51}. This is a guide, not a required route. Follow the alternate outcome notes if the crew makes different choices."
+                "A safe interval after the guardian’s defeat allows a short rest. The Core, key, jar and remaining guardian threat determine the extraction scene.",
+                "{@b Route through the finale:} {@adventure Recover the Core|AHLCampaign|44} → {@adventure Find the east hatch|AHLCampaign|45} → {@adventure Examine the jar|AHLCampaign|46} → {@adventure Return to the salvage bell|AHLCampaign|47} → {@adventure The salvage yard encounter|AHLCampaign|48} → {@adventure Voss and Sheriff at the bell|AHLCampaign|49} → {@adventure Resolve Salvation|AHLCampaign|50} → {@adventure Aboard the Dragonfly|AHLCampaign|51}."
               ]
             },
             {
@@ -2130,14 +2130,14 @@
               "title": "Dragonfly In Flight Approved",
               "maxWidth": 540
             },
-            "The Dragonfly has escaped Bral, leaving Chris's body and everything he carried behind. The crew is still wanted there. The first mate is in command until the crew chooses a new captain.",
+            "The Dragonfly has escaped Bral and remains wanted there. Chris is dead; if his body was left on the docks, his carried belongings remain on Bral. The first mate commands the ship until the crew chooses a successor.",
             {
               "type": "insetReadaloud",
               "entries": [
                 "The Dragonfly creaks softly as she sails through Wildspace. At the chart table the orrery marks a course toward the second moon of K-17's sixth planet. The coordinates you deciphered on Bral point to that moon. Somewhere there is the Aether Core, the next component of the Helm of Authority. The captain's chair is empty."
               ]
             },
-            "The ship's ownership papers are still in Chris's quarters. When someone needs them or asks about his things, take the crew below; the choice of captain is theirs. They can postpone the decision and visit the cabin later (1.1). If no one wishes to search the cabin, continue to the arrival in area 2.",
+            "The ownership papers and Chris’s personal possessions are in his quarters (1.1). The choice of captain belongs to the crew. Arrival at Salvation is in area 2.",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -2183,13 +2183,13 @@
               ]
             },
             "Chris was born aboard this vessel to traveling performers. He inherited the Dragonfly when his family died, at seventeen. His belongings date from those years and the voyages since.",
-            "{@b The letter.} Opening the envelope reveals Chris's last will and testament. Give the players Handout A, or read the text in area 1A. They may open and read it privately or take it to the other crew members.",
-            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See {@adventure area 1A|AHLCampaign|23} for the full inventory. His carried equipment remains on Bral.",
+            "{@b The letter.} The envelope holds Chris’s signed last will and testament (Handout A, area 1A).",
+            "{@b Personal effects.} The wardrobe holds Chris’s spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See {@adventure area 1A|AHLCampaign|23} for the full inventory. Equipment carried by Chris remains with his body.",
             {
               "type": "entries",
               "name": "Approaching the moon",
               "entries": [
-                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at {@adventure area 2|AHLCampaign|24} when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
+                "The approaching moon fills the forward windows. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain; the port’s arrival scene is {@adventure area 2|AHLCampaign|24}."
               ]
             },
             {
@@ -2333,7 +2333,7 @@
               "type": "entries",
               "name": "Finding a way through town",
               "entries": [
-                "Show the Town Map. The main road runs inland from the landing field into the market (8), with the Gray Beyond Tavern (3) and repair bay (4) by the berths. Homes fill the lanes behind the shops. Jenny's shop (12) lies across the square, past the stalls; Sheriff’s office stands north of the square and the company offices stand on its south side. The yard road forks downhill past the old hoists. Ask the clerk about old wrecks and he directs the crew to Jenny or the company offices (2B)."
+                "The main road runs inland from the landing field into the market (8), with the Gray Beyond Tavern (3) and repair bay (4) by the berths. Homes fill the lanes behind the shops. Jenny’s shop (12) lies across the square, past the stalls; Sheriff’s office is north of the square and the company offices are south. The yard road forks downhill past the old hoists. The clerk directs inquiries about old wrecks toward Jenny or the company offices (2B)."
               ]
             },
             {
@@ -2408,7 +2408,7 @@
               "title": "Market district — player-safe",
               "maxWidth": 540
             },
-            "Follow the route from the landing field (1) past the company buying counter (5) and independent bread stall (6), through the market square (8), to Jenny's shop (12). Sheriff's office (9) is on the north side and the company offices (11) on the south side.",
+            "From the landing field (1), the main road passes the company buying counter (5) and independent bread stall (6), crosses the market square (8), and reaches Jenny’s shop (12). Sheriff’s office (9) is on the north side and the company offices (11) on the south.",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -2451,7 +2451,7 @@
                 "Beneath awnings sewn from old sails, hammers ring and a hoist lifts a bundle of brass. The air smells of hot metal, oil and onions. Beyond the stalls, a bronze wizard holds a violet crystal aloft. The statue's plaque reads “Edran Voss — Founder of Salvation.”"
               ]
             },
-            "On the way to the statue (8), pass the company counter (5) and neighboring bread stall (6). If asked about Voss, a child or worker says he saved the town from a beast in the old yard.",
+            "The road to the statue (8) passes the buying counter (5) and the bread stall (6). Workers and children know that Voss saved the town from a beast in the old yard.",
             {
               "type": "entries",
               "name": "A day's work",
@@ -2478,7 +2478,7 @@
               "type": "entries",
               "name": "Beyond the stalls",
               "entries": [
-                "The child points to the crooked sign beyond the stalls: “That's Gran's!” Without an escort, follow the salvager's directions or town map. Continue at Jenny's shop (3), or 2B if exploring."
+                "The child points beyond the stalls: “That’s Gran’s!” Jenny’s crooked shop sign marks the entrance (3). The other market locations are listed in 2B."
               ]
             },
             {
@@ -2516,7 +2516,7 @@
                 "{@b Sheriff's office (9).} A battered desk and handwritten complaints are visible through the window. Sheriff hears wage and cargo disputes and will discuss the crystal privately (4).",
                 "{@b Company offices (11).} The large hull building on the south side of the square bears the company seal. Visitors follow the side lane to its entrance, where a clerk arranges audiences with Edran Voss (3B).",
                 "{@b Salvation Times (10).} Printed work contracts, lost-salvage notices and dock fees hang on a weatherproof board beside the print shop. One notice, signed E. Voss, reads: “PIT SALVAGE YARD — NO ENTRY WITHOUT COMPANY OR SHERIFF AUTHORIZATION. Follow the yard road past the old salvage bell.”",
-                "{@b Residential lanes and family courts (18–20).} Salvaged cabins cluster around shared yards. Laundry hangs between patched hulls; neighbors carry supper home, repair leaky seams and collect water at the shared tank (22). Dockworkers share bunkhouses near the landing field (21). These are private homes, not shops or quest stops."
+                "{@b Residential lanes and family courts (18–20).} Salvaged cabins cluster around shared yards. Laundry hangs between patched hulls; neighbors carry supper home, repair leaky seams and collect water at the shared tank (22). Dockworkers share bunkhouses near the landing field (21)."
               ]
             },
             {
@@ -2588,7 +2588,7 @@
               "type": "entries",
               "name": "Moving on",
               "entries": [
-                "The keeper points to the landing road for the ship, across the square for Jenny, or to Sheriff's office on the north side. None of these conversations is required to locate the Core."
+                "The keeper gives directions to the landing road, Jenny’s shop across the square, and Sheriff’s office on the north side."
               ]
             },
             {
@@ -2845,7 +2845,7 @@
               "entries": [
                 "If the crew accepts the bargain, Voss tells the clerk to arrange food and minor repairs and pays 50 gp total, expecting them to depart. If they refuse or later break the agreement, he directs the clerk to restrict the yard. He does not imprison visitors.",
                 "If Sheriff has received Jenny's message or heard about the inquiry from workers, he waits near the market and approaches after visitors leave the office. “If you're still thinking about that crystal, come by my office first.” Otherwise he can be found through local directions (2B, 2C). If the crew declines, the public road and notice give them a route to the Pit (5).",
-                "{@b If attacked.} Use {@creature Edran Voss, the Astral Lich|AHLCampaign}. Voss tries to preserve his cover and authority: first give attackers an opportunity to withdraw; if they persist, he calls for guards to clear civilians, uses control magic or Gravity Fold to create space, and retreats if in real danger. Do not add a mandatory guard wave. Sheriff moves civilians to safety. Full-strength Voss has his high-level spells and remains extremely dangerous. Track any resources actually spent; if he dies while his jar survives, he reforms in 1d10 days. If he is permanently dead, do not stage a second Voss fight."
+                "{@b If attacked.} Voss ({@creature Edran Voss, the Astral Lich|AHLCampaign}) demands that the attackers withdraw. If they persist, he orders the guards to clear civilians, uses control magic or Gravity Fold to create space, and retreats if in real danger. The guards and Sheriff evacuate civilians rather than join the fight. At full strength Voss retains his high-level spells. If killed while the jar survives, he reforms in 1d10 days. His survival and expenditure of spells determine the later encounter at the bell."
               ]
             },
             {
@@ -2894,7 +2894,7 @@
                 }
               ]
             },
-            "Sheriff is a practical lawman, protective of the workers and patient with honest visitors. He arrived after the original containment. His duties include settling salvage disputes and inspecting the company's restricted grounds. He has helped lead the resistance and seen Voss return after death. Use {@creature Sheriff|AHLCampaign} if his game statistics are needed. His experience and tactical skill make him a capable veteran, not a spellcaster.",
+            "Sheriff is a practical lawman, protective of workers and patient with honest visitors. He arrived after the original containment. His duties include settling salvage disputes and inspecting the company’s restricted grounds. He has helped lead the resistance and seen Voss return after death. {@creature Sheriff|AHLCampaign} is an experienced veteran fighter.",
             {
               "type": "image",
               "href": {
@@ -2907,7 +2907,7 @@
               "maxWidth": 540
             },
             "If Jenny sent word, Sheriff knows only that visitors are asking about the crystal. Otherwise he asks what brings them in. If they mention the Pit or confirm their interest in the Aether Core, he checks the window, shuts the front door and says, “Come on back. We can talk there.”",
-            "If they just want a permit or directions, Sheriff can give authorization for the outer yard; he doesn't disclose the resistance's plans to strangers who have no interest in the crystal. The crew can leave at any time. If they ask to talk further, continue in area 4A.",
+            "Sheriff grants authorization for the outer yard to visitors seeking directions or permits. He discusses the resistance only with visitors who express interest in recovering the crystal (4A).",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -2964,7 +2964,7 @@
               "type": "entries",
               "name": "A favor",
               "entries": [
-                "Once the crew understands the risk, Sheriff asks if they would hear him out about Voss. “You're going down there anyway. There's something else I'd like you to look for.” If the crew refuses, he respects that decision; skip to Departure for the Pit in 4B and omit the hatch directions. If they agree, explain his suspicion in 4B."
+                "Sheriff offers the key, then says, “You’re going down there anyway. There’s something else I’d like you to look for.” If the crew is interested, he explains his suspicion about Voss (4B). Otherwise he gives the directions to the Pit under Departure for the Pit."
               ]
             },
             {
@@ -2993,7 +2993,7 @@
               "name": "Why Voss won't stay dead",
               "entries": [
                 "Sheriff rests both hands on the table. “We've tried to get rid of him before. I was there when he died. Twice. And twice he walked back into his office.”",
-                "Let the crew respond. If they ask why or don't recognize the implication, Sheriff names the problem: “He's a lich. He keeps his soul in a jar. You can smash his body to pieces, but it won't stick till that jar's destroyed.”",
+                "Asked how Voss could return, Sheriff says, “He’s a lich. He keeps his soul in a jar. You can smash his body to pieces, but it won’t stick till that jar’s destroyed.”",
                 "After one failed uprising, Sheriff saw Voss leave the town and go to the Pit. He followed at a distance; Voss inspected a brass plate behind the east wreck and slipped through it. Sheriff didn't enter. He suspects the jar is behind that plate; the crew must find out.",
                 {
                   "type": "insetReadaloud",
@@ -3008,7 +3008,7 @@
               "name": "The resistance's plan",
               "entries": [
                 "Sheriff intends to keep his people out of danger until the crew returns. When the jar is destroyed and the guardian is no longer a threat, he plans to gather the workers and confront Voss over his contracts. He knows that the lich can be hurt: fire and radiant magic interrupt the way his wounds knit together. The resistance has no magical nullification field.",
-                "The crew is free to take the Core alone, investigate the east wreck first (the shield blocks access to the jar while the Core is seated), or leave. The crew can take the Core without the favor. The liberation reward depends on actually freeing Salvation; advancement depends on the Core and resolving the guardian."
+                "The Core and the spirit jar are separate objectives. The shield blocks entry to the vault while the Core remains seated. The reward comes from liberating Salvation; advancement depends on recovering the Core and resolving the guardian."
               ]
             },
             {
@@ -3023,7 +3023,7 @@
                   ]
                 },
                 "If they accepted his favor, he adds, “That hatch I told you about is behind the wreck on the far side. Stay outside the light to get to it.”",
-                "He sends a dock runner ahead to give the company workers his authorization. Use the town map (13–17) and area 5. If the crew warns Voss, the company tightens the checkpoint. Sheriff can still point out the detour around the outer wrecks. Voss may confront the crew or Sheriff earlier; track the actual confrontation and his remaining resources rather than replaying a planned battle. At the promised rendezvous, use {@adventure Return to the salvage bell|AHLCampaign|47} to resolve the actual confrontation if Voss discovered the missing key while the crew was away."
+                "Sheriff sends a dock runner ahead to authorize access to the company yard (Town Map 13–17; area 5). If the crew warns Voss, the company tightens the checkpoint, but Sheriff knows the outer-wreck detour. Voss may confront Sheriff or the crew before they reach the Pit. If he discovers the missing key while the crew is underground, he confronts Sheriff at the promised rendezvous ({@adventure Return to the salvage bell|AHLCampaign|47})."
               ]
             },
             {
@@ -3077,7 +3077,7 @@
               "type": "entries",
               "name": "Among the wrecks",
               "entries": [
-                "These optional hazards occur along the track beyond the checkpoint; use one if the crew has time to explore the wrecks.",
+                "Two possible hazards along the track beyond the checkpoint:",
                 "{@b Unstable hull.} A leaning hulk groans as a chain slips loose; a heavy section sags across the path. Prop it up with a DC 12 Strength check or a suitable tool check. Rope and dependable teamwork also work. Failure or going around adds five minutes.",
                 "{@b Injured salvager.} A worker sits beside a cart, pressing a rag against a cut arm. “Caught it on a sheet of brass.” A bandage, water or healing earns his thanks; he points out the safe track past the hoists."
               ]
@@ -3086,7 +3086,7 @@
               "type": "entries",
               "name": "The end of the track",
               "entries": [
-                "The path narrows between weathered hulls and enters a short rock tunnel. Beyond its mouth the cavern floor opens up; a violet light glows ahead. Stop the characters here before anyone crosses the containment boundary. Continue at 5A."
+                "The path narrows between weathered hulls and enters a short rock tunnel. Beyond its mouth the cavern opens up; violet light glows ahead. The containment boundary is inside the cavern, beyond the tunnel mouth (5A)."
               ]
             },
             {
@@ -3121,7 +3121,7 @@
               "title": "Pit Threshold View",
               "maxWidth": 540
             },
-            "{@b View from the west:} Only the part of the sphere above the floor is visible; it continues below ground. Use the keyed map for exact positions.",
+            "{@b View from the west:} The containment sphere extends below the cavern floor. Exact positions appear on the keyed DM map.",
             {
               "type": "insetReadaloud",
               "entries": [
@@ -3129,7 +3129,7 @@
               ]
             },
             "A brass plaque at the mouth of the cavern is scratched but readable: “CONTAINMENT ACTIVE. LIVING CREATURES AND CARRIED GEAR MAY ENTER. NOTHING MAY EXIT. DO NOT REMOVE CRYSTAL.” The enclosing light continues into the rock; the beetle cannot crawl through it. The warning is apparent before any character crosses.",
-            "Show {@adventure the player arena (Map 1, player-safe)|AHLCampaign|39}. If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
+            "If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible on {@adventure the player arena (Map 1, player-safe)|AHLCampaign|39}; the vault remains concealed.",
             {
               "type": "entries",
               "name": "Examining the field",
@@ -3139,7 +3139,7 @@
                   "type": "list",
                   "items": [
                     "Living creatures (including warforged and living fiends) may enter with worn or carried objects. Neither creatures nor objects can exit; even teleportation and forced movement fail. Undead cannot enter.",
-                    "Unaccompanied objects, weapons, projectiles and spell effects cannot pass in either direction. The field gives total cover across its boundary; sight and ordinary sound pass. Carry a Tiny cannon in, then deploy it.",
+                    "Unaccompanied objects, weapons, projectiles and spell effects cannot pass in either direction. The field grants Total Cover across its boundary; sight and ordinary sound pass. A Tiny cannon can enter as carried gear and be deployed inside.",
                     "A full sphere, not a Wall of Force spell. Dispel Magic alone cannot end it; its burrows lie inside."
                   ]
                 },
@@ -3150,8 +3150,8 @@
               "type": "entries",
               "name": "Choosing an approach",
               "entries": [
-                "Enter to fight or follow the southern path around to the eastern wreck (7A). The crew can discover the shielded vault door before entering the sphere; Sheriff does not know what is beyond the hatch. Explain the one-way entry and blocked attacks before crossing.",
-                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use {@adventure the combat dashboard (6)|AHLCampaign|40}."
+                "The two routes from the western entrance are into the sphere or along the southern perimeter to the east wreck (7A). The shielded door can be discovered without crossing the sphere. Sheriff does not know what lies beyond the hatch.",
+                "The beast erupts from B2 when a character enters the sphere or deliberately lures it out. It starts exposed on the surface and initiative begins immediately, without a free attack or movement. Quiet exploration of the east wreck does not provoke it. See {@adventure the combat dashboard (6)|AHLCampaign|40}."
               ]
             },
             {
@@ -3188,7 +3188,7 @@
               "title": "The Pit — player arena only",
               "maxWidth": 540
             },
-            "The western opening, two raised salvage decks, three burrows, eastern wreck and containment ring are visible. The central crystal sits on its brass mounting collar. The concealed passage and vault are absent. The original full-resolution image is supplied separately for player display.",
+            "The player map shows the western opening, two raised salvage decks, three burrows, the eastern wreck and containment ring. The crystal sits in the brass collar. The concealed passage and vault are omitted.",
             "{@link Ungridded player-safe view of the Pit|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Pit_Atmosphere.png}",
             {
               "type": "entries",
@@ -3219,10 +3219,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "Lay out the player arena, keeping the hidden vault out of sight. Use {@adventure the illustrated DM map and coordinate key|AHLCampaign|41} for placement, cover, terrain and exact squares.",
-                    "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
-                    "Choose the bulette's starting HP before initiative: 210 standard, 150 for a depleted or smaller crew, or 240 for a deliberately harder encounter.",
-                    "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the containment sphere, behind its own Core-powered shield at the vault door. The shield drops when the Core is lifted."
+                    "The player arena omits the hidden vault; the {@adventure illustrated DM map and coordinate key|AHLCampaign|41} gives starting locations, cover, terrain and exact squares.",
+                    "The bulette starts exposed above the eastern burrow at C29–30/R16–17. The crew approaches from the western opening or the perimeter.",
+                    "Starting HP: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter. Select one before initiative.",
+                    "The guardian cannot leave the powered sphere. A living, unrestrained guardian may escape if the Core is removed. The spirit jar lies outside the sphere behind its own Core-powered shield, which drops when the Core is lifted."
                   ]
                 }
               ]
@@ -3256,14 +3256,14 @@
                     ]
                   ]
                 },
-                "Movement: 40 ft total walking/burrowing; 5 ft down and 5 ft up. Split movement around attacks; bonus Leap costs 10 ft. Underground: total cover. No burrowing through rock or the sphere. Check a legal adjacent 2 × 2 landing before Deadly Leap (6D)."
+                "Movement: 40 ft total walking/burrowing; 5 ft to descend and 5 ft to ascend. Bonus Leap costs 10 ft. Underground: Total Cover. The bulette cannot burrow through rock or the sphere. Deadly Leap requires a legal adjacent 2 × 2 landing (6D)."
               ]
             },
             {
               "type": "entries",
               "name": "Critical decisions",
               "entries": [
-                "When the bulette reaches half starting HP, describe its damaged plates and bloodied sand. No rules change. If slain or restrained so it cannot escape after the field drops, proceed to extraction (6E). If the Core is removed prematurely, the field collapses and the living guardian can take its normal next move outside."
+                "At half starting HP, the bulette’s armor plates hang loose and its blood stains the sand. If the Core is lifted while the guardian is alive and unrestrained, it may escape on its next turn; otherwise extraction is in area 6E."
               ]
             },
             {
@@ -3301,7 +3301,7 @@
               "title": "The Pit — illustrated DM map and coordinate key",
               "maxWidth": 700
             },
-            "The illustrated arena occupies C5–36/R7–30. The containment sphere is approximately 19 squares (95 ft) across. The Large bulette occupies 2 × 2 squares. The hidden vault occupies C39–47/R14–22 (9 × 9 including border); do not reveal the vault until the crew gains access. All coordinates below refer to the DM map displayed above, not the separate 32 × 24 player arena.",
+            "The illustrated arena occupies C5–36/R7–30. The containment sphere is approximately 19 squares (95 ft) across. The Large bulette occupies 2 × 2 squares. The hidden vault occupies C39–47/R14–22 (9 × 9 including border), concealed until the chamber is accessible. Coordinates below refer to the illustrated DM map, not the separate 32 × 24 player arena.",
             {
               "type": "entries",
               "name": "Coordinate key",
@@ -3354,11 +3354,11 @@
               "name": "Keyed locations and terrain",
               "entries": [
                 "{@b A. West entrance (C5–6/R17–18).} The stone threshold overlooks the ring. Living creatures can enter with their gear or follow the rim toward the east wreck. Attacks cannot cross the light; creatures cannot exit while the Core is seated.",
-                "{@b B1–B3. Burrows (C16–17/R11; C29–30/R16–17; C15/R24).} Dust trickles into the dark holes. Their crumbling rims are difficult terrain; the deep openings are not walking routes. When the bulette burrows, mark its location and measure its path. It spends 5 ft to descend and 5 ft to ascend, within the combined 40 ft movement budget. It has total cover underground. Describe the moving ridges of sand; characters may Ready attacks for its emergence within reach or range. It can break through soft floor, not solid rock or the sphere.",
+                "{@b B1–B3. Burrows (C16–17/R11; C29–30/R16–17; C15/R24).} Dust trickles into the dark holes. Their crumbling rims are Difficult Terrain; the holes are not walking routes. The bulette spends 5 ft to descend or ascend as part of its combined 40 ft movement allowance, with Total Cover underground. Ridges of moving sand betray its path. It can break through soft floor, not solid rock or the sphere.",
                 "{@b C. Aether Core (C21/R18).} The violet crystal rests in the locked brass collar. A creature within reach may unlock it with the stolen key, then lift it using two separate Utilize actions (6E). Both the containment sphere and the shield at the hidden vault door vanish on removal. Reseating the crystal restores both barriers but does not recapture creatures outside the sphere.",
-                "{@b D. Salvage decks.} These NW and SW wooden decks stand 10 ft above the floor, reached by stairs. Rubble is difficult terrain; stairs and the clear floor use normal movement. A fall of 10 ft deals 1d6 bludgeoning damage and causes Prone unless no damage is taken. Flying creatures or those on a separate solid surface are ineligible for Seismic Rupture from the floor. Judge cover from actual deck edges, boulders and wrecks.",
+                "{@b D. Salvage decks.} These NW and SW wooden decks stand 10 ft above the floor, reached by stairs. Rubble is Difficult Terrain; stairs and clear floor use normal movement. A fall of 10 ft deals 1d6 bludgeoning damage and causes Prone unless no damage is taken. Flying creatures or those on a separate solid surface are ineligible for Seismic Rupture from the floor. Deck edges, boulders and wrecks provide cover when they obstruct attacks.",
                 "{@b S. East wreck (hatch C35/R18).} The wrecked hull curves around the eastern wall. A clear path around the southern perimeter reaches it without crossing the sphere. Sheriff's directions identify the concealed inspection plate (7A).",
-                "{@b P. Hidden vault (dais C43/R18).} A narrow passage reaches a 9 × 9 chamber (including border), outside the sphere. The doorway is warded by a magical shield while the Core is seated. Reveal the ward and doorway on discovery, but do not reveal the chamber until characters gain access. See 7A."
+                "{@b P. Hidden vault (dais C43/R18).} A narrow passage reaches a 9 × 9 chamber (including border), outside the sphere. The doorway is warded by a magical shield while the Core is seated. The ward and door are visible from the passage; the chamber remains hidden until entry (7A)."
               ]
             },
             {
@@ -3400,9 +3400,9 @@
               "type": "entries",
               "name": "Each turn",
               "entries": [
-                "{@b 1. Move.} Use as much of its 40 ft movement as terrain permits. On its first turn it starts exposed above B2; move toward the Core or a reachable intruder. On later turns, if underground, ascend for 5 ft. Prioritize creatures approaching or handling the collar; do not remain rooted there.",
-                "{@b 2. Attack.} Bite twice, or use Deadly Leap against a cluster. Reserve Seismic Rupture for a dangerous ranged attacker or a heavily armored defender, when that creature is grounded on the same surface within 15 ft. It slams its forelimbs down and a crack races toward the target. If that target is ineligible, keep Rupture in reserve. Do not invent a longer reach.",
-                "{@b 3. Reposition.} Split the remaining movement around attacks. Leap as a bonus action to cover ground (10 ft cost); descend for 5 ft when possible, moving back toward the Core. Describe surface tremors. It cannot attack from total cover underground; let characters Ready attacks for a visible, in-range emergence and take legal opportunity attacks when it leaves reach. No extra attacks or free movement."
+                "{@b 1. Move.} The bulette starts exposed above B2 and moves toward the Core or a reachable intruder, using as much of its 40 ft movement as terrain permits. From underground, it ascends for 5 ft. Creatures approaching or handling the collar draw its attention.",
+                "{@b 2. Attack.} Two Bites against reachable intruders, or Deadly Leap against a group. The guardian reserves Seismic Rupture for a dangerous ranged attacker or heavily armored defender within 15 ft, grounded on the same surface. It slams its forelimbs down and a crack races toward the target.",
+                "{@b 3. Reposition.} The bulette spends remaining movement circling back toward the Core, using its bonus Leap (10 ft movement) or descending (5 ft) when possible. Moving ridges in the sand reveal its underground path. It has Total Cover underground and cannot attack until it emerges, when readied attacks may trigger."
               ]
             },
             {
@@ -3447,7 +3447,7 @@
               "name": "Encounter-specific rulings",
               "entries": [
                 "The creature's movement, terrain interactions and tactics are in {@adventure Running the guardian|AHLCampaign|42}. If a character has Rebuke the Violent, it can react to a Bite damaging another creature, but not Seismic Rupture or Deadly Leap; neither is an attack roll.",
-                "Use the starting HP selected in {@adventure the combat dashboard|AHLCampaign|40}."
+                "Starting HP is set in {@adventure the combat dashboard|AHLCampaign|40}."
               ]
             },
             {
@@ -3475,8 +3475,8 @@
               "type": "entries",
               "name": "After the guardian",
               "entries": [
-                "Once the guardian is defeated or safely secured, the crew may rest if the area is safe, or proceed directly to the pedestal. If play was paused here, use the actual resources and conditions carried forward from the previous scene.",
-                "The guardian's state and the Core, jar and key locations remain as established in play. If the crew already inspected the phylactery door, remind them that a magical shield blocked the door. For the default continuation after defeating the bulette, the Core is still in its locked collar. Sheriff is expecting the crew to return to the bell. If the crew did not defeat the guardian, account for its actual containment or restraint before removing the Core."
+                "After the guardian is defeated or secured, the cavern offers a safe interval for a short rest before the pedestal is opened.",
+                "If the Core remains seated, the crystal is secured in its locked collar and the phylactery door remains shielded. Sheriff awaits the crew at the salvage bell."
               ]
             },
             {
@@ -3491,21 +3491,21 @@
               "maxWidth": 540
             },
             "{@b DM cutaway:} The sphere extends below the cavern floor. This is a reference for the field’s three-dimensional shape, not a player map.",
-            "The violet crystal feeds light into the locked brass collar. The bulette cannot manipulate its lock or force it open. An examination reveals the glyphs and keyhole (5A); a DC 12 Arcana or suitable tool check exposes stored force. Do not announce the risk of backlash unless they examine the apparatus. The field collapse is separate, known information.",
+            "The violet crystal feeds light into the locked brass collar. The bulette cannot manipulate or force open the lock. An inspection reveals the glyphs and keyhole (5A); a successful DC 12 Intelligence (Arcana) or suitable tool check detects the stored force. The risk of discharge is not apparent without inspection.",
             {
               "type": "entries",
               "name": "Extraction",
               "entries": [
-                "{@b 1. Unlock.} A character next to the collar uses the stolen key as a Utilize action. No roll. The collar's lights shift amber. The crystal remains seated and both magical barriers remain active.",
-                "{@b 2. Lift.} A second adjacent Utilize action removes the Core. The operator makes a DC 14 Constitution saving throw as the apparatus discharges. Roll 2d6 force damage once: failure takes full damage; success takes half (round down). The operator retains the crystal unless incapacitated, in which case it drops in their space. At 0 HP use normal unconsciousness, death saves and healing rules. The containment sphere and the shield in front of the phylactery chamber door collapse immediately, regardless of the save result. This is one backlash event per extraction, not ongoing damage. The crystal is not destroyed or drained.",
+                "{@b 1. Unlock.} From within 5 feet, a creature uses the stolen key as a Utilize action. The collar lights turn amber, but both magical barriers remain active.",
+                "{@b 2. Lift.} From within 5 feet of the unlocked collar, a creature uses a Utilize action to lift the Core. The discharge forces a DC 14 Constitution saving throw: 2d6 force damage on a failure, half on a success (round down). If incapacitated by the discharge, the creature drops the Core in its space. Both magical barriers collapse immediately.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
                     "The violet crystal comes free. The light across the cavern flickers, then vanishes. The crystal still glows faintly; tiny engraved symbols run across one of its faces."
                   ]
                 },
-                "If someone is standing at the vault door when the crystal is removed, describe the magical shield flickering out at the same moment. Otherwise, the crew learns it has dropped when they return to the door. Do not reveal the concealed door or jar to characters who have not discovered them.",
-                "{@b 3. Leave.} All creatures can now cross the boundary. If the guardian lives and is unrestrained, it may escape on its next normal turn. If the crew has secured it with a cage, restraint or spell, that method must hold after the field collapses. A short-duration spell only buys its duration."
+                "At the vault door, the shield flickers out at the same instant. Characters elsewhere discover this when they reach the door.",
+                "{@b 3. Leave.} The former boundary can now be crossed freely. A living, unrestrained guardian can escape on its next turn. Restraints or spells must hold independently of the field."
               ]
             },
             {
@@ -3514,7 +3514,7 @@
               "entries": [
                 "{@b No key.} A character may spend 1 minute studying the collar, then make a DC 18 Dexterity check with Thieves' Tools or Intelligence check with relevant tools. Failure leaves it locked; retry after another minute. No additional damage.",
                 "{@b Reseating the Core.} From within 5 ft, use a Utilize action to put the crystal back. No backlash on insertion. The sphere and vault-door shield reform immediately; creatures already outside it are not recaptured. The collar remains unlocked unless relocked with the key. Pick up a dropped Core with a normal object interaction.",
-                "{@b Core removed.} The Core supplies power to the pedestal: while installed, it sustains the containment sphere and the phylactery-door shield. Removing it interrupts both. The crystal alone does not create either barrier. Detect Magic reveals active magic; Identify reveals the Core's function as the source of both barriers and that it is a component of the Helm of Authority. Its engraving is visible upon inspection, but Identify does not translate the symbols; use Nyx's manuscript and the adapted orrery in {@adventure the next component|AHLCampaign|51}. The Core does not project either barrier on its own. Ordinary blows do not operate the powered lock; adjudicate unusual magic before commitment. The Core is part of the Helm of Authority; Sheriff knows only the prison mechanism."
+                "{@b The recovered Core.} This Helm of Authority component powers both barriers only while seated in the pedestal. Detect Magic reveals active magic; Identify reveals its connection to the barriers and the Helm. Its visible engraving encodes the next destination; Nyx’s manuscript and adapted orrery decipher it ({@adventure the next component|AHLCampaign|51}). Striking the collar cannot operate its lock. Sheriff knows only the prison mechanism."
               ]
             },
             {
@@ -3522,7 +3522,7 @@
               "name": "Next: the east wreck or the return track",
               "entries": [
                 "The eastern wreck lies against the far cavern wall. From the pedestal, the crew can cross the cavern floor where the sphere stood directly to it. Sheriff’s directions lead to the inspection plate behind the wreck; characters who found the door earlier can return to it without another search. See {@adventure the hidden hatch|AHLCampaign|45}.",
-                "The western opening leads back along the salvage track to {@adventure the salvage bell|AHLCampaign|47}. If the guardian escaped when the sphere fell, account for its location before the crew leaves."
+                "The western opening leads back along the salvage track to {@adventure the salvage bell|AHLCampaign|47}. A living guardian that escaped the collapsed sphere remains loose in the yard."
               ]
             },
             {
@@ -3550,7 +3550,7 @@
               "type": "entries",
               "name": "The hidden hatch",
               "entries": [
-                "The east wreck (C35/R18) presses against the cavern wall outside the ring. Follow the southern perimeter or circle the ring from the north. Sheriff's directions identify the concealed inspection plate behind the wreck without a roll. Otherwise a DC 13 Intelligence (Investigation) or Wisdom (Perception) check locates it; after five minutes of searching, hinge marks reveal it even on a failed check.",
+                "The east wreck (C35/R18) presses against the cavern wall outside the ring. Paths along the north and south perimeter reach it. Sheriff’s directions identify the concealed inspection plate behind the wreck without a roll. A DC 13 Intelligence (Investigation) or Wisdom (Perception) check locates it without directions; after five minutes of searching, the hinge marks reveal it even on a failed check.",
                 {
                   "type": "entries",
                   "name": "Read aloud when the hatch is found",
@@ -3563,7 +3563,7 @@
                     }
                   ]
                 },
-                "Lift the latch by hand. Reveal only the narrow eastward passage, not the whole vault until characters gain access. Voss hid his spirit jar behind the warded chamber door; no other creature guards it."
+                "The latch opens by hand, revealing a narrow eastward passage. Voss’s spirit jar lies beyond a warded door at its far end; no other creature guards the passage."
               ]
             },
             {
@@ -3572,20 +3572,26 @@
               "entries": [
                 "At the end of the narrow passage, the crew reaches the door to the phylactery chamber. If the Core is still seated, a separate magical shield covers the doorway.",
                 {
-                  "type": "insetReadaloud",
+                  "type": "entries",
+                  "name": "While the Core is seated",
                   "entries": [
-                    "A sheet of blue-green light covers the door at the end of the passage. The surface flickers in the same colors as the sphere over the cavern floor. The light stretches from jamb to jamb, sealing the opening."
+                    {
+                      "type": "insetReadaloud",
+                      "entries": [
+                        "A sheet of blue-green light covers the door at the end of the passage. The surface flickers in the same colors as the sphere over the cavern floor. The light stretches from jamb to jamb, sealing the opening."
+                      ]
+                    }
                   ]
                 },
-                "The shield prevents ordinary entry through the door while the Aether Core is seated. The shield shimmers in time with the containment sphere. Detect Magic reveals magic on the doorway; Identify on the Core or its pedestal reveals that the same source powers both barriers. The crew can return to the pedestal and remove the Core to disable both barriers. They may try other approaches; adjudicate unusual magic on its actual effects without assuming the shield has the exact same one-way rules as the sphere.",
-                "{@b Once the Core is removed.} The shield vanishes, leaving the door accessible. If the crew saw the shield before, describe the now-dark doorway. If they reach the door for the first time after extraction, describe bare stone and a door instead of a still-active shield. Open the door and continue below."
+                "While the Core is seated, the magical shield seals the doorway and prevents entry. It shimmers in time with the containment sphere. Detect Magic reveals its magic; Identify on the Core or pedestal reveals the shared power source. With the shield active, the passage ends at the closed door. The route back through the east hatch reaches {@adventure the pedestal|AHLCampaign|44} or {@adventure the guardian|AHLCampaign|40}.",
+                "{@b After Core extraction.} The shield has vanished. A bare stone doorway and closed door now stand at the end of the passage. Opening the door reveals the chamber below."
               ]
             },
             {
               "type": "entries",
-              "name": "Inside the vault",
+              "name": "Inside the vault — after the shield falls",
               "entries": [
-                "Use this scene only when the crew has gained access through the chamber door. Do not show the interior while the functioning shield still blocks entry.",
+                "The chamber can be seen only through its open, unshielded doorway.",
                 {
                   "type": "image",
                   "href": {
@@ -3603,14 +3609,14 @@
                     "Beyond the narrow passage lies a square chamber of dark red stone. Lamps burn in its four corners. On a low dais stands a brass reliquary. Within it a dark glass vessel throbs with a cold point of light. For an instant, a young man's face appears in the glass."
                   ]
                 },
-                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See {@adventure area 7A-1|AHLCampaign|46} to interact with it."
+                "The vault occupies C39–47/R14–22, with the dais at C43/R18. The reliquary bears the same company seal seen on the payment slips and its clamps have visible release latches. Anyone familiar with liches recognizes the vessel as a phylactery; Sheriff can also identify it. See {@adventure area 7A-1|AHLCampaign|46}."
               ]
             },
             {
               "type": "entries",
-              "name": "Next: examine the spirit jar",
+              "name": "The open chamber",
               "entries": [
-                "Once the chamber is accessible and the crew enters, continue with {@adventure the reliquary|AHLCampaign|46}. If the crew turns back, retrace the passage to the east wreck. If the shield is still active, the crew may return to the pedestal, approach the guardian or withdraw; removing the Core drops the shield. Use the extraction scene if the guardian is already defeated and the crew still needs the Core; only return to guardian combat if it is alive and the crew chooses to engage."
+                "The open chamber contains the {@adventure reliquary|AHLCampaign|46}. The narrow passage leads back to the east wreck and the cavern exit."
               ]
             },
             {
@@ -3670,8 +3676,8 @@
               "type": "entries",
               "name": "Next: return to the salvage bell",
               "entries": [
-                "When the crew has the Core and has either broken, taken or left the jar, retrace the narrow passage, walk out through the east hatch and cross the cavern toward the western opening. Follow the track out to {@adventure the salvage bell|AHLCampaign|47}. Do not narrate any magical signal, warning or change to Voss's body when the jar breaks.",
-                "If the Core is still seated, return to {@adventure the pedestal and extraction procedure|AHLCampaign|44} if the guardian is defeated or safely restrained. If it is alive and uncontained, use {@adventure the guardian encounter|AHLCampaign|40} only if the crew chooses to engage it. The crew may leave the Core seated and depart via the perimeter. If they take the intact jar, they may have it identified or destroyed by Sheriff when it is safe to do so; do not assume he is unharmed or alive when they return."
+                "From the vault, the narrow passage returns to the east wreck and the cavern floor. The western opening leads along the track to {@adventure the salvage bell|AHLCampaign|47}.",
+                "If the Core remains seated, the route back to {@adventure the pedestal|AHLCampaign|44} passes the containment sphere. A living guardian remains a danger within it ({@adventure the guardian encounter|AHLCampaign|40}). An intact jar can be carried to Sheriff, who can identify and destroy it if he survives the confrontation."
               ]
             },
             {
@@ -3698,9 +3704,9 @@
             "The western track leads through the old shipwrecks and back to the chain checkpoint beside the salvage bell. Sheriff promised to meet the crew here.",
             {
               "type": "entries",
-              "name": "Arrival at the bell — default scene",
+              "name": "The duel at the bell",
               "entries": [
-                "If Voss has discovered the missing key, has not already been defeated and the guardian is defeated or contained, read the following as the crew approaches the bell. They see the fight directly.",
+                "Voss discovers the missing collar key while the crew is underground and confronts Sheriff outside the Pit. By the time the crew returns to the bell, their duel is underway.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
@@ -3719,7 +3725,7 @@
                   "title": "Voss and Sheriff fight beneath the salvage bell",
                   "maxWidth": 700
                 },
-                "The pair are still fighting when the crew arrives. Ask what they do rather than assume they join in. Use {@adventure the confrontation at the bell|AHLCampaign|49} immediately if they intervene, or {@adventure the salvage yard encounter reference|AHLCampaign|48} for staging the location. They can approach, speak, try to save Sheriff or leave. The uphill road leads through the market toward the Dragonfly."
+                "Voss and Sheriff are still fighting as the crew arrives. The {@adventure confrontation at the bell|AHLCampaign|49} gives their condition and actions; the {@adventure salvage yard map|AHLCampaign|48} gives their locations. The uphill road leads through the market toward the Dragonfly."
               ]
             },
             {
@@ -3736,10 +3742,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@b Guardian escaped:} The checkpoint workers abandon their posts and evacuation continues. If the Voss confrontation occurred, use the actual positions and danger at the bell. The crew can intercept the guardian, intervene, or leave. Do not declare the town safe while the guardian threatens it.",
-                    "{@b Jar intact or missing:} Voss can still reform if killed. The crew can rescue Sheriff or fight Voss before going back to the vault, destroy a jar they are carrying, or depart. If Sheriff survives and they bring the intact jar to him once safe, he can identify it and ask permission to destroy it.",
-                    "{@b Voss already dead:} Do not narrate the confrontation. If the jar is destroyed before reformation and the guardian is safe, continue directly to {@adventure Salvation's aftermath|AHLCampaign|50}. If the jar is still intact, the town is not permanently free; resolve its destruction or departure.",
-                    "{@b An earlier warning or confrontation:} Use the actual location, participants, HP and resources at this point in play. The stolen key still provides motive, but never assign Voss depleted resources for a duel that did not happen or undo damage already dealt."
+                    "{@b Guardian escaped.} Checkpoint workers abandon their posts and evacuate the yard. The loose guardian continues to threaten Salvation, whether or not Sheriff and Voss are fighting.",
+                    "{@b Jar intact or missing.} Voss can still reform if killed. A surviving Sheriff recognizes an intact jar brought to him and asks to destroy it once safe. The vault remains accessible while the Core is removed.",
+                    "{@b Voss already dead.} Sheriff’s confrontation is unnecessary. If the jar was destroyed before reformation and the guardian is safe, see {@adventure Salvation’s aftermath|AHLCampaign|50}. Otherwise, Voss can still return from the intact jar.",
+                    "{@b Earlier confrontation.} If Voss discovered the theft before the crew entered the Pit, the confrontation may already have occurred. His remaining HP and spell slots depend on that encounter; without a duel, use his full-strength profile.",
+                    "{@b Sheriff reached before Voss discovers the theft.} Sheriff is waiting beside the salvage bell as promised. If the crew has destroyed the jar, he is ready to gather the resistance; otherwise he asks whether they found it."
                   ]
                 }
               ]
@@ -3768,7 +3775,7 @@
           "type": "section",
           "name": "II. 7C. The salvage bell — encounter staging",
           "entries": [
-            "This is the same location already visible at the salvage bell, not a separate scene or journey. The crew returns from the Pit track on the east side of the bell; the road west leads uphill into town. The crane-frame bell (town map 14), unhooked chain checkpoint (15), old hoist (13), and discarded hull detour (16) are visible on the illustrated encounter map.",
+            "The salvage bell stands between the town and the Pit. The track approaches from the east; the road west climbs into town. The map shows the crane-frame bell (town map 14), chain checkpoint (15), old hoist (13) and discarded-hull detour (16).",
             {
               "type": "image",
               "href": {
@@ -3784,15 +3791,15 @@
               "type": "entries",
               "name": "Terrain and placement",
               "entries": [
-                "The map is 24 × 16 squares (5 feet each). Road to town is west; track to the Pit is east. Place the crew at the east approach C22–24/R9–11, or where they actually emerge. Sheriff is beside the bell's west support at C8/R9; Voss is facing him at C13/R9. Use two Medium tokens. Adjust positions for the crew's actual approach.",
+                "The map is 24 × 16 squares (5 feet each). The Pit approach is C22–24/R9–11, Sheriff’s position is C8/R9 beside the bell’s west support, and Voss faces him at C13/R9. Both are Medium.",
                 {
                   "type": "list",
                   "items": [
                     "{@b Bell and crane (around C7–12/R5–8).} The crane's two grounded supports at C7–8/R8 and C11–12/R8 provide Half Cover and block their occupied squares. The bell hangs overhead. The main road beneath and south of the frame is open.",
-                    "{@b Wrecks north of the road.} The two solid discarded hulls occupy the northern edge (roughly C6–15/R1–4 and C16–24/R2–6). Hulls and large boulders block movement and provide Total Cover when they obstruct the line. Gaps between the hulls form the visible outer detour; move around the actual art rather than treating the entire northern area as blocked. Loose rubble and small debris are difficult terrain.",
-                    "{@b Old hoist (C2–5/R3–5).} The machinery and its raised platform provide cover. Use the clear lane south of the hoist for access; no climbing is required on the road.",
+                    "{@b Wrecks north of the road.} Two solid hulls occupy roughly C6–15/R1–4 and C16–24/R2–6. Hulls and large boulders block movement and provide Total Cover when they obstruct the line. Gaps form the outer detour; loose rubble and small debris are Difficult Terrain.",
+                    "{@b Old hoist (C2–5/R3–5).} Machinery and its raised platform provide cover. The open lane south of the hoist requires no climbing.",
                     "{@b Checkpoint (posts at C14/R8 and C17/R8).} The chain has been unhooked and lies to one side. It is not an active barrier. The posts and boulders can provide cover; the road remains open.",
-                    "{@b Cart, cages and salvage (C17–20/R12–14) and southern boulders (C10–13/R12–13).} Cart and stacked cargo provide Half Cover, large rock faces can provide Total Cover. Unoccupied squares around them are traversable; rubble is difficult terrain. No magical nullification field is present."
+                    "{@b Cart, cages and salvage (C17–20/R12–14) and southern boulders (C10–13/R12–13).} The cart and stacked cargo provide Half Cover, large rock faces can provide Total Cover. Unoccupied squares are traversable; rubble is Difficult Terrain."
                   ]
                 },
                 "{@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}"
@@ -3802,8 +3809,8 @@
               "type": "entries",
               "name": "At the checkpoint",
               "entries": [
-                "The company workers are keeping clear of the fight. The crew can approach Sheriff, speak to Voss, intervene, or leave by the road. Use their actual approach and positions, rather than moving anyone to a predetermined square. If they were warned about an earlier confrontation, use what really occurred.",
-                "Go directly to {@adventure Voss and Sheriff|AHLCampaign|49} when the crew arrives at the fight. If they refuse to intervene or leave, follow their actual choices; the situation is not automatically resolved."
+                "The company workers keep out of the duel. The road to town remains open.",
+                "Voss’s and Sheriff’s starting conditions appear in {@adventure the confrontation at the bell|AHLCampaign|49}."
               ]
             },
             {
@@ -3831,8 +3838,8 @@
               "type": "entries",
               "name": "Starting the fight at the bell",
               "entries": [
-                "The crew has already seen Sheriff and Voss fighting beneath the salvage bell in 7B. Do not repeat the arrival read-aloud or have anyone move to another location.",
-                "Voss turns to face the crew on their arrival, his human disguise slipping. Let characters speak, approach, get Sheriff out or withdraw. If they engage, roll initiative normally; neither side receives an automatic free round. Voss's current body persists whether or not his phylactery survives."
+                "The salvage bell is the site of the confrontation described in 7B.",
+                "Voss turns to face the arriving crew, his human disguise slipping. If they join the fight, initiative determines the order of actions. His current body survives even if the phylactery has been destroyed."
               ]
             },
             {
@@ -3850,9 +3857,9 @@
                   "title": "Salvage bell — keyed illustrated DM map (starting positions)",
                   "maxWidth": 700
                 },
-                "Use the 24 × 16 illustrated map above. Voss starts C13/R9, Sheriff C8/R9 beside the bell support; the crew returns from the Pit at C22–24/R9–11. Place everyone according to their actual approach before rolling initiative. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. Use {@adventure the salvage bell terrain and placement reference|AHLCampaign|48} for exact locations, cover and paths.",
-                "{@b Sheriff.} Use {@creature Sheriff|AHLCampaign}. He starts at 5 of 85 HP, AC 16, initiative 10, speed 30 ft. Action Surge, Second Wind, Indomitable and Covering Counter are spent. His priority is getting himself and others to safety; he takes Disengage or Dodge when necessary and seeks cover. If rescued or healed enough to rejoin the fight, he may use his remaining attacks and Rescue Maneuver to support the crew; do not forbid him from acting or assume he kills Voss. At 0 HP, he falls unconscious and makes death saving throws like a player character; ordinary healing and stabilization work. If the encounter happens earlier, use his full block with actual damage and spent resources.",
-                "{@b Voss.} Use {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the default scene. Set his current HP to 73 (maximum 97), AC 14, initiative +3; one legendary resistance and one legendary action use per round. Available spell slots: 4 first, 3 second, 1 third; no 4th–7th slots. His cantrips are still available. If this fight occurred early before Sheriff weakened him, use the full block and any resources spent in play."
+                "Voss starts at C13/R9, Sheriff at C8/R9, and the Pit approach is C22–24/R9–11. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. The {@adventure salvage bell terrain key|AHLCampaign|48} describes cover and routes.",
+                "{@b Sheriff.} {@creature Sheriff|AHLCampaign} begins the confrontation at 5/85 HP, AC 16, initiative 10, speed 30 ft. Action Surge, Second Wind, Indomitable and Covering Counter are spent. He seeks cover or retreats using Disengage or Dodge; if healed enough to fight, he supports the crew with attacks and Rescue Maneuver. At 0 HP he makes death saving throws and can be stabilized or healed. Before the duel, he uses his full stat block.",
+                "{@b Voss.} After the duel, {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} begins at 73/97 HP with the resources below. Before the duel, he uses his full-strength profile."
               ]
             },
             {
@@ -3909,7 +3916,7 @@
                     ]
                   ]
                 },
-                "Use these starting values only if the prior duel occurred as described. If the crew attacked earlier, use the full stat block and track actual resources. No legendary action before the first turn unless already available from the ongoing fight.",
+                "These starting values represent the aftermath of the duel. An earlier encounter uses the full-strength profile, reduced by any resources already spent. If entering initiative from the ongoing fight, his legendary action is available only if unspent.",
                 {
                   "type": "entries",
                   "name": "Each round",
@@ -3917,11 +3924,11 @@
                     {
                       "type": "list",
                       "items": [
-                        "{@b Start of Voss's turn:} If Fire or Radiant damage suppressed his healing, skip the 10 HP recovery and clear the marker. Otherwise recover 10 HP, up to 97. If at 0 HP and unable to recover at this point, Voss dies; otherwise the healing brings him back. Refresh the one legendary action.",
-                        "{@b Voss's turn:} Move up to 30 ft and take one action. Choose Void Grasp, a cantrip, a spell with a remaining slot, or an ordinary action. No extra multiattack. He can use cover, retreat or move around opponents.",
-                        "{@b After another creature's turn:} If conscious and able to act, spend his single legendary action on Gravity Fold (teleport 15 ft to an unoccupied space he can see, no opportunity attack) or a cantrip that normally takes an action. No Astral Collapse or extra Void Grasp in this weakened profile.",
-                        "{@b When damaged:} Apply resistance/immunity first. If concentrating, roll CON +7 vs DC 10 or half damage taken (round down), whichever is greater, maximum DC 30. Unconsciousness ends concentration. Mark Fire/Radiant even if Voss has already spent his legendary action.",
-                        "{@b At the killing blow:} If positive HP would become 0, roll CON +7 vs DC 5 + damage taken, except on Radiant or a critical hit. Success leaves 1 HP. The remaining Legendary Resistance may turn that failed save into success, but cannot create a save where Cohesion is bypassed. If he reaches 0 HP, he is unconscious until the start-of-turn Reconstitution check; he makes no death saves. Absent suppression, he can rise again. Confirm the jar's destruction separately to prevent his later return."
+                        "{@b Start of Voss’s turn.} Astral Reconstitution restores 10 HP, up to 97, unless he took fire or radiant damage since his previous turn. If at 0 HP, this recovery returns him to consciousness; if it is suppressed, he dies. His legendary action refreshes at the start of his turn.",
+                        "{@b Action options.} Void Grasp, a cantrip or a spell with a remaining slot. Speed 30 ft.",
+                        "{@b Legendary action.} After another creature’s turn, a conscious Voss can expend his one action to cast a one-action cantrip or use Gravity Fold (teleport 15 ft to a visible, unoccupied space). Astral Collapse and legendary Void Grasp are unavailable while weakened.",
+                        "{@b Damage.} Concentration save: CON +7, DC 10 or half damage taken (round down), whichever is greater, maximum DC 30. Unconsciousness ends concentration. Fire or radiant damage suppresses the next Astral Reconstitution.",
+                        "{@b Reducing Voss to 0 HP.} Astral Cohesion: CON +7, DC 5 + damage taken; success leaves 1 HP. Radiant damage and critical hits bypass this save. Legendary Resistance can turn a failed Cohesion save into success. At 0 HP, Voss is unconscious until his next Reconstitution; he makes no death saves. His surviving jar permits reformation even if this body dies."
                       ]
                     }
                   ]
@@ -3959,7 +3966,7 @@
                   "type": "entries",
                   "name": "Action and spell quick reference",
                   "entries": [
-                    "Save DC 17 and spell attack +9 throughout. All listed combat spells take one action unless noted. C = concentration; only one concentration spell at a time. A higher slot is spent instead of the base slot. For area damage, roll once and apply the same total to affected targets, halving on successful saves (round down) where stated. Full spell descriptions remain linked.",
+                    "Spell save DC 17; spell attack +9. All listed combat spells take an Action unless noted. C = Concentration. Area damage uses one roll for all targets; half damage is rounded down. Spell names link to the full rules.",
                     {
                       "type": "table",
                       "colLabels": [
@@ -4045,10 +4052,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@b On his turn:} use movement and the terrain. Choose Void Grasp against a creature in reach; use a suitable remaining spell when he cannot reach a target or needs control. At range use Ray of Frost or Magic Missile; Web or Levitate can obstruct pursuit. A single remaining third-level slot can be used for Vampiric Touch, Fear or another prepared third-level spell. Track the slot and concentration.",
-                    "{@b Legendary action:} spend only one use per round on Gravity Fold to change position, avoid being surrounded or cross behind cover, or cast a cantrip. He cannot use Astral Collapse or a legendary Void Grasp in the depleted form.",
-                    "{@b Counterplay:} describe radiant or fire damage making the star-filled seams go dark, while other wounds close at the start of his turn. Fire/radiant suppresses the next regeneration; radiant or a critical hit bypasses Astral Cohesion. If the PCs reduce him to 0 HP without suppressing regeneration, he may rise on his next turn.",
-                    "{@b Retreat:} if he can no longer win, Voss tries to escape along an open route from the bell into the yard or toward town. He must move or teleport normally, and can be stopped. If caught and the jar is destroyed, death is permanent. If the crew withdraws, Sheriff survives only if they secure his escape or the DM adjudicates a credible rescue; do not announce a victory offscreen."
+                    "{@b On his turn.} Voss uses Void Grasp against nearby foes, Ray of Frost or Magic Missile at range, and Web or Levitate to obstruct pursuit. His last 3rd-level slot may power Fear, Vampiric Touch or another prepared 3rd-level spell.",
+                    "{@b Legendary action.} Gravity Fold lets him slip behind cover or out of a surrounding group. Otherwise he uses a cantrip.",
+                    "{@b Counterplay.} His wounds knit closed at the start of his turn, but fire or radiant damage dims the star-filled seams and interrupts this recovery. Radiant damage and critical hits bypass Astral Cohesion.",
+                    "{@b Retreat.} If losing, Voss attempts to flee into the yard or toward town, using movement and Gravity Fold to break pursuit. If abandoned at the bell, Sheriff remains critically wounded and at Voss’s mercy."
                   ]
                 }
               ]
@@ -4093,17 +4100,17 @@
               "type": "entries",
               "name": "Ending the confrontation",
               "entries": [
-                "{@b Permanent victory.} If Voss dies and the jar is destroyed, the crew has ended his ability to return. If the guardian is safe, continue to {@adventure Salvation's aftermath|AHLCampaign|50}. If it still threatens town, resolve that danger first; a victory over the lich does not contain the beast.",
-                "{@b Voss defeated, jar intact.} The lich's body is gone for now, but the intact spirit jar allows reformation in 1d10 days. If the crew destroys the jar before Voss reforms, he cannot return. A surviving and conscious Sheriff urges them to destroy it; otherwise use a surviving resistance member with knowledge of the jar or the crew's own discovery. They may return to the vault now, destroy a carried jar or leave knowing Voss can return. Do not announce permanent liberation while the jar remains intact.",
-                "{@b Voss escapes or the crew withdraws.} Follow their real choices: pursuit, regrouping, rescuing Sheriff or departure. Sheriff survives only if his actual outcome supports it. Voss's living body and remaining resources still exist; a destroyed jar prevents later reformation but does not kill the living lich. Do not announce an offscreen victory.",
-                "Record Voss's bodily fate, the spirit jar's fate, Sheriff's condition, the guardian's state and whether the crew recovered the Core. These determine Salvation's outcome, not a predetermined victory. Once the crew resolves or leaves the situation, continue to {@adventure Salvation's aftermath|AHLCampaign|50} only when the liberation conditions are met, or {@adventure the Dragonfly|AHLCampaign|51} if they depart without freeing it."
+                "{@b Permanent victory.} Voss can never return if his body dies and the jar is destroyed. If the guardian is also safe, see {@adventure Salvation’s aftermath|AHLCampaign|50}. Otherwise the escaped guardian remains a danger to the settlement.",
+                "{@b Voss defeated, jar intact.} His body reforms near the jar in 1d10 days. Destroying it before reformation makes his death permanent. A conscious Sheriff urges the crew to destroy the jar; another surviving resistance member with knowledge of it can do the same. Until then, Voss’s defeat is temporary.",
+                "{@b Voss escapes or the crew withdraws.} Voss retains his current body and remaining resources. Destroying the jar prevents reformation but does not kill him. Sheriff’s survival depends on his injuries and whether he escapes or is rescued.",
+                "A permanently dead Voss and a contained or defeated guardian lead to {@adventure Salvation’s aftermath|AHLCampaign|50}. Departure without freeing Salvation leads to {@adventure the Dragonfly|AHLCampaign|51}."
               ]
             },
             {
               "type": "entries",
               "name": "Searching Voss",
               "entries": [
-                "After Voss's body has actually died (not merely dropped unconscious at 0 HP), the cracks in his skin darken and the last sparks of his magic gutter out. His body, clothes and personal effects remain. A character who searches him finds the following, without an ability check:",
+                "When Voss dies, the cracks in his skin darken and the last sparks of his magic gutter out. His body and possessions remain. A search reveals the following without a check:",
                 {
                   "type": "table",
                   "colLabels": [
@@ -4133,8 +4140,8 @@
                     ]
                   ]
                 },
-                "If he escapes or is still alive, he retains any possessions not actually taken from him. He carries no additional spellbook or magic item in this scene. Company property and records remain the settlement's assets, not a second treasure payout.",
-                "The dead body confirms the current incarnation is defeated, not that his return is impossible. If the crew destroyed the jar, the broken glass or their eyewitness account can establish that the Soul Anchor is gone."
+                "Voss’s possessions remain with him unless taken. No spellbook or other magic item is on his person. Company property and accounts belong to the settlement.",
+                "His body confirms his defeat; only the destruction of the phylactery establishes that he cannot return."
               ]
             },
             {
@@ -4164,25 +4171,25 @@
               "type": "entries",
               "name": "When Salvation is free",
               "entries": [
-                "Use this scene only if Voss is permanently dead and the guardian is safe. If Voss escaped or can reform, or the guardian still threatens the settlement, resolve those consequences first or let the crew depart without declaring permanent liberation.",
-                "Give the crew a chance to tell Sheriff (or Jenny if he cannot speak for the resistance) what happened in the chamber and at the bell. They can show the fragments of the jar, describe its destruction and Voss's failed regeneration, or bring the company signet as evidence of his bodily defeat. The signet alone does not prove the phylactery is destroyed. Sheriff recognizes the significance of the jar's destruction; if he is dead, Jenny listens to the crew's eyewitness account. Do not demand a specific item or roll if the crew can explain what they actually witnessed.",
-                "The locals take control of the docks, stores and export vessels. If Sheriff survives and is conscious, he meets the crew at the landing field, his coat scorched if he fought Voss. Otherwise Jenny or a dockworker speaks on behalf of the settlement; give Sheriff appropriate care and honor the outcome played at the table.",
+                "Salvation is free when Voss is permanently dead and the guardian is defeated or safely contained.",
+                "Sheriff, or Jenny if he cannot speak for the resistance, asks what happened in the vault and at the bell. He understands that destroying the jar prevents reformation; Jenny accepts the crew’s eyewitness account. Shards of the jar corroborate its destruction, and the company signet supports Voss’s bodily defeat. The signet alone does not prove permanent death.",
+                "The locals take control of the docks, stores and export vessels. A surviving, conscious Sheriff meets the crew at the landing field, his coat scorched from the duel. Otherwise Jenny or a dockworker speaks for the settlement.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
                     "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, someone from the resistance comes over to the ship. “So it’s true, then? The jar too?”"
                   ]
                 },
-                "Let the crew answer. If they confirm the jar was destroyed, the worker lets out a long breath. “For good this time.” If they have already told the resistance, omit the question and let the worker thank them instead.",
-                "Sheriff, or Jenny if he is unable, pays the crew 100 gp total once on behalf of the freed settlement. Jenny and the workers deliver supplies; docking, routine repairs and provisions are covered. If the crew helped during the uprising, let one of the workers they assisted bring the supplies to the Dragonfly. Workers can now sell their own salvage and shop with their own earnings. Salvation becomes a friendly port.",
-                "If the crew has not yet recovered the Core, the workers open the gate and let them return to the Pit. If the guardian was already defeated, resume at {@adventure the Core's extraction procedure|AHLCampaign|44} without repeating the fight. If it is still alive and the Core is seated, use {@adventure the Pit threshold|AHLCampaign|38} and actual guardian state. Do not give an additional payment."
+                "When the crew confirms the jar’s destruction, the worker exhales. “For good this time.” If the resistance already knows, the worker simply thanks them.",
+                "Sheriff, or Jenny on his behalf, pays the crew 100 gp total from the freed settlement. Workers deliver supplies and cover docking, routine repairs and provisions. Salvagers can sell their own salvage and shop with real earnings. Salvation becomes a friendly port.",
+                "The workers open the gate for a crew still seeking the Core. If the guardian is defeated, they return to {@adventure the pedestal|AHLCampaign|44}; if it remains contained, see {@adventure the Pit threshold|AHLCampaign|38}."
               ]
             },
             {
               "type": "entries",
               "name": "Leaving town",
               "entries": [
-                "From the salvage bell, follow the road uphill through the market to the berths. If they are already at the landing field, the Dragonfly is there. Continue with {@adventure the Dragonfly and next course|AHLCampaign|51} when the crew is ready."
+                "From the bell, the road climbs through the market to the landing field and {@adventure the Dragonfly|AHLCampaign|51}."
               ]
             },
             {
@@ -4217,7 +4224,7 @@
               "title": "Dragonfly Chart Table",
               "maxWidth": 540
             },
-            "Return to the Dragonfly at the landing field by the route from the crew's actual location: the uphill road if they came from the salvage bell, or the market road if they came through town. If the crew freed the settlement and has not already collected the reward, Sheriff or Jenny can meet them with the supplies and one 100 gp payment described in {@adventure Salvation's aftermath|AHLCampaign|50}. Never pay twice. Otherwise they can depart once their own business is finished.",
+            "The Dragonfly awaits at the landing field, reached by the market road or the uphill road from the salvage bell. If the crew freed Salvation but has not received its reward, Sheriff or Jenny brings the supplies and 100 gp described in {@adventure Salvation’s aftermath|AHLCampaign|50}.",
             {
               "type": "entries",
               "name": "The next component",
@@ -4242,14 +4249,14 @@
               "type": "entries",
               "name": "Advancement",
               "entries": [
-                "At the chapter's conclusion, characters advance to level 5 after retrieving the Core and resolving the guardian's threat. If the chapter spans two sessions, advance only after the conclusion, not before the Voss encounter. Destroying the jar and overthrowing Voss are additional achievements, not prerequisites. If they leave with an escaped guardian still threatening the town, the milestone has not been fulfilled."
+                "Characters advance to level 5 at the chapter’s conclusion when they have recovered the Core and resolved the guardian’s threat. Voss and the jar are additional objectives."
               ]
             },
             {
               "type": "entries",
               "name": "Closing image — the Dragonfly departs",
               "entries": [
-                "Show this illustration once the crew actually departs Salvation, regardless of the town's fate.",
+                "The Dragonfly departs Salvation.",
                 {
                   "type": "image",
                   "href": {
@@ -4267,7 +4274,7 @@
               "type": "entries",
               "name": "Campaign continuity",
               "entries": [
-                "Record the actual outcome in your session notes: Core holder, guardian and jar status, Voss's fate, Sheriff's condition, Salvation's situation, level advancement and the next lead. Carry these decisions into the next chapter."
+                "The outcome of Salvation carries into the next chapter: the Core’s holder, Voss and Sheriff’s fate, the jar and the guardian, and the town’s allegiance."
               ]
             },
             {
@@ -4758,7 +4765,7 @@
               "type": "entries",
               "name": "When to use",
               "entries": [
-                "Drop this scene into any tavern, cantina, saloon or mess hall when players choose to get involved in a brewing dispute or start a fight. No fight is required. Adapt the people involved to the establishment; do not replace its established NPCs or set a plot-critical clue behind the brawl."
+                "An optional encounter for a tavern, cantina, saloon or mess hall. It begins with a brewing dispute or an argument involving the crew; it can end without combat. The brawl is independent of the adventure’s plot and its established proprietor and patrons."
               ]
             },
             {
@@ -4771,7 +4778,7 @@
                     "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
                     "“That's the last time you call me a cheat.”",
                     "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
-                    "If a player is already the cause of the trouble, skip the accusation and start with the proprietor's warning and the aggrieved patron's response. Ask what the players do."
+                    "If the dispute already involves a character, the aggrieved patron confronts that character and the proprietor orders them outside."
                   ]
                 },
                 null
@@ -4781,32 +4788,32 @@
               "type": "entries",
               "name": "Before the first punch",
               "entries": [
-                "The dispute is over a gambling debt or an insult. Either party will accept an apology, repayment, a clear explanation, or the chance to walk away without losing face. If the characters suggest a credible peaceful solution, take it. If the outcome is uncertain, one DC 12 Charisma (Persuasion or Intimidation) check settles it on success. On failure the argument continues; the patrons still let the crew leave. Roll Initiative only once someone actually attacks or tries to seize another creature by force."
+                "The dispute concerns a gambling debt or insult. Either patron accepts a credible apology, repayment, explanation or opportunity to leave with their dignity intact. If the outcome is uncertain, a successful DC 12 Charisma (Persuasion or Intimidation) check settles the dispute. Failure leaves the argument unresolved, but the crew can leave. Initiative begins with the first attack or forcible attempt to seize someone."
               ]
             },
             {
               "type": "entries",
               "name": "Encounter at a glance",
               "entries": [
-                "For four or five level 3–5 PCs, use three Tavern Brawlers and one Tavern Bruiser. For levels 1–2, start with two Brawlers and no Bruiser. For six or more PCs, add one Brawler. Higher-level characters are allowed to end an ordinary bar fight quickly; use local toughs or guards from the adventure only when the fiction warrants it, rather than inflating every patron's HP.",
-                "Pull three ordinary humanoid minis, one burly humanoid mini and one bartender/owner marker; bring a couple of spare patron tokens. Civilians are not opponents.",
-                "Roll one shared initiative for the Brawlers (+1) and one for the Bruiser (+2); PCs roll normally. The proprietor and fleeing patrons do not need their own turns."
+                "Suggested encounter size: four or five level 3–5 PCs, three Tavern Brawlers and one Tavern Bruiser; levels 1–2, two Brawlers; six or more PCs, one additional Brawler. Higher-level characters may end the brawl quickly; established local toughs or guards can become involved if summoned.",
+                "Figures: three ordinary humanoids, one burly humanoid, proprietor and spare patron markers. Civilians are noncombatants.",
+                "Brawlers share initiative (+1); the Bruiser rolls separately (+2). The proprietor and fleeing patrons are noncombatants."
               ]
             },
             {
               "type": "entries",
               "name": "Tactics and escalation",
               "entries": [
-                "The aggressor swings at the target of the dispute. Other brawlers intervene or defend themselves against whoever attacks them; do not automatically make every patron hostile to the whole party. They prefer punches, grabs and shoves; they knock down furniture as they move. The Bruiser guards companions, tries to move opponents toward the exit, and calls it quits when reduced to half HP (11). A Brawler backs off at half HP (5 or fewer) unless cornered. No one attacks an unconscious creature.",
-                "At the end of round 1 the proprietor shouts for everyone to stop; by round 2 noncombatants have cleared to the walls or exits. If it continues after round 3, the proprietor calls for local help. Use the area's established law enforcement if appropriate; otherwise the proprietor locks up and orders the troublemakers out once safe. No extra stat blocks enter automatically.",
-                "If the PCs introduce blades, destructive magic, or deadly force, describe the room recoiling and patrons seeking safety. Opponents retreat rather than fight to the death unless their specific motives justify it. The proprietor may report the incident afterward."
+                "The aggressor swings at the target of the dispute. Other brawlers defend themselves or intervene on behalf of companions. They prefer punches, grabs and shoves, knocking furniture aside as they move. The Bruiser defends companions, pushes opponents toward the exit and surrenders at 11 HP. A Brawler backs off at 5 HP or fewer unless cornered. They leave unconscious creatures alone.",
+                "At the end of round 1, the proprietor shouts for everyone to stop. By round 2, noncombatants have cleared to the walls or exits. After round 3, the proprietor calls for local law enforcement if present, or locks up and orders the troublemakers out once safe.",
+                "Drawn blades or destructive magic scatter the patrons. Ordinary brawlers flee rather than risk their lives; the proprietor may report deadly violence."
               ]
             },
             {
               "type": "entries",
               "name": "Interactive terrain",
               "entries": [
-                "Use the local tavern map where one exists. For a blank grid, use the 14 × 10 reference: each square is 5 feet. West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. Leave F–G as a clear north–south aisle. The bartender begins G1, the instigator D3, their rival D6, the third patron H6, and Bruiser J5 if used. Place PCs where they were actually sitting or standing.",
+                "An existing tavern map takes precedence over this fallback 14 × 10-square layout (5 ft each). West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. F–G is a clear north–south aisle. Bartender G1, instigator D3, rival D6, third patron H6, Bruiser J5. PCs start where they were seated or standing.",
                 {
                   "type": "image",
                   "href": {
@@ -4830,7 +4837,7 @@
               "entries": [
                 "{@creature Tavern Brawler|AHLCampaign} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
                 "{@creature Tavern Bruiser|AHLCampaign} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
-                "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
+                "Nonlethal melee attacks can leave a creature at 1 HP and Unconscious instead of reducing it to 0 HP. It begins a Short Rest; healing or a successful DC 10 Wisdom (Medicine) check made as an action wakes it. Ranged attacks do not have this option.",
                 "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
               ]
             },
@@ -4838,8 +4845,8 @@
               "type": "entries",
               "name": "Ending the scene",
               "entries": [
-                "The brawl ends when the aggressors surrender, separate, withdraw, or are knocked out; it can end immediately if the players talk it down. Allow reasonable apologies and payment for actual damage to restore the proprietor's goodwill. For minor broken mugs and a chair, a few gold pieces total is usually sufficient; assess more only for actual destruction.",
-                "No automatic arrest, reward, or plot clue. Use the local consequences already established in the adventure. A willing character can exit through either door as normal. If it suits the fiction, a patron can offer information, a new friendship, or a grudge after the dust settles."
+                "The brawl ends when the aggressors surrender, separate, withdraw or fall unconscious. A sincere apology and restitution can restore the proprietor’s goodwill. A few gold pieces covers minor broken mugs and a chair.",
+                "The proprietor may seek compensation or report serious violence; no automatic arrest, reward or plot clue follows an ordinary brawl. Surviving patrons may remember those who helped or harmed them."
               ]
             },
             {
