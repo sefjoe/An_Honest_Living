@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.24",
+        "version": "2.25",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798485907
+    "dateLastModified": 1798489507
   },
   "adventure": [
     {
@@ -441,23 +441,20 @@
           "name": "Appendix: Liv's Drink Table",
           "headers": [
             "Roll the table",
-            "Reference",
-            "DM navigation — next scene / reference"
+            "Inspiration"
           ]
         },
         {
           "name": "Appendix: The Tavern Brawl",
           "headers": [
-            "When to use",
-            "Opening",
-            "Before the first punch",
-            "Encounter at a glance",
-            "Tactics and escalation",
-            "Interactive terrain",
-            "Opponents and quick rules",
-            "Ending the scene",
-            "Optional tie-in: Liv's Drink Table",
-            "DM navigation — next scene / reference"
+            "The loaded dice",
+            "The tavern",
+            "Alternate illustrated battlemap",
+            "Before combat",
+            "Combat dashboard",
+            "How the brawl develops",
+            "Keyed terrain",
+            "After the fight"
           ]
         }
       ]
@@ -4216,15 +4213,16 @@
           "type": "section",
           "name": "Appendix: Liv's Drink Table",
           "entries": [
-            "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
-            "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
-            "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll.",
+            "Roll 1d100 for an unusual magical-drink effect. It lasts 10 minutes unless the drink specifies another duration. A one-off event happens once; a new result replaces the previous one.",
+            "All effects are harmless and temporary. They may change what creatures see, hear or taste, but do not change statistics, abilities, size, equipment, movement, conditions, damage or hit points. Apparent creatures and objects disappear when the effect ends.",
+            "Nightmare Fuel is Liv’s fey-magic wine; Salvagers Special is a magical tavern drink. Both can use this table.",
             {
               "type": "entries",
               "name": "Roll the table",
               "entries": [
                 "{@table Liv's Drink Table|AHLCampaign}",
                 {
+                  "type": "table",
                   "caption": "Liv's Drink Table",
                   "colLabels": [
                     "d100",
@@ -4237,429 +4235,414 @@
                   "rows": [
                     [
                       "1",
-                      "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+                      "A leprechaun appears, punches you in the face, and disappears. The punch does no damage."
                     ],
                     [
                       "2",
-                      "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+                      "You turn into an animated wooden puppet for the duration. You retain control of your movements."
                     ],
                     [
                       "3",
-                      "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+                      "You talk like a beaver, complete with squeaks and chattering teeth. Your words are understandable."
                     ],
                     [
                       "4",
-                      "Your entire body glows a lurid purple. The glow provides no usable illumination."
+                      "Your entire body glows bright purple. The glow does not illuminate your surroundings."
                     ],
                     [
                       "5",
-                      "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+                      "You sprout two oversized balloon-animal horns that wobble when you walk."
                     ],
                     [
                       "6",
-                      "Your head looks like a giant ham with your normal facial features."
+                      "Your head turns into a giant ham with your usual face."
                     ],
                     [
                       "7",
-                      "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+                      "A tiny wrestling announcer gives you a new ridiculous nickname every time you enter a room."
                     ],
                     [
                       "8",
-                      "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+                      "Your eyebrows become two caterpillars that crawl around your forehead."
                     ],
                     [
                       "9",
-                      "All your clothing looks as though it has been stitched together from raw sausages."
+                      "Your clothes look like they’ve been sewn from sausages."
                     ],
                     [
                       "10",
-                      "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+                      "A tiny marching band accompanies your footsteps."
                     ],
                     [
                       "11",
-                      "Your ears unfold into two enormous paper fans and periodically applaud."
+                      "Your ears turn into oversized paper fans that flap and make a loud clapping sound whenever someone finishes speaking."
                     ],
                     [
                       "12",
-                      "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+                      "You look like an unusually stern, bright pink poodle."
                     ],
                     [
                       "13",
-                      "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+                      "A miniature version of your head repeats the last word of everything you say."
                     ],
                     [
                       "14",
-                      "Your shadow develops a dance routine and performs it whenever you stand still."
+                      "Your shadow dances whenever you stand still."
                     ],
                     [
                       "15",
-                      "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+                      "The next frog you see claims to be a prince and begs for a kiss. It remains a frog."
                     ],
                     [
                       "16",
-                      "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+                      "Your voice sounds like somebody doing a terrible impression of you."
                     ],
                     [
                       "17",
-                      "You appear to have six additional arms, each making a different rude or dismissive gesture."
+                      "Six extra illusory arms appear beside you, all making rude gestures."
                     ],
                     [
                       "18",
-                      "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+                      "You grow a magnificent moustache that wiggles when you’re annoyed."
                     ],
                     [
                       "19",
-                      "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+                      "You look like a living chalk drawing; your outline flickers as if someone is redrawing it."
                     ],
                     [
                       "20",
-                      "Your teeth appear to orbit your head like a collection of tiny moons."
+                      "Your teeth appear to orbit your head like little moons."
                     ],
                     [
                       "21",
-                      "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+                      "Everything you eat or drink tastes like dry, unseasoned chicken."
                     ],
                     [
                       "22",
-                      "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+                      "Your head looks like a balloon tied to your collar."
                     ],
                     [
                       "23",
-                      "Every time you blink, your facial features arrange themselves in a slightly different order."
+                      "Your face rearranges itself every time you blink."
                     ],
                     [
                       "24",
-                      "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+                      "An unseen voice shouts “Wrong!” every time you finish a sentence."
                     ],
                     [
                       "25",
-                      "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+                      "Your shoes turn into squeaking rubber ducks."
                     ],
                     [
                       "26",
-                      "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+                      "Your entire outfit looks like an ugly homemade sweater."
                     ],
                     [
                       "27",
-                      "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+                      "A goldfish swims in an illusory fishbowl around your head."
                     ],
                     [
                       "28",
-                      "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+                      "You look like a pigeon dressed as a knight."
                     ],
                     [
                       "29",
-                      "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+                      "Cats sound like warriors charging into battle, and dogs sound like opera singers."
                     ],
                     [
                       "30",
-                      "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+                      "A puff of confetti bursts from your mouth whenever you try to speak."
                     ],
                     [
                       "31",
-                      "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+                      "Your hands look like crocodile heads that snap at each other."
                     ],
                     [
                       "32",
-                      "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+                      "You resemble a giant walking bowling ball with tiny legs."
                     ],
                     [
                       "33",
-                      "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+                      "A frog judge bangs its gavel each time you disagree with someone."
                     ],
                     [
                       "34",
-                      "Every time you turn around, a brief theatrical curtain appears and opens again."
+                      "A red stage curtain briefly opens in front of you whenever you enter a room."
                     ],
                     [
                       "35",
-                      "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+                      "Your eyebrows turn into little hedges trimmed in the shapes of animals."
                     ],
                     [
                       "36",
-                      "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+                      "Your reflection poses like a glamorous model whenever you look at it."
                     ],
                     [
                       "37",
-                      "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+                      "A tiny birthday banner appears above your head and follows you wherever you go."
                     ],
                     [
                       "38",
-                      "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+                      "A goose follows you, glaring at anyone who looks like they might have bread."
                     ],
                     [
                       "39",
-                      "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+                      "A tiny choir sings the last word of each sentence you say."
                     ],
                     [
                       "40",
-                      "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+                      "Your face looks like a badly painted portrait."
                     ],
                     [
                       "41",
-                      "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+                      "Your head becomes invisible. Your voice comes from where your mouth should be."
                     ],
                     [
                       "42",
-                      "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+                      "A cat sits on your shoulder and mouths everything you say."
                     ],
                     [
                       "43",
-                      "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+                      "Your clothes appear underwater, with seaweed floating around you."
                     ],
                     [
                       "44",
-                      "Your entire body appears upside down while you continue to move normally."
+                      "Your outfit becomes a bright-red clown suit with giant polka dots."
                     ],
                     [
                       "45",
-                      "Your head appears the size of a grape, but your voice remains unchanged."
+                      "Your head appears no bigger than a grape."
                     ],
                     [
                       "46",
-                      "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+                      "A banner unfurls over your head declaring you champion of the annual turnip contest."
                     ],
                     [
                       "47",
-                      "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+                      "Your face looks like a rubber mask and squeaks every time you smile."
                     ],
                     [
                       "48",
-                      "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+                      "Every time you sneeze, an egg appears, screams, and vanishes."
                     ],
                     [
                       "49",
-                      "An invisible tuba accompanies your every attempt at a dramatic entrance."
+                      "A tuba fanfare announces every attempt you make at a dramatic entrance."
                     ],
                     [
                       "50",
-                      "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+                      "A ridiculous stack of tiny hats balances on your head."
                     ],
                     [
                       "51",
-                      "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+                      "A tiny chef appears, tastes your drink, gags theatrically, and leaves a scathing review."
                     ],
                     [
                       "52",
-                      "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+                      "For the duration, copper coins all look like tiny cabbages."
                     ],
                     [
                       "53",
-                      "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+                      "You look like transparent jelly with a cartoon skeleton inside."
                     ],
                     [
                       "54",
-                      "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+                      "A tiny violin plays whenever you complain."
                     ],
                     [
                       "55",
-                      "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+                      "A fey naturalist follows you around, narrating your actions as if observing an exotic animal."
                     ],
                     [
                       "56",
-                      "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+                      "An enormous pair of glasses keeps sliding down your nose, no matter how often you push them up."
                     ],
                     [
                       "57",
-                      "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+                      "You appear to ride an invisible horse; coconut shells clop with each step."
                     ],
                     [
                       "58",
-                      "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+                      "Each fingertip wears a tiny face that frowns when you point."
                     ],
                     [
                       "59",
-                      "You grow two magnificent chicken wings made entirely of illusory cardboard."
+                      "You sprout two floppy cardboard chicken wings."
                     ],
                     [
                       "60",
-                      "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+                      "A paper crown over your head announces a new embarrassing royal title each minute."
                     ],
                     [
                       "61",
-                      "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+                      "You sprout a ridiculous weather vane on your head."
                     ],
                     [
                       "62",
-                      "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+                      "Your clothes look like tea bags sewn together."
                     ],
                     [
                       "63",
-                      "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+                      "A mushroom in a monocle appears beside your drink and asks, “But how do you know you're real?”"
                     ],
                     [
                       "64",
-                      "Every time you laugh, a disembodied crowd gives a polite round of applause."
+                      "An invisible audience applauds whenever you laugh."
                     ],
                     [
                       "65",
-                      "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+                      "A tiny door on your forehead opens, and an old man shouts, “Keep it down in there!”"
                     ],
                     [
                       "66",
-                      "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+                      "The nearest chair lectures you on the meaning of life."
                     ],
                     [
                       "67",
-                      "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+                      "An invisible orchestra accompanies you whenever you wave your hand."
                     ],
                     [
                       "68",
-                      "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+                      "Hundreds of googly eyes cover your clothing and wobble whenever you move."
                     ],
                     [
                       "69",
-                      "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+                      "A floating applause sign lights up whenever someone embarrasses you."
                     ],
                     [
                       "70",
-                      "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+                      "A pair of tiny birds circles your head, arguing over which of them is the better singer."
                     ],
                     [
                       "71",
-                      "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+                      "You look like a walking wooden barrel with your face painted on the front."
                     ],
                     [
                       "72",
-                      "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+                      "A tiny horse gallops beside your boots and demands a copper toll when you stop."
                     ],
                     [
                       "73",
-                      "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+                      "Ribbons and sparkles swirl around you every time you perform an impressive action."
                     ],
                     [
                       "74",
-                      "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+                      "A tiny puppet copies your gestures a moment too late."
                     ],
                     [
                       "75",
-                      "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+                      "A cloud shaped like a grumpy version of your face follows directly above you."
                     ],
                     [
                       "76",
-                      "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+                      "Your clothes look like playing cards pinned together."
                     ],
                     [
                       "77",
-                      "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+                      "A polite skeleton in a bowler hat follows you, sighing whenever you make a decision."
                     ],
                     [
                       "78",
-                      "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+                      "Little lemon-shaped bubbles pop from your mouth whenever you hiccup, each with a chime."
                     ],
                     [
                       "79",
-                      "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+                      "Your eyes become enormous and cartoonishly expressive."
                     ],
                     [
                       "80",
-                      "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+                      "A tiny fortune-teller appears and predicts the exact time of your next sneeze."
                     ],
                     [
                       "81",
-                      "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+                      "You look like a walking birthday cake with unburning candles."
                     ],
                     [
                       "82",
-                      "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+                      "Invisible drums roll whenever you pause before speaking."
                     ],
                     [
                       "83",
-                      "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+                      "You talk like a pirate; a second voice corrects every nautical mistake."
                     ],
                     [
                       "84",
-                      "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+                      "You appear to be wearing an oversized bear costume backwards."
                     ],
                     [
                       "85",
-                      "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+                      "You look like a scarecrow. Imaginary crows perch on your shoulders."
                     ],
                     [
                       "86",
-                      "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+                      "An echo corrects your grammar after everything you say, even when you're right."
                     ],
                     [
                       "87",
-                      "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+                      "A tiny gravestone appears behind you whenever you trip. It reads “Here lies your dignity.”"
                     ],
                     [
                       "88",
-                      "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+                      "Your hair towers above you; a miniature climber struggles toward the top."
                     ],
                     [
                       "89",
-                      "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+                      "You look like a living embroidered picture; the stitches move when you do."
                     ],
                     [
                       "90",
-                      "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+                      "Your face appears on every nearby mug whenever someone proposes a toast."
                     ],
                     [
                       "91",
-                      "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+                      "Every door you open groans, “Not you again!”"
                     ],
                     [
                       "92",
-                      "You become an animated painting of yourself whose background refuses to match the room."
+                      "You look like a walking oil painting in a ridiculous gilded frame."
                     ],
                     [
                       "93",
-                      "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+                      "Every grand gesture is followed by a floating slow-motion replay."
                     ],
                     [
                       "94",
-                      "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+                      "Whenever you draw a weapon or tool, it cries “NOT AGAIN!”"
                     ],
                     [
                       "95",
-                      "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+                      "A crab claw emerges from your drink, shakes your hand, and disappears."
                     ],
                     [
                       "96",
-                      "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+                      "You look like a roast chicken wearing an enormous royal crown."
                     ],
                     [
                       "97",
-                      "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+                      "Three tiny copies of you appear and hold an emergency meeting about your decision to drink."
                     ],
                     [
                       "98",
-                      "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+                      "A fey solicitor hands you a long contract, declares your dignity forfeit, and vanishes."
                     ],
                     [
                       "99",
-                      "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+                      "Tiny versions of your companions march past you, reenacting your entrance with wildly exaggerated impressions."
                     ],
                     [
                       "100",
-                      "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+                      "A magical grandmother appears, gently tugs your ear, and tells embarrassing stories about your childhood."
                     ]
-                  ],
-                  "type": "table"
-                }
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Reference",
-              "entries": [
-                "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
-              ]
-            },
-            "{@adventure Go to the tavern brawl|AHLCampaign|48}",
-            {
-              "type": "entries",
-              "name": "DM navigation — next scene / reference",
-              "entries": [
-                {
-                  "type": "list",
-                  "items": [
-                    "{@adventure Campaign hub|AHLCampaign|0}",
-                    "{@adventure Chapter I: Bral|AHLCampaign|2}",
-                    "{@adventure Chapter II: Salvation|AHLCampaign|15}"
                   ]
                 }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Inspiration",
+              "entries": [
+                "Inspired by Liv’s magical-drink examples described by Josef. These entries are newly written adaptations and additional effects, not a transcription of her original table.",
+                "Other creative references: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/}; {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/}; {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/}; {@link Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d}."
               ]
             }
           ]
@@ -4670,114 +4653,330 @@
           "entries": [
             {
               "type": "entries",
-              "name": "When to use",
+              "name": "The loaded dice",
               "entries": [
-                "An optional encounter for a tavern, cantina, saloon or mess hall. It begins with a brewing dispute or an argument involving the crew; it can end without combat. The brawl is independent of the adventure’s plot and its established proprietor and patrons."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Opening",
-              "entries": [
-                {
-                  "type": "insetReadaloud",
-                  "entries": [
-                    "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
-                    "“That's the last time you call me a cheat.”",
-                    "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
-                    "If the dispute already involves a character, the aggrieved patron confronts that character and the proprietor orders them outside."
-                  ]
-                },
-                null
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Before the first punch",
-              "entries": [
-                "The dispute concerns a gambling debt or insult. Either patron accepts a credible apology, repayment, explanation or opportunity to leave with their dignity intact. If the outcome is uncertain, a successful DC 12 Charisma (Persuasion or Intimidation) check settles the dispute. Failure leaves the argument unresolved, but the crew can leave. Initiative begins with the first attack or forcible attempt to seize someone."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Encounter at a glance",
-              "entries": [
-                "Suggested encounter size: four or five level 3–5 PCs, three Tavern Brawlers and one Tavern Bruiser; levels 1–2, two Brawlers; six or more PCs, one additional Brawler. Higher-level characters may end the brawl quickly; established local toughs or guards can become involved if summoned.",
-                "Figures: three ordinary humanoids, one burly humanoid, proprietor and spare patron markers. Civilians are noncombatants.",
-                "Brawlers share initiative (+1); the Bruiser rolls separately (+2). The proprietor and fleeing patrons are noncombatants."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Tactics and escalation",
-              "entries": [
-                "The aggressor swings at the target of the dispute. Other brawlers defend themselves or intervene on behalf of companions. They prefer punches, grabs and shoves, knocking furniture aside as they move. The Bruiser defends companions, pushes opponents toward the exit and surrenders at 11 HP. A Brawler backs off at 5 HP or fewer unless cornered. They leave unconscious creatures alone.",
-                "At the end of round 1, the proprietor shouts for everyone to stop. By round 2, noncombatants have cleared to the walls or exits. After round 3, the proprietor calls for local law enforcement if present, or locks up and orders the troublemakers out once safe.",
-                "Drawn blades or destructive magic scatter the patrons. Ordinary brawlers flee rather than risk their lives; the proprietor may report deadly violence."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Interactive terrain",
-              "entries": [
-                "An existing tavern map takes precedence over this fallback 14 × 10-square layout (5 ft each). West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. F–G is a clear north–south aisle. Bartender G1, instigator D3, rival D6, third patron H6, Bruiser J5. PCs start where they were seated or standing.",
                 {
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/tavern_brawl_floor_plan.png"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/Tavern_Brawl_Scene.jpg"
                   },
-                  "title": "Tavern Brawl — DM Floor Plan",
-                  "width": 1440,
-                  "height": 1150,
-                  "maxWidth": 650
+                  "title": "A disputed dice game",
+                  "width": 1536,
+                  "height": 1024
                 },
-                "Overturned table: a creature adjacent to a table may use its action to tip it toward an empty adjacent square. It grants half cover when intervening; its square is difficult terrain. No extra damage.",
-                "Chair, tankard or serving tray: use the normal improvised-weapon rules. If the object is not weapon-equivalent, no proficiency unless a feature grants it; 1d4 damage plus appropriate ability modifier. A thrown improvised weapon has 20/60-foot range. The NPCs use the attacks in their own stat blocks instead of changing their damage case by case.",
-                "Spilled ale: mark one 5-foot square where a substantial spill occurs. A creature crossing it can slow down and treat it as difficult terrain; if it chooses to move through at normal speed, DC 10 Dexterity saving throw or fall Prone. This is an optional encounter hazard.",
-                "Counter: 5 feet of movement plus 5 extra feet to clamber across; no check for an unobstructed counter. The side door remains a clear route out."
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Copper pieces scatter across a table as a red-faced laborer grabs a gambler by the wrist. “Show me the other die.”",
+                    "The gambler jerks his arm free. “You lost. Pay up.” A friend moves between the pair. The proprietor looks up from the bar. “Not in my tavern.”"
+                  ]
+                },
+                "The argument has drawn a small crowd. Rusk, a laborer, lost a silver piece to Fen, a dice hustler. Fen is palming a loaded die in his sleeve. Sella, a fellow patron, wants to separate them; Bram, a burly friend of Rusk, is close behind. The proprietor would rather put them all out than lose the night’s business. None begins hostile to the adventurers.",
+                "If one of the adventurers started the argument instead, Rusk confronts that character and demands the apology or payment owed. Sella tries to separate them; Fen backs away and Bram stands with Rusk. The dispute does not require the loaded die in that situation."
               ]
             },
             {
               "type": "entries",
-              "name": "Opponents and quick rules",
+              "name": "The tavern",
               "entries": [
-                "{@creature Tavern Brawler|AHLCampaign} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
-                "{@creature Tavern Bruiser|AHLCampaign} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
-                "Nonlethal melee attacks can leave a creature at 1 HP and Unconscious instead of reducing it to 0 HP. It begins a Short Rest; healing or a successful DC 10 Wisdom (Medicine) check made as an action wakes it. Ranged attacks do not have this option.",
-                "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
+                "At a tavern or station mess hall, the dispute takes place around a table near the bar. Rusk and Fen start on opposite sides of the disputed table. Sella stands between them, Bram sits near the hearth or rear of the room, and the proprietor remains behind the counter. Other patrons retreat through the nearest exit."
               ]
             },
             {
               "type": "entries",
-              "name": "Ending the scene",
-              "entries": [
-                "The brawl ends when the aggressors surrender, separate, withdraw or fall unconscious. A sincere apology and restitution can restore the proprietor’s goodwill. A few gold pieces covers minor broken mugs and a chair.",
-                "The proprietor may seek compensation or report serious violence; no automatic arrest, reward or plot clue follows an ordinary brawl. Surviving patrons may remember those who helped or harmed them."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Optional tie-in: Liv's Drink Table",
-              "entries": [
-                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|AHLCampaign} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
-              ]
-            },
-            "{@adventure Go to Liv's Drink Table|AHLCampaign|47}",
-            {
-              "type": "entries",
-              "name": "DM navigation — next scene / reference",
+              "name": "Alternate illustrated battlemap",
               "entries": [
                 {
-                  "type": "list",
-                  "items": [
-                    "{@adventure Campaign hub|AHLCampaign|0}",
-                    "{@adventure Chapter I: Bral|AHLCampaign|2}",
-                    "{@adventure Chapter II: Salvation|AHLCampaign|15}"
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/Tavern_Brawl_DM.jpg"
+                  },
+                  "title": "The Tavern Brawl — DM deployment",
+                  "width": 1572,
+                  "height": 1148,
+                  "imageType": "map"
+                },
+                "{@link Player-safe battlemap|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/Tavern_Brawl_Player.jpg}",
+                {
+                  "type": "table",
+                  "caption": "Alternate print map — positions",
+                  "colLabels": [
+                    "Marker",
+                    "Square",
+                    "Terrain"
+                  ],
+                  "colStyles": [
+                    "",
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "P",
+                      "G1",
+                      "Behind bar"
+                    ],
+                    [
+                      "1",
+                      "F4",
+                      "Next to Table 1"
+                    ],
+                    [
+                      "2",
+                      "G5",
+                      "Opposite Rusk"
+                    ],
+                    [
+                      "3",
+                      "H6",
+                      "Aisle beside Table 2"
+                    ],
+                    [
+                      "B",
+                      "J5",
+                      "At Table 2"
+                    ],
+                    [
+                      "Exit",
+                      "A5–A6",
+                      "West door"
+                    ],
+                    [
+                      "Exit",
+                      "N8–N9",
+                      "East service door"
+                    ]
                   ]
-                }
+                },
+                "Bar C2–L2 (front lip opens onto row 3); tables D4–E5, H4–I5, D8–E9 and H8–I9; center passage F–G. The hearth is K1–L1."
               ]
-            }
+            },
+            {
+              "type": "entries",
+              "name": "Before combat",
+              "entries": [
+                "Rusk wants his money back; Fen wants to leave with the winnings. Sella steps into the gap and asks them both to calm down. Bram is loyal to Rusk, not eager to fight strangers.",
+                "A character who checks Fen’s sleeve or watches his hands closely can uncover the hidden die with a DC 12 Wisdom (Perception) or Intelligence (Investigation) check. It has two sixes. If shown the die, Fen grudgingly returns the silver and tries to leave. Rusk will accept the money and a public apology.",
+                "Without proof, a credible offer that gets Rusk his silver back or lets either patron withdraw without humiliation can settle the dispute with a DC 12 Charisma (Persuasion) check. On a failed check, Rusk makes one more demand; if Fen tries to run, Rusk grabs him. Initiative begins when a creature attacks or tries to grapple another by force."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Combat dashboard",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Four or five characters, levels 3–5; up to 125 XP",
+                  "colLabels": [
+                    "Combatant",
+                    "AC",
+                    "HP",
+                    "Init.",
+                    "Speed",
+                    "Starting objective"
+                  ],
+                  "colStyles": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "Rusk (1)",
+                      12,
+                      11,
+                      "+1",
+                      "30 ft.",
+                      "Grab Fen, recover the silver"
+                    ],
+                    [
+                      "Fen (2)",
+                      12,
+                      11,
+                      "+1",
+                      "30 ft.",
+                      "Escape through the front door"
+                    ],
+                    [
+                      "Sella (3)",
+                      12,
+                      11,
+                      "+1",
+                      "30 ft.",
+                      "Separate the fighters; defend himself if struck"
+                    ],
+                    [
+                      "Bram (B)",
+                      13,
+                      22,
+                      "+2",
+                      "30 ft.",
+                      "Protect Rusk; push attackers away"
+                    ]
+                  ]
+                },
+                "For level 1–2, omit Bram; Sella tries to separate the two rather than fight. For six or more adventurers, one additional Brawler is Fen’s friend, seated by a nearby unoccupied table. For high-level adventurers the ordinary patrons are still ordinary patrons; their objective is escape or surrender, not a lethal challenge.",
+                {
+                  "type": "table",
+                  "caption": "Action reference",
+                  "colLabels": [
+                    "Combatant",
+                    "Action",
+                    "Attack or save",
+                    "Effect"
+                  ],
+                  "colStyles": [
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "Brawler",
+                      "Punch",
+                      "+4, reach 5 ft.",
+                      "1d4 + 2 bludgeoning"
+                    ],
+                    [
+                      "Brawler",
+                      "Grab or Shove",
+                      "STR or DEX DC 12 (target chooses)",
+                      "Grappled (escape DC 12), pushed 5 ft., or Prone"
+                    ],
+                    [
+                      "Bruiser",
+                      "Heavy Swing",
+                      "+5, reach 5 ft.",
+                      "1d6 + 3 bludgeoning"
+                    ],
+                    [
+                      "Bruiser",
+                      "Grab or Shove",
+                      "STR or DEX DC 13 (target chooses)",
+                      "Grappled (escape DC 13), pushed 5 ft., or Prone"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "caption": "Saves and defenses",
+                  "colLabels": [
+                    "Type",
+                    "STR",
+                    "DEX",
+                    "CON",
+                    "INT",
+                    "WIS",
+                    "CHA",
+                    "Passive Perception"
+                  ],
+                  "colStyles": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "Brawler",
+                      "+2",
+                      "+1",
+                      "+1",
+                      "+0",
+                      "+0",
+                      "+0",
+                      10
+                    ],
+                    [
+                      "Bruiser",
+                      "+3",
+                      "+2",
+                      "+1",
+                      "+0",
+                      "+0",
+                      "+0",
+                      10
+                    ]
+                  ]
+                },
+                "{@creature Tavern Brawler|AHLCampaign} · {@creature Tavern Bruiser|AHLCampaign}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "How the brawl develops",
+              "entries": [
+                "On his turn Rusk closes on Fen and tries to grab or shove him. If Fen is stopped, he punches whoever has hold of him; otherwise he Disengages and moves toward the door. Sella uses Grab or Shove to separate them and withdraws if harmed. Bram only attacks a creature physically threatening Rusk; he uses shoves toward the exit or Heavy Swing against someone who keeps attacking.",
+                "Round 1: The proprietor shouts for them to stop and points at the front door. Spectators scramble away from the dispute.",
+                "Round 2: The proprietor begins moving patrons out; the aisle and door become clear. If Fen has escaped, Rusk is willing to stop unless he is still being attacked.",
+                "Round 3: If the violence continues, the proprietor sends a patron to fetch local help. Ordinary patrons surrender or retreat at half HP (Brawlers 5 or less, Bruiser 11 or less), and do not attack anyone who is unconscious. A drawn deadly weapon or destructive spell changes a fistfight into a serious assault; Fen and Sella attempt to flee immediately."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Keyed terrain",
+              "entries": [
+                {
+                  "type": "table",
+                  "caption": "Environment",
+                  "colLabels": [
+                    "Feature",
+                    "Interaction"
+                  ],
+                  "colStyles": [
+                    "",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "Tables",
+                      "A creature adjacent to a table can spend an action to overturn it into a clear adjacent square. The tipped table grants half cover; its space is difficult terrain."
+                    ],
+                    [
+                      "Bar",
+                      "Climbing over an unobstructed counter costs 10 feet of movement. The counter provides half cover when it intervenes."
+                    ],
+                    [
+                      "Chairs and tankards",
+                      "Improvised melee attack: 1d4 + Strength bludgeoning; thrown objects use normal improvised weapon range 20/60 feet and appropriate ability modifier."
+                    ],
+                    [
+                      "Spilt ale",
+                      "An overturned full pitcher or keg creates one slippery 5-ft square. Treat it as difficult terrain, or cross at normal speed with a DC 10 Dexterity save; failure falls Prone."
+                    ],
+                    [
+                      "Hearth",
+                      "Open fire is visible. If a creature enters the hearth or is pushed directly into it, take 1d6 fire damage, once per turn while in it. The proprietor immediately moves to extinguish burning clothing."
+                    ],
+                    [
+                      "Doors and adjoining rooms",
+                      "Open doorways allow normal movement. The owner directs fleeing patrons through the front entrance or the adjacent room leading out."
+                    ]
+                  ]
+                },
+                "A melee attack that would reduce a creature to 0 HP can instead knock it out at 1 HP and cause Unconsciousness (2024 rules). A successful DC 10 Wisdom (Medicine) check as an action wakes it, as does regaining HP."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "After the fight",
+              "entries": [
+                "Rusk takes his silver if Fen returns it. Fen leaves rather than press the accusation. Sella checks on anyone injured and thanks whoever kept the fight from spreading. Bram helps Rusk outside.",
+                "If the adventurers helped protect the patrons and property, the proprietor offers the next round on the house. If they started the fight or broke furniture, the proprietor demands compensation before serving them again. If someone was seriously injured, the proprietor calls the local authorities; the outcome follows what actually occurred.",
+                "The encounter ends with a peaceful settlement, participants leaving, or the last aggressor yielding. The room can return to ordinary conversation once the floor is cleared."
+              ]
+            },
+            "{@adventure Liv’s Drink Table|AHLCampaign|47}"
           ]
         }
       ]
@@ -6078,414 +6277,415 @@
         "col-10"
       ],
       "intro": [
-        "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
-        "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
-        "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll."
+        "Roll 1d100 for an unusual magical-drink effect. It lasts 10 minutes unless the drink specifies another duration. A one-off event happens once; a new result replaces the previous one.",
+        "All effects are harmless and temporary. They may change what creatures see, hear or taste, but do not change statistics, abilities, size, equipment, movement, conditions, damage or hit points. Apparent creatures and objects disappear when the effect ends.",
+        "Nightmare Fuel is Liv’s fey-magic wine; Salvagers Special is a magical tavern drink. Both can use this table."
       ],
       "rows": [
         [
           "1",
-          "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
+          "A leprechaun appears, punches you in the face, and disappears. The punch does no damage."
         ],
         [
           "2",
-          "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
+          "You turn into an animated wooden puppet for the duration. You retain control of your movements."
         ],
         [
           "3",
-          "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
+          "You talk like a beaver, complete with squeaks and chattering teeth. Your words are understandable."
         ],
         [
           "4",
-          "Your entire body glows a lurid purple. The glow provides no usable illumination."
+          "Your entire body glows bright purple. The glow does not illuminate your surroundings."
         ],
         [
           "5",
-          "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
+          "You sprout two oversized balloon-animal horns that wobble when you walk."
         ],
         [
           "6",
-          "Your head looks like a giant ham with your normal facial features."
+          "Your head turns into a giant ham with your usual face."
         ],
         [
           "7",
-          "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
+          "A tiny wrestling announcer gives you a new ridiculous nickname every time you enter a room."
         ],
         [
           "8",
-          "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
+          "Your eyebrows become two caterpillars that crawl around your forehead."
         ],
         [
           "9",
-          "All your clothing looks as though it has been stitched together from raw sausages."
+          "Your clothes look like they’ve been sewn from sausages."
         ],
         [
           "10",
-          "Your footsteps are accompanied by the sound of a distant, very determined marching band."
+          "A tiny marching band accompanies your footsteps."
         ],
         [
           "11",
-          "Your ears unfold into two enormous paper fans and periodically applaud."
+          "Your ears turn into oversized paper fans that flap and make a loud clapping sound whenever someone finishes speaking."
         ],
         [
           "12",
-          "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
+          "You look like an unusually stern, bright pink poodle."
         ],
         [
           "13",
-          "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
+          "A miniature version of your head repeats the last word of everything you say."
         ],
         [
           "14",
-          "Your shadow develops a dance routine and performs it whenever you stand still."
+          "Your shadow dances whenever you stand still."
         ],
         [
           "15",
-          "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
+          "The next frog you see claims to be a prince and begs for a kiss. It remains a frog."
         ],
         [
           "16",
-          "Your voice sounds exactly like someone doing an appallingly bad impression of you."
+          "Your voice sounds like somebody doing a terrible impression of you."
         ],
         [
           "17",
-          "You appear to have six additional arms, each making a different rude or dismissive gesture."
+          "Six extra illusory arms appear beside you, all making rude gestures."
         ],
         [
           "18",
-          "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
+          "You grow a magnificent moustache that wiggles when you’re annoyed."
         ],
         [
           "19",
-          "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
+          "You look like a living chalk drawing; your outline flickers as if someone is redrawing it."
         ],
         [
           "20",
-          "Your teeth appear to orbit your head like a collection of tiny moons."
+          "Your teeth appear to orbit your head like little moons."
         ],
         [
           "21",
-          "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
+          "Everything you eat or drink tastes like dry, unseasoned chicken."
         ],
         [
           "22",
-          "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
+          "Your head looks like a balloon tied to your collar."
         ],
         [
           "23",
-          "Every time you blink, your facial features arrange themselves in a slightly different order."
+          "Your face rearranges itself every time you blink."
         ],
         [
           "24",
-          "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
+          "An unseen voice shouts “Wrong!” every time you finish a sentence."
         ],
         [
           "25",
-          "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
+          "Your shoes turn into squeaking rubber ducks."
         ],
         [
           "26",
-          "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
+          "Your entire outfit looks like an ugly homemade sweater."
         ],
         [
           "27",
-          "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
+          "A goldfish swims in an illusory fishbowl around your head."
         ],
         [
           "28",
-          "You look like a muscular pigeon in an absurdly elaborate suit of armour."
+          "You look like a pigeon dressed as a knight."
         ],
         [
           "29",
-          "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
+          "Cats sound like warriors charging into battle, and dogs sound like opera singers."
         ],
         [
           "30",
-          "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
+          "A puff of confetti bursts from your mouth whenever you try to speak."
         ],
         [
           "31",
-          "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
+          "Your hands look like crocodile heads that snap at each other."
         ],
         [
           "32",
-          "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
+          "You resemble a giant walking bowling ball with tiny legs."
         ],
         [
           "33",
-          "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
+          "A frog judge bangs its gavel each time you disagree with someone."
         ],
         [
           "34",
-          "Every time you turn around, a brief theatrical curtain appears and opens again."
+          "A red stage curtain briefly opens in front of you whenever you enter a room."
         ],
         [
           "35",
-          "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
+          "Your eyebrows turn into little hedges trimmed in the shapes of animals."
         ],
         [
           "36",
-          "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
+          "Your reflection poses like a glamorous model whenever you look at it."
         ],
         [
           "37",
-          "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
+          "A tiny birthday banner appears above your head and follows you wherever you go."
         ],
         [
           "38",
-          "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
+          "A goose follows you, glaring at anyone who looks like they might have bread."
         ],
         [
           "39",
-          "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
+          "A tiny choir sings the last word of each sentence you say."
         ],
         [
           "40",
-          "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
+          "Your face looks like a badly painted portrait."
         ],
         [
           "41",
-          "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
+          "Your head becomes invisible. Your voice comes from where your mouth should be."
         ],
         [
           "42",
-          "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
+          "A cat sits on your shoulder and mouths everything you say."
         ],
         [
           "43",
-          "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
+          "Your clothes appear underwater, with seaweed floating around you."
         ],
         [
           "44",
-          "Your entire body appears upside down while you continue to move normally."
+          "Your outfit becomes a bright-red clown suit with giant polka dots."
         ],
         [
           "45",
-          "Your head appears the size of a grape, but your voice remains unchanged."
+          "Your head appears no bigger than a grape."
         ],
         [
           "46",
-          "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
+          "A banner unfurls over your head declaring you champion of the annual turnip contest."
         ],
         [
           "47",
-          "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
+          "Your face looks like a rubber mask and squeaks every time you smile."
         ],
         [
           "48",
-          "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
+          "Every time you sneeze, an egg appears, screams, and vanishes."
         ],
         [
           "49",
-          "An invisible tuba accompanies your every attempt at a dramatic entrance."
+          "A tuba fanfare announces every attempt you make at a dramatic entrance."
         ],
         [
           "50",
-          "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
+          "A ridiculous stack of tiny hats balances on your head."
         ],
         [
           "51",
-          "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
+          "A tiny chef appears, tastes your drink, gags theatrically, and leaves a scathing review."
         ],
         [
           "52",
-          "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
+          "For the duration, copper coins all look like tiny cabbages."
         ],
         [
           "53",
-          "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
+          "You look like transparent jelly with a cartoon skeleton inside."
         ],
         [
           "54",
-          "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
+          "A tiny violin plays whenever you complain."
         ],
         [
           "55",
-          "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
+          "A fey naturalist follows you around, narrating your actions as if observing an exotic animal."
         ],
         [
           "56",
-          "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
+          "An enormous pair of glasses keeps sliding down your nose, no matter how often you push them up."
         ],
         [
           "57",
-          "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
+          "You appear to ride an invisible horse; coconut shells clop with each step."
         ],
         [
           "58",
-          "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
+          "Each fingertip wears a tiny face that frowns when you point."
         ],
         [
           "59",
-          "You grow two magnificent chicken wings made entirely of illusory cardboard."
+          "You sprout two floppy cardboard chicken wings."
         ],
         [
           "60",
-          "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
+          "A paper crown over your head announces a new embarrassing royal title each minute."
         ],
         [
           "61",
-          "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
+          "You sprout a ridiculous weather vane on your head."
         ],
         [
           "62",
-          "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
+          "Your clothes look like tea bags sewn together."
         ],
         [
           "63",
-          "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
+          "A mushroom in a monocle appears beside your drink and asks, “But how do you know you're real?”"
         ],
         [
           "64",
-          "Every time you laugh, a disembodied crowd gives a polite round of applause."
+          "An invisible audience applauds whenever you laugh."
         ],
         [
           "65",
-          "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
+          "A tiny door on your forehead opens, and an old man shouts, “Keep it down in there!”"
         ],
         [
           "66",
-          "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
+          "The nearest chair lectures you on the meaning of life."
         ],
         [
           "67",
-          "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
+          "An invisible orchestra accompanies you whenever you wave your hand."
         ],
         [
           "68",
-          "Your body appears covered in hundreds of googly eyes, all facing in different directions."
+          "Hundreds of googly eyes cover your clothing and wobble whenever you move."
         ],
         [
           "69",
-          "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
+          "A floating applause sign lights up whenever someone embarrasses you."
         ],
         [
           "70",
-          "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
+          "A pair of tiny birds circles your head, arguing over which of them is the better singer."
         ],
         [
           "71",
-          "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
+          "You look like a walking wooden barrel with your face painted on the front."
         ],
         [
           "72",
-          "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
+          "A tiny horse gallops beside your boots and demands a copper toll when you stop."
         ],
         [
           "73",
-          "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
+          "Ribbons and sparkles swirl around you every time you perform an impressive action."
         ],
         [
           "74",
-          "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
+          "A tiny puppet copies your gestures a moment too late."
         ],
         [
           "75",
-          "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
+          "A cloud shaped like a grumpy version of your face follows directly above you."
         ],
         [
           "76",
-          "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
+          "Your clothes look like playing cards pinned together."
         ],
         [
           "77",
-          "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
+          "A polite skeleton in a bowler hat follows you, sighing whenever you make a decision."
         ],
         [
           "78",
-          "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
+          "Little lemon-shaped bubbles pop from your mouth whenever you hiccup, each with a chime."
         ],
         [
           "79",
-          "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
+          "Your eyes become enormous and cartoonishly expressive."
         ],
         [
           "80",
-          "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
+          "A tiny fortune-teller appears and predicts the exact time of your next sneeze."
         ],
         [
           "81",
-          "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
+          "You look like a walking birthday cake with unburning candles."
         ],
         [
           "82",
-          "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
+          "Invisible drums roll whenever you pause before speaking."
         ],
         [
           "83",
-          "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
+          "You talk like a pirate; a second voice corrects every nautical mistake."
         ],
         [
           "84",
-          "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
+          "You appear to be wearing an oversized bear costume backwards."
         ],
         [
           "85",
-          "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
+          "You look like a scarecrow. Imaginary crows perch on your shoulders."
         ],
         [
           "86",
-          "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
+          "An echo corrects your grammar after everything you say, even when you're right."
         ],
         [
           "87",
-          "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
+          "A tiny gravestone appears behind you whenever you trip. It reads “Here lies your dignity.”"
         ],
         [
           "88",
-          "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
+          "Your hair towers above you; a miniature climber struggles toward the top."
         ],
         [
           "89",
-          "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
+          "You look like a living embroidered picture; the stitches move when you do."
         ],
         [
           "90",
-          "Your face appears on every nearby mug for a moment whenever someone raises a toast."
+          "Your face appears on every nearby mug whenever someone proposes a toast."
         ],
         [
           "91",
-          "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
+          "Every door you open groans, “Not you again!”"
         ],
         [
           "92",
-          "You become an animated painting of yourself whose background refuses to match the room."
+          "You look like a walking oil painting in a ridiculous gilded frame."
         ],
         [
           "93",
-          "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
+          "Every grand gesture is followed by a floating slow-motion replay."
         ],
         [
           "94",
-          "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
+          "Whenever you draw a weapon or tool, it cries “NOT AGAIN!”"
         ],
         [
           "95",
-          "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
+          "A crab claw emerges from your drink, shakes your hand, and disappears."
         ],
         [
           "96",
-          "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
+          "You look like a roast chicken wearing an enormous royal crown."
         ],
         [
           "97",
-          "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
+          "Three tiny copies of you appear and hold an emergency meeting about your decision to drink."
         ],
         [
           "98",
-          "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
+          "A fey solicitor hands you a long contract, declares your dignity forfeit, and vanishes."
         ],
         [
           "99",
-          "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
+          "Tiny versions of your companions march past you, reenacting your entrance with wildly exaggerated impressions."
         ],
         [
           "100",
-          "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
+          "A magical grandmother appears, gently tugs your ear, and tells embarrassing stories about your childhood."
         ]
       ],
       "outro": [
-        "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
+        "Inspired by Liv’s magical-drink examples described by Josef. These entries are newly written adaptations and additional effects, not a transcription of her original table.",
+        "Other creative references: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/}; {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/}; {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/}; {@link Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d}."
       ]
     }
   ]
