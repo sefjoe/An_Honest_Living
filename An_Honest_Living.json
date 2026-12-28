@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.17",
+        "version": "2.18",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798479271
+    "dateLastModified": 1798484002
   },
   "adventure": [
     {
@@ -46,7 +46,7 @@
           "name": "I. The Price of a Secret — Background",
           "headers": [
             "The Rock of Bral",
-            "Bral route reference",
+            "Map of Bral — DM",
             "Law and the underworld",
             "DM navigation — next scene / reference"
           ]
@@ -102,7 +102,7 @@
         {
           "name": "I.3B. Through the Streets of Bral",
           "headers": [
-            "Public routes",
+            "Map of Bral — player",
             "Market stalls and businesses",
             "Word from the docks",
             "Finding Drummer’s Agency",
@@ -234,6 +234,7 @@
           "headers": [
             "Read aloud on approach",
             "The dock children",
+            "Checking in at the dock",
             "A custom of mourning",
             "Finding a way through town",
             "DM navigation — next scene / reference"
@@ -631,20 +632,21 @@
             },
             {
               "type": "entries",
-              "name": "Bral route reference",
+              "name": "Map of Bral — DM",
               "entries": [
                 {
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_Local_Route_DM.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_DM.jpg"
                   },
-                  "width": 1800,
-                  "height": 1080,
-                  "title": "Bral route reference (DM only)",
-                  "imageType": "map"
+                  "width": 1752,
+                  "height": 1104,
+                  "title": "Bral — keyed DM map",
+                  "imageType": "map",
+                  "maxWidth": 700
                 },
-                "The diagram shows district relationships and public routes, not measured distances. The private berth is revealed only after Nyx's message. {@adventure Concealed berth|AHLCampaign|7} · {@adventure Market stops 2A–2E|AHLCampaign|8} · {@adventure Drummer’s Agency|AHLCampaign|9}"
+                "The public docks (1), Great Market (2), Drummer’s Agency (3), Ku Murawa estate (4), Happy Beholder (5), Lake Bral (6) and Starhaven (7) appear on both maps. P marks Nyx’s concealed berth beneath the trailing cliff; E is the passage exit. The berth and its underground connection are not marked on the player map. {@adventure Concealed berth|AHLCampaign|7} · {@adventure Great Market|AHLCampaign|8} · {@adventure Drummer’s Agency|AHLCampaign|9} · {@adventure Ku Murawa estate|AHLCampaign|17}"
               ]
             },
             {
@@ -864,7 +866,7 @@
               "type": "entries",
               "name": "When Dax arrives",
               "entries": [
-                "The first mate carries the ship’s Sending Stone, paired with one held by Chris’s old friend Nyx. A voice calls to Chris from the quay. He leaves the Gyroscope on the chart table and heads down the gangplank.",
+                "Dax calls to Chris from the quay. Chris sets the Gyroscope on the chart table and heads down the gangplank.",
                 "{@adventure Death at the Docks|AHLCampaign|5}"
               ]
             },
@@ -895,7 +897,7 @@
                 "At the foot of the gangplank, Chris greets a tall, silver-haired elf in a black coat trimmed with gold. “Dax! Good to see you.”",
                 "“Where is it?” Dax asks. Chris glances toward the Dragonfly. “Aboard. But before I hand it over, I need to know what you’re planning to do with it.”",
                 "Dax grips Chris by the shoulder. “You were paid to deliver it.” Chris shakes his head. “Not until I know, Dax.” A blade flashes between them. Chris crumples onto the quay.",
-                "Dax withdraws a narrow, vibrating sword and looks up at the Dragonfly. “The Navy is looking for you for the murder of an Imperial scientist. I made sure of that. Bring me the sphere.”"
+                "Dax pulls his narrow, vibrating blade free and looks up at the crew. “The Navy thinks you killed one of their scientists. I saw to that. Now bring me the Gyroscope and I might help you get away.”"
               ]
             },
             "Captain Dax Sarr is cold, self-assured and accustomed to obedience. He took Chris in after his family was murdered. Chris is dead; Dax moves toward the gangplank to take the Gyroscope.",
@@ -1181,18 +1183,19 @@
             },
             {
               "type": "entries",
-              "name": "Public routes",
+              "name": "Map of Bral — player",
               "entries": [
                 {
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_Local_Route_Player.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_Player.jpg"
                   },
-                  "width": 1800,
-                  "height": 1080,
-                  "title": "Bral route reference (player-safe)",
-                  "imageType": "mapPlayer"
+                  "width": 1752,
+                  "height": 1104,
+                  "title": "Bral — player map",
+                  "imageType": "mapPlayer",
+                  "maxWidth": 700
                 }
               ]
             },
@@ -1201,6 +1204,18 @@
               "type": "entries",
               "name": "Market stalls and businesses",
               "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_Great_Market_Map.jpg"
+                  },
+                  "width": 1215,
+                  "height": 1076,
+                  "title": "Great Market — keyed close-up",
+                  "imageType": "mapPlayer",
+                  "maxWidth": 700
+                },
                 {
                   "type": "entries",
                   "name": "2A. Cloth stall",
@@ -2364,8 +2379,16 @@
                     "A child with four arms catches the docking rope with two and waves a tin of polish with the others. “Shine your ship, Captain? Best shine on this rock.” Behind the child, workers cut plates from a shattered vessel. The air smells of hot metal, oil and fresh bread."
                   ]
                 },
-                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager ({@adventure area 3|AHLCampaign|30}).",
-                "The child leads willing visitors through the market (2A). If the crew prefers to find Jenny on their own, the child points across the stalls to her crooked shop sign."
+                "The thri-kreen children offer to polish the ship for 1 sp total.",
+                "While the clerk records the ship's arrival, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager ({@adventure area 3|AHLCampaign|30}). The child leads willing visitors through the market (2A), or points across the stalls to her crooked shop sign."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Checking in at the dock",
+              "entries": [
+                "When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate. “Five gold for the berth. Can I see your ownership papers?”",
+                "The Dragonfly’s registration still lists Chris Logan ({@adventure the ship's papers|AHLCampaign|23}). When the clerk sees his name, he asks, “Captain Logan? Is he aboard?” If the crew explains his death and shows the will, the clerk notes the change of command and asks who is signing for the berth."
               ]
             },
             {
