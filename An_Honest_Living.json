@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.18",
+        "version": "2.19",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798484002
+    "dateLastModified": 1798484142
   },
   "adventure": [
     {
@@ -46,7 +46,6 @@
           "name": "I. The Price of a Secret — Background",
           "headers": [
             "The Rock of Bral",
-            "Map of Bral — DM",
             "Law and the underworld",
             "DM navigation — next scene / reference"
           ]
@@ -102,7 +101,7 @@
         {
           "name": "I.3B. Through the Streets of Bral",
           "headers": [
-            "Map of Bral — player",
+            "Map of Bral",
             "Market stalls and businesses",
             "Word from the docks",
             "Finding Drummer’s Agency",
@@ -622,31 +621,23 @@
               "type": "entries",
               "name": "The Rock of Bral",
               "entries": [
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Rock_of_Bral_Approved.jpg"
+                  },
+                  "width": 1672,
+                  "height": 941,
+                  "title": "Rock of Bral",
+                  "maxWidth": 540
+                },
                 "Bral is a city built on an asteroid, a port where crews from many worlds buy supplies, find passengers and negotiate contracts. Its air envelope allows inhabitants to breathe normally, and the asteroid's gravity plane provides a sense of up and down. Looking beyond the buildings reveals stars rather than a distant horizon. Ships approach the docks through open space, while cargo cranes, gangplanks and mooring lines serve much the same purposes as those in a seaport.",
                 "Prince Andru governs Bral from the palace of Starhaven. The city is divided into three principal districts.",
                 "{@b Low City.} The commercial docks occupy the leading end of the Rock. Warehouses, ship chandlers, sailors' lodgings, repair yards and taverns serve the constant traffic of merchant ships. A respectable captain can find an honest contract here, although the same streets are frequented by smugglers and thieves. Ozamata's Shou organization has considerable influence over the docks. The Happy Beholder, a tavern run by a beholder, is a familiar meeting place for visiting spacers.",
                 "{@b Middle City.} Merchants and craftspeople work from stone and timber buildings crowded around the Great Market. Cloth awnings shade stalls selling everything from food and everyday supplies to goods brought from distant systems. Guilds, theaters and trading houses do business here. Elmandar's sells charts, Gaspar's Reclamations deals in salvaged goods, and Valkan's Legion is associated with mercenary work. Drummer's Agency occupies a side street off the market.",
                 "{@b High City.} Wealthy merchants and nobles live toward the trailing end, where walled estates and more spacious streets replace the crowded commercial quarters. Lake Bral supplies fresh water; Starhaven overlooks the city. The Ku Murawa estate lies in the wealthy quarter.",
                 "The underside of the asteroid is reserved largely for agriculture and military installations under the prince's control. It is not an ordinary extension of the public streets."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Map of Bral — DM",
-              "entries": [
-                {
-                  "type": "image",
-                  "href": {
-                    "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_DM.jpg"
-                  },
-                  "width": 1752,
-                  "height": 1104,
-                  "title": "Bral — keyed DM map",
-                  "imageType": "map",
-                  "maxWidth": 700
-                },
-                "The public docks (1), Great Market (2), Drummer’s Agency (3), Ku Murawa estate (4), Happy Beholder (5), Lake Bral (6) and Starhaven (7) appear on both maps. P marks Nyx’s concealed berth beneath the trailing cliff; E is the passage exit. The berth and its underground connection are not marked on the player map. {@adventure Concealed berth|AHLCampaign|7} · {@adventure Great Market|AHLCampaign|8} · {@adventure Drummer’s Agency|AHLCampaign|9} · {@adventure Ku Murawa estate|AHLCampaign|17}"
               ]
             },
             {
@@ -1170,36 +1161,26 @@
               "title": "The Great Market of Bral",
               "maxWidth": 700
             },
-            {
-              "type": "image",
-              "href": {
-                "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Rock_of_Bral_Approved.jpg"
-              },
-              "width": 1672,
-              "height": 941,
-              "title": "Rock of Bral",
-              "maxWidth": 540
-            },
+            "The Great Market is a collection of stalls, shops and alleys crowded with visiting sailors and residents. Merchants advertise in Common and in languages from their home worlds. Hadozee, giff, humans, elves, dwarves, plasmoids and thri-kreen mingle in the street. Stone lower stories support timber balconies; salvaged rigging and ship fittings are everywhere. Performers work the open spaces between shops.",
             {
               "type": "entries",
-              "name": "Map of Bral — player",
+              "name": "Map of Bral",
               "entries": [
                 {
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_Player.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_DM.jpg"
                   },
                   "width": 1752,
                   "height": 1104,
-                  "title": "Bral — player map",
-                  "imageType": "mapPlayer",
+                  "title": "Bral — keyed DM map",
+                  "imageType": "map",
                   "maxWidth": 700
-                }
+                },
+                "{@link Player-safe map of Bral|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_City_Player.jpg}"
               ]
             },
-            "The Great Market is a collection of stalls, shops and alleys crowded with visiting sailors and residents. Merchants advertise in Common and in languages from their home worlds. Hadozee, giff, humans, elves, dwarves, plasmoids and thri-kreen mingle in the street. Stone lower stories support timber balconies; salvaged rigging and ship fittings are everywhere. Performers work the open spaces between shops.",
             {
               "type": "entries",
               "name": "Market stalls and businesses",
