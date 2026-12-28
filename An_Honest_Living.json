@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.3",
+        "version": "2.4",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798439662
+    "dateLastModified": 1798440797
   },
   "adventure": [
     {
@@ -441,7 +441,7 @@
           "headers": [
             "Arrival at the bell — default scene",
             "What happened while the crew was away — DM only",
-            "Alternate outcomes — use instead of an impossible default",
+            "Alternate outcomes",
             "DM navigation — next scene / reference"
           ]
         },
@@ -459,6 +459,7 @@
             "Starting the fight at the bell",
             "Encounter setup",
             "Running Voss",
+            "Sheriff — stat block",
             "Depleted Voss — encounter stat block",
             "Full-strength Voss — early attack reference",
             "Ending the confrontation",
@@ -478,6 +479,7 @@
           "headers": [
             "The next component",
             "Advancement",
+            "Closing image — the Dragonfly departs",
             "Session record",
             "Credits and rules",
             "DM navigation — next scene / reference"
@@ -2089,7 +2091,7 @@
                     "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24), DM mat (48 × 36), coordinate key. Keep the vault concealed.",
                     "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core; jar and vault only on discovery.",
                     "{@b Handout A:} Chris's will; keep it separate until the crew finds the envelope.",
-                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Prepare two Medium minis/tokens for Voss and Sheriff, plus the salvage bell encounter map."
+                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Use {@creature Sheriff|AHLCampaign} for the lawman. Prepare two Medium minis/tokens for Voss and Sheriff, plus the salvage bell encounter map."
                   ]
                 },
                 "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. If the group stops after the guardian, resume at 6E after one short rest. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
@@ -2904,7 +2906,7 @@
                 }
               ]
             },
-            "Sheriff is a practical lawman, protective of the workers and patient with honest visitors. He arrived after the original containment. His duties include settling salvage disputes and inspecting the company's restricted grounds. He has helped lead the resistance and seen Voss return after death.",
+            "Sheriff is a practical lawman, protective of the workers and patient with honest visitors. He arrived after the original containment. His duties include settling salvage disputes and inspecting the company's restricted grounds. He has helped lead the resistance and seen Voss return after death. Use {@creature Sheriff|AHLCampaign} if his game statistics are needed. His experience and tactical skill make him a capable veteran, not a spellcaster.",
             {
               "type": "image",
               "href": {
@@ -3834,6 +3836,17 @@
                     "Sheriff catches sight of you. “Get back!”"
                   ]
                 },
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Voss_vs_Sheriff_at_Bell.jpg"
+                  },
+                  "width": 1536,
+                  "height": 1024,
+                  "title": "Voss and Sheriff fight beneath the salvage bell",
+                  "maxWidth": 700
+                },
                 "The pair are still fighting when the crew arrives. Ask what they do rather than assume they join in. Use {@adventure the confrontation at the bell|AHLCampaign|51} immediately if they intervene, or {@adventure the salvage yard encounter reference|AHLCampaign|50} for staging the location. They can approach, speak, try to save Sheriff or leave. The uphill road leads through the market toward the Dragonfly."
               ]
             },
@@ -3841,12 +3854,12 @@
               "type": "entries",
               "name": "What happened while the crew was away — DM only",
               "entries": [
-                "Voss went to retrieve the collar key and found his drawer empty. He questioned his clerk about Sheriff's earlier visit to deliver the confiscation ledger. He found Sheriff waiting at the salvage bell as promised, and confronted him there while the crew was underground. Sheriff tried to keep Voss away from the workers, and the fight cost Voss several spells and a portion of his strength. Sheriff did not know whether the jar had been destroyed. The stolen key caused the confrontation, not a magical alarm."
+                "Voss went to retrieve the collar key and found his drawer empty. He questioned his clerk about Sheriff's earlier visit to deliver the confiscation ledger. He found Sheriff waiting at the salvage bell as promised, and confronted him there while the crew was underground. Sheriff kept Voss away from the workers, using his Starshot Sidearm's radiant shots to disrupt the lich's regeneration. The fight cost Voss several spells and a portion of his strength, and left Sheriff critically wounded. Sheriff did not know whether the jar had been destroyed. The stolen key caused the confrontation, not a magical alarm."
               ]
             },
             {
               "type": "entries",
-              "name": "Alternate outcomes — use instead of an impossible default",
+              "name": "Alternate outcomes",
               "entries": [
                 {
                   "type": "list",
@@ -3966,7 +3979,7 @@
                   "maxWidth": 700
                 },
                 "Use the 24 × 16 illustrated map above. Voss starts C13/R9, Sheriff C8/R9 beside the bell support; the crew returns from the Pit at C22–24/R9–11. Place everyone according to their actual approach before rolling initiative. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. Use {@adventure the salvage bell terrain and placement reference|AHLCampaign|50} for exact locations, cover and paths.",
-                "{@b Sheriff.} He starts at 5 HP, AC 16, initiative 10, speed 30 ft. He is wounded and cannot sustain another fight. On his turn, he takes the Disengage action and moves toward the nearest safe cover or exit if able; if cornered, Dodge. He accepts healing, dragging and assistance. If he falls to 0 HP, he is unconscious and makes normal death saving throws; he can be stabilized or healed. He does not deal damage to Voss during the player fight.",
+                "{@b Sheriff.} Use {@creature Sheriff|AHLCampaign}. He starts at 5 of 85 HP, AC 16, initiative 10, speed 30 ft. Action Surge, Second Wind, Indomitable and Covering Counter are spent. His priority is getting himself and others to safety; he takes Disengage or Dodge when necessary and seeks cover. If rescued or healed enough to rejoin the fight, he may use his remaining attacks and Rescue Maneuver to support the crew; do not forbid him from acting or assume he kills Voss. At 0 HP, he falls unconscious and makes death saving throws like a player character; ordinary healing and stabilization work. If the encounter happens earlier, use his full block with actual damage and spent resources.",
                 "{@b Voss.} Use {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the default scene. Set his current HP to 73 (maximum 97), AC 14, initiative +3; one legendary resistance and one legendary action use per round. Available spell slots: 4 first, 3 second, 1 third; no 4th–7th slots. His cantrips are still available. If this fight occurred early before Sheriff weakened him, use the full block and any resources spent in play."
               ]
             },
@@ -3983,6 +3996,18 @@
                     "{@b Counterplay:} describe radiant or fire damage making the star-filled seams go dark, while other wounds close at the start of his turn. Fire/radiant suppresses the next regeneration; radiant or a critical hit bypasses Astral Cohesion. If the PCs reduce him to 0 HP without suppressing regeneration, he may rise on his next turn.",
                     "{@b Retreat:} if he can no longer win, Voss tries to escape along an open route from the bell into the yard or toward town. He must move or teleport normally, and can be stopped. If caught and the jar is destroyed, death is permanent. If the crew withdraws, Sheriff survives only if they secure his escape or the DM adjudicates a credible rescue; do not announce a victory offscreen."
                   ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Sheriff — stat block",
+              "entries": [
+                {
+                  "type": "statblock",
+                  "prop": "monster",
+                  "name": "Sheriff",
+                  "source": "AHLCampaign"
                 }
               ]
             },
@@ -4103,7 +4128,7 @@
               "type": "entries",
               "name": "The next component",
               "entries": [
-                "When the Aether Core is aboard, the navigator and science officer decipher its inscription using Nyx's manuscript and plot the new coordinates on her adapted Wildspace Orrery, as they did with the Gyroscope on Bral. This requires no ability check. The coordinates lead to a gambling resort whose proprietor holds the Resonant Crown. This information is for the DM; the crew learns what is there on arrival.",
+                "When the Aether Core is aboard, any crew member can decipher its inscription using Nyx's manuscript and plot the new coordinates on her adapted Wildspace Orrery, as they did with the Gyroscope on Bral. This requires no ability check. The coordinates lead to a gambling resort whose proprietor holds the Resonant Crown. This information is for the DM; the crew learns what is there on arrival.",
                 {
                   "type": "entries",
                   "name": "Read aloud when they decode the inscription",
@@ -4124,6 +4149,24 @@
               "name": "Advancement",
               "entries": [
                 "At the chapter's conclusion, characters advance to level 5 after retrieving the Core and resolving the guardian's threat. If the chapter spans two sessions, advance only after the conclusion, not before the Voss encounter. Destroying the jar and overthrowing Voss are additional achievements, not prerequisites. If they leave with an escaped guardian still threatening the town, the milestone has not been fulfilled."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Closing image — the Dragonfly departs",
+              "entries": [
+                "Show this illustration once the crew actually departs Salvation, regardless of the town's fate.",
+                {
+                  "type": "image",
+                  "href": {
+                    "type": "external",
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Dragonfly_Departs_Salvation.jpg"
+                  },
+                  "width": 1536,
+                  "height": 1024,
+                  "title": "The Dragonfly leaves Salvation behind",
+                  "maxWidth": 700
+                }
               ]
             },
             {
@@ -4151,7 +4194,8 @@
               "entries": [
                 "Offscreen Worlds • An Honest Living, Chapter II.",
                 "Rules edition: Dungeons & Dragons 2024. Creature references: Bulette, 2025 Monster Manual; original homebrew Astral Lich, inspired by the Devkarin Lich in Guildmasters' Guide to Ravnica (pp. 198–199) and Spelljammer: Adventures in Space (2e), Lorebook of the Void pp. 64, 76 and Concordance of Arcane Space pp. 38–39. The Ancient Pit Bulette's HP and Seismic Rupture, containment field, spirit jar and Astral Lich are scenario-specific.",
-                "This work includes material adapted from System Reference Document 5.2.1 by Wizards of the Coast LLC, under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/"
+                "This work includes material adapted from System Reference Document 5.2.1 by Wizards of the Coast LLC, under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+                "Sheriff's veteran fighter chassis was inspired by Jacob M.'s Tier 2 Fighter NPC, Empty Hexes. {@link Source|https://www.emptyhexes.com/latest/npc-fighter}. Warforged traits, the Starshot Sidearm and encounter-specific tactical choices are adapted for Salvation."
               ]
             },
             {
@@ -5849,6 +5893,120 @@
           "name": "Gravity Fold",
           "entries": [
             "Voss teleports up to 15 feet to a visible, unoccupied space. No damage or Opportunity Attack."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sheriff",
+      "source": "AHLCampaign",
+      "size": [
+        "M"
+      ],
+      "type": {
+        "type": "humanoid",
+        "tags": [
+          "Warforged"
+        ]
+      },
+      "alignment": [
+        "L",
+        "G"
+      ],
+      "ac": [
+        16
+      ],
+      "hp": {
+        "average": 85,
+        "formula": "9d10 + 36"
+      },
+      "speed": {
+        "walk": 30
+      },
+      "str": 13,
+      "dex": 18,
+      "con": 18,
+      "int": 12,
+      "wis": 12,
+      "cha": 10,
+      "save": {
+        "str": "+4",
+        "con": "+7"
+      },
+      "skill": {
+        "acrobatics": "+7",
+        "athletics": "+4",
+        "insight": "+4",
+        "intimidation": "+3",
+        "perception": "+4"
+      },
+      "passive": 14,
+      "languages": [
+        "Common"
+      ],
+      "resist": [
+        "poison"
+      ],
+      "cr": "5",
+      "trait": [
+        {
+          "name": "Warforged Resilience",
+          "entries": [
+            "Sheriff has Advantage on saves against the Poisoned condition. He does not need to eat, drink or breathe and cannot be magically put to sleep. Healing and death saving throws function normally for him."
+          ]
+        },
+        {
+          "name": "Action Surge (1/Short or Long Rest)",
+          "entries": [
+            "On his turn, Sheriff can take a second action, in addition to his normal action. This cannot be the Magic action."
+          ]
+        },
+        {
+          "name": "Indomitable (1/Long Rest)",
+          "entries": [
+            "After failing a saving throw, Sheriff can roll it again, adding +9 to the new roll. He must use the new result."
+          ]
+        },
+        {
+          "name": "Rescue Maneuver (Once per Turn)",
+          "entries": [
+            "When Sheriff hits with a weapon attack on his turn, he can deal an additional 4 ({@damage 1d8}) damage of the weapon's type. He chooses one ally within 30 feet who can see or hear him; that ally can use its Reaction to move up to half its Speed without provoking Opportunity Attacks from the creature Sheriff hit."
+          ]
+        }
+      ],
+      "action": [
+        {
+          "name": "Multiattack",
+          "entries": [
+            "Sheriff makes two attacks, choosing his Truncheon or Starshot Sidearm for each."
+          ]
+        },
+        {
+          "name": "Truncheon",
+          "entries": [
+            "{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) Bludgeoning damage."
+          ]
+        },
+        {
+          "name": "Starshot Sidearm",
+          "entries": [
+            "{@atk rw} {@hit 7} to hit, range 60/180 ft., one target. {@h}8 ({@damage 1d8 + 4}) Radiant damage. The sidearm is a magical Wildspace weapon."
+          ]
+        }
+      ],
+      "bonus": [
+        {
+          "name": "Second Wind (1/Short or Long Rest)",
+          "entries": [
+            "Sheriff restores 14 ({@dice 1d10 + 9}) Hit Points to himself."
+          ]
+        }
+      ],
+      "reaction": [
+        {
+          "name": "Covering Counter (1/Long Rest)",
+          "entries": [
+            "When a creature within 5 feet misses Sheriff with a melee attack, Sheriff makes one Truncheon attack against it. On a hit, the attack deals an additional 4 ({@damage 1d8}) Bludgeoning damage."
           ]
         }
       ]
