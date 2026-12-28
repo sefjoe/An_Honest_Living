@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.2",
+        "version": "2.3",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798439294
+    "dateLastModified": 1798439662
   },
   "adventure": [
     {
@@ -3888,11 +3888,11 @@
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM.jpg"
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM_Keyed.jpg"
               },
-              "width": 1608,
-              "height": 1139,
-              "title": "Salvage bell — illustrated DM map (24 × 16)",
+              "width": 1656,
+              "height": 1209,
+              "title": "Salvage bell — keyed illustrated DM map (starting positions)",
               "maxWidth": 700
             },
             {
@@ -3958,11 +3958,11 @@
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM_Keyed.jpg"
                   },
-                  "width": 1608,
-                  "height": 1139,
-                  "title": "Salvage bell — illustrated DM map (24 × 16)",
+                  "width": 1656,
+                  "height": 1209,
+                  "title": "Salvage bell — keyed illustrated DM map (starting positions)",
                   "maxWidth": 700
                 },
                 "Use the 24 × 16 illustrated map above. Voss starts C13/R9, Sheriff C8/R9 beside the bell support; the crew returns from the Pit at C22–24/R9–11. Place everyone according to their actual approach before rolling initiative. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. Use {@adventure the salvage bell terrain and placement reference|AHLCampaign|50} for exact locations, cover and paths.",
