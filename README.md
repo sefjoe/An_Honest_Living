@@ -1,6 +1,6 @@
 # An Honest Living
 
-**Current 5etools campaign: v2.0.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. Chapter I (The Price of a Secret) now has the same scene navigation, map access and combat reference structure as Chapter II (Salvation). Contains DM-only spoilers.
+**Current 5etools campaign: v2.1.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. The opening includes a spoiler-free player premise, DM campaign background and the chapter navigation hub. Chapter I (The Price of a Secret) now has the same scene navigation, map access and combat reference structure as Chapter II (Salvation). Contains DM-only spoilers.
 
 Brew Manager import/update URL:
 

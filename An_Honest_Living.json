@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.0",
+        "version": "2.1",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798438153
+    "dateLastModified": 1798438529
   },
   "adventure": [
     {
@@ -31,8 +31,13 @@
       "storyline": "An Honest Living",
       "contents": [
         {
-          "name": "An Honest Living — Campaign Hub",
+          "name": "An Honest Living — Campaign Introduction",
           "headers": [
+            "About this campaign",
+            "Before the first session — player-facing premise",
+            "The campaign story — DM only",
+            "How to use this adventure",
+            "Campaign navigation",
             "Chapter I — The Price of a Secret",
             "Chapter II — Salvation",
             "Universal DM appendices"
@@ -508,10 +513,67 @@
       "data": [
         {
           "type": "section",
-          "name": "An Honest Living — Campaign Hub",
+          "name": "An Honest Living — Campaign Introduction",
           "entries": [
-            "{@b AN HONEST LIVING • DM CAMPAIGN EDITION • SPELLJAMMER • LEVELS 3–5}",
-            "A single campaign following the Dragonfly’s crew from Bral to Salvation and the search for the Helm of Authority. Choose a chapter or resume at the current location.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Dragonfly_In_Flight_Approved.jpg"
+              },
+              "width": 1448,
+              "height": 1086,
+              "title": "The Dragonfly in flight",
+              "maxWidth": 540
+            },
+            "{@b AN HONEST LIVING • OFFSCREEN WORLDS • SPELLJAMMER}",
+            "The Dragonfly is no royal warship. She is a battered independent freighter, a home to the people who keep her flying, and a means of making a living in a universe where that is rarely simple. Her crew hauls cargo, takes contracts and looks out for one another. A delivery to the Rock of Bral is about to cost them more than any of them bargained for.",
+            {
+              "type": "entries",
+              "name": "About this campaign",
+              "entries": [
+                "An Honest Living is a space-western adventure for an established crew of up to five characters beginning at 3rd level, using the 2024 Dungeons & Dragons rules and Spelljammer. The campaign follows the crew from the Rock of Bral through frontier communities and strange worlds. Independence, loyalty and the cost of doing the right thing are its central themes. The Dragonfly provides a home and a way to travel; encounters use ordinary character-scale rules, not ship-to-ship combat.",
+                "The current campaign includes Chapter I (3rd to 4th level) and Chapter II (4th to 5th level). Additional chapters will continue the search for the Helm of Authority."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the first session — player-facing premise",
+              "entries": [
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "You have been flying together long enough to know the sound each loose panel makes when the Dragonfly takes a hard turn. You know one another’s habits, the repairs that never seem to stay fixed, and the handful of tricks Captain Chris Logan uses to talk his way out of a docking fee. She may not be the finest ship in Wildspace, but she’s home.",
+                    "Your latest job has brought you back to the Rock of Bral. The cargo is safely aboard, the customer is due at the public docks, and all that remains is to make the delivery and get paid. For once, it ought to be an easy day."
+                  ]
+                },
+                "The characters know each other as the Dragonfly’s working crew and have shared past jobs with Chris. Assign their crew roles and establish one or two shared memories before beginning. See {@adventure Preparing to play|AHLCampaign|3} and {@adventure A Familiar Berth|AHLCampaign|4}. Do not reveal the following DM section to the players before the opening."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The campaign story — DM only",
+              "entries": [
+                "The delivery is a trap. Dax Sarr, an Astral Elf pirate and Chris’s former mentor, is hunting the four scattered pieces of the ancient Helm of Authority. His people murdered an Imperial scientist and framed the Dragonfly’s crew. At Bral, Sarr kills Chris and demands the Astral Gyroscope. When the Elven Navy intervenes, the crew has a chance to escape. The Navy knows the accusation, not the purpose of the Helm.",
+                "The crew can seek justice for Chris and freedom from the charges by finding the remaining components before Sarr does. Nyx Drummer’s manuscript explains how to read each inscription, and her adapted Wildspace Orrery plots the decoded course. The Gyroscope points to a nearby component, not to every component across Wildspace. Each recovered piece reveals the next location. Ultimately, the crew must return to Bral with a way to contest the charges and keep Sarr from assembling the Helm.",
+                "The four components are the Astral Gyroscope, Aether Core, Resonant Crown and Sovereign Key. The characters begin with the Gyroscope. Do not reveal later destinations before their clues have been found, and do not assume the crew’s responses to the people they encounter."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "How to use this adventure",
+              "entries": [
+                "Begin with the chapter overview and preparation pages. Use the named scene links to follow whichever route the players choose, and the encounter dashboards for initiative, creature references and tactical maps. Show only player-safe maps; keep DM maps, hidden areas and spoilers private. Record the actual outcomes, resources, clues and unresolved choices at the end of each chapter before continuing.",
+                "The campaign’s reusable magical-drink table and optional tavern brawl appear once, in the appendices, and can be used regardless of location."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Campaign navigation",
+              "entries": [
+                "Select a chapter below or jump directly to the location where the crew left off."
+              ]
+            },
             {
               "type": "entries",
               "name": "Chapter I — The Price of a Secret",
