@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.15",
+        "version": "2.16",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798476816
+    "dateLastModified": 1798477231
   },
   "adventure": [
     {
@@ -445,6 +445,7 @@
           "headers": [
             "Ending the confrontation",
             "Searching Voss",
+            "News of Voss's death",
             "When Salvation is free",
             "Leaving town",
             "DM navigation — next scene / reference"
@@ -4052,19 +4053,32 @@
             },
             {
               "type": "entries",
-              "name": "When Salvation is free",
+              "name": "News of Voss's death",
               "entries": [
-                "Salvation is free when Voss is permanently dead and the guardian is defeated or safely contained.",
-                "Sheriff, or Jenny if he cannot speak for the resistance, asks what happened in the vault and at the bell. He understands that destroying the jar prevents reformation; Jenny accepts the crew’s eyewitness account. Shards of the jar corroborate its destruction, and the company signet supports Voss’s bodily defeat. The signet alone does not prove permanent death.",
-                "The locals take control of the docks, stores and export vessels. A surviving, conscious Sheriff meets the crew at the landing field, his coat scorched from the duel. Otherwise Jenny or a dockworker speaks for the settlement.",
+                "At the bell, the surviving, conscious Sheriff has witnessed Voss’s defeat. Still wounded, he asks the crew:",
                 {
                   "type": "insetReadaloud",
                   "entries": [
-                    "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, someone from the resistance comes over to the ship. “So it’s true, then? The jar too?”"
+                    "“The jar. Did you get it?”"
                   ]
                 },
-                "When the crew confirms the jar’s destruction, the worker exhales. “For good this time.” If the resistance already knows, the worker simply thanks them.",
-                "Sheriff, or Jenny on his behalf, pays the crew 100 gp total from the freed settlement. Workers deliver supplies and cover docking, routine repairs and provisions. Salvagers can sell their own salvage and shop with real earnings. Salvation becomes a friendly port.",
+                "If the crew confirms the phylactery is destroyed, Sheriff nods. “Then he’s not coming back.” He sends word to the market and asks the workers to help secure the company’s offices.",
+                "If Sheriff is dead or unable to speak, Jenny is at her shop across the market. She recognizes the crew and asks, “Where’s Sheriff? What happened down there?” The crew’s account of both the fight and the jar’s destruction lets her gather the resistance. A shard of the jar or Voss’s signet corroborates their account, but neither is required. The signet proves his bodily defeat, not destruction of the phylactery."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "When Salvation is free",
+              "entries": [
+                "With Voss permanently dead, the guardian safely contained or defeated, and the resistance informed, the townspeople begin taking control of the company’s stores and docks.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "Word spreads along the market road. The company clerk sets down his ledger as the workers gather around the counter. Jenny pushes through the crowd, her work apron still on. “First thing, we’re getting people paid.”"
+                  ]
+                },
+                "Jenny and the workers arrange a return to payment in coin and independent trade. The settlement begins organizing its own salvage and export operations.",
+                "At the landing field, Sheriff, or Jenny on his behalf, brings the crew 100 gp in thanks from the settlement. Workers deliver provisions and cover their docking and routine repairs. Salvation becomes a friendly port.",
                 "The workers open the gate for a crew still seeking the Core. If the guardian is defeated, they return to {@adventure the pedestal|AHLCampaign|44}; if it remains contained, see {@adventure the Pit threshold|AHLCampaign|38}."
               ]
             },
@@ -4110,7 +4124,7 @@
               "title": "Dragonfly Chart Table",
               "maxWidth": 540
             },
-            "The Dragonfly awaits at the landing field, reached by the market road or the uphill road from the salvage bell. If the crew freed Salvation but has not received its reward, Sheriff or Jenny brings the supplies and 100 gp described in {@adventure Salvation’s aftermath|AHLCampaign|49}.",
+            "The Dragonfly awaits at the landing field, reached by the market road or the uphill road from the salvage bell. If the crew freed Salvation, informed the resistance and has not received its reward, Sheriff or Jenny brings the supplies and 100 gp described in {@adventure Salvation’s aftermath|AHLCampaign|49}.",
             {
               "type": "entries",
               "name": "The next component",
