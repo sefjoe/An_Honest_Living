@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.20",
+        "version": "2.21",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798484537
+    "dateLastModified": 1798484610
   },
   "adventure": [
     {
@@ -1306,7 +1306,8 @@
               "entries": [
                 "Nyx Drummer is a female plasmoid who adopts a humanoid shape. Her theatrical agency arranges engagements for musicians, acrobats, actors and other performers traveling between worlds. Information brokerage is her principal business. Her clients and contacts hear things in theaters, private homes, taverns and the ports they visit, and Nyx buys and sells useful information through that network.",
                 "Nyx managed the Logan family's troupe. She knew Chris as a boy and remained his friend after his family was murdered. A faded playbill featuring the family hangs in her private office. She is normally composed, commercially astute and careful with the identities of her sources. When considering an offer, she taps two fingers against the nearest surface. Her friendship with Chris was one of the few relationships she did not treat as a commercial transaction.",
-                "If Nyx has not heard about Chris through the Sending Stone, she asks where he is. Upon learning what happened, she falls silent, folds an appointment slip and tells the crew that she knew him when he was a little boy. If the crew mentions Sarr, Nyx recognizes him from Chris's stories. She knows nothing of the scientist's murder beyond what the characters tell her."
+                "If Nyx has not heard about Chris through the Sending Stone, she asks, “Where's Chris?” When she learns of his death, she falls silent for a moment. “I knew him as a little boy. I used to book his family's shows.” If the crew already told her, she offers her condolences.",
+                "Nyx’s contacts have brought her news of an Imperial scientist’s murder and the Navy’s search for the Dragonfly. “Word from the docks is that the Navy wants your crew for the murder. What happened?” She knows the accusation, not who killed the scientist or who framed the crew. She recognizes Dax Sarr from Chris’s stories, but learns of his involvement and Chris’s death from the crew."
               ]
             },
             {
