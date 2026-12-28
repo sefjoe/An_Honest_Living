@@ -1,6 +1,6 @@
 # An Honest Living
 
-**Current 5etools campaign: v2.1.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. The opening includes a spoiler-free player premise, DM campaign background and the chapter navigation hub. Chapter I (The Price of a Secret) now has the same scene navigation, map access and combat reference structure as Chapter II (Salvation). Contains DM-only spoilers.
+**Current 5etools campaign: v2.2.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. The opening includes a spoiler-free player premise, DM campaign background and the chapter navigation hub. Chapter I (The Price of a Secret) now has the same scene navigation, map access and combat reference structure as Chapter II (Salvation). Contains DM-only spoilers.
 
 Brew Manager import/update URL:
 
@@ -12,4 +12,4 @@ Original historical releases remain in Git history; the original standalone Sess
 
 https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/An_Honest_Living_Session_1_v1.5_5_Players.json
 
-The same approved hosted images and existing game mechanics are retained. All 56 sections and internal scene destinations passed static validation; no live import test was performed.
+The correct illustrated Pit DM mat is used for both map and coordinate reference. Session 2.5 now returns directly to the salvage bell confrontation, with matching illustrated player and DM battle maps. Existing game mechanics are retained. All 56 sections and internal scene destinations passed static validation; no live import test was performed.

@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.1",
+        "version": "2.2",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798438529
+    "dateLastModified": 1798439294
   },
   "adventure": [
     {
@@ -409,51 +409,54 @@
           ]
         },
         {
-          "name": "II. 6E. Releasing the Core",
+          "name": "II. 6E. Recover the Aether Core — Session 2.5",
           "headers": [
+            "Starting Session 2.5",
             "Extraction",
             "Complications",
-            "Leaving the cavern",
+            "Next: the east wreck or the return track",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7A. The spirit jar",
+          "name": "II. 7A. The hidden vault",
           "headers": [
             "The hidden hatch",
             "Inside the vault",
+            "Next: examine the spirit jar",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7A-1. The reliquary",
+          "name": "II. 7A-1. The spirit jar and reliquary",
           "headers": [
             "Read aloud on examining the dais",
             "Taking or destroying the jar",
-            "Back to the surface",
+            "Next: return to the salvage bell",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7B. Return from the Pit",
+          "name": "II. 7B. Return to the salvage bell",
           "headers": [
-            "What happened while the crew was away",
-            "Resolve alternate outcomes",
+            "Arrival at the bell — default scene",
+            "What happened while the crew was away — DM only",
+            "Alternate outcomes — use instead of an impossible default",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7C. Trouble in the square",
+          "name": "II. 7C. The salvage bell — encounter staging",
           "headers": [
-            "Read aloud when the crew follows the worker",
-            "The people of Salvation",
+            "Terrain and placement",
+            "At the checkpoint",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7C-1. The Astral Lich confrontation",
+          "name": "II. 7C-1. Voss and Sheriff — the Astral Lich confrontation",
           "headers": [
-            "Read aloud on reaching the bay",
+            "Starting the fight at the bell",
             "Encounter setup",
             "Running Voss",
             "Depleted Voss — encounter stat block",
@@ -463,15 +466,15 @@
           ]
         },
         {
-          "name": "II. 7D. A free Salvation",
+          "name": "II. 7D. A free Salvation — aftermath",
           "headers": [
-            "What changes",
+            "When Salvation is free",
             "Leaving town",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 8. The next destination",
+          "name": "II. 8. Aboard the Dragonfly — the next course",
           "headers": [
             "The next component",
             "Advancement",
@@ -603,8 +606,8 @@
                     "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
                     "{@adventure Town map and settlement navigation|AHLCampaign|25}",
                     "{@adventure The Pit: combat dashboard|AHLCampaign|40}",
-                    "{@adventure Session 2.5: resume at Core extraction after the short rest|AHLCampaign|46}",
-                    "{@adventure The Astral Lich confrontation|AHLCampaign|51}",
+                    "{@adventure Session 2.5: recover the Core, destroy the jar, return to the bell|AHLCampaign|46}",
+                    "{@adventure Voss and Sheriff at the salvage bell|AHLCampaign|51}",
                     "{@adventure Departure and the next coordinates|AHLCampaign|53}"
                   ]
                 }
@@ -2070,8 +2073,8 @@
                     "{@b Aboard (1):} Chris's cabin, his will and the question of command.",
                     "{@b Salvation (2–3):} Land, meet the dock children, witness life under Voss and locate the Core through Jenny or local inquiries.",
                     "{@b The bargain (4–4B):} Sheriff offers the key and tells the crew about the jar. Voss's audience is optional (3B–3C).",
-                    "{@b The Pit (5–6):} Reach the cavern, defeat or secure the guardian and extract the Core. The concealed vault is accessible outside the sphere (7A).",
-                    "{@b Resolution (7B–8):} Return from the Pit, decide whether to intervene in the clash between Voss and Sheriff, and resolve Salvation's fate. Decode the next route; advance to level 5 at the chapter's conclusion if the Core is recovered and the guardian's threat resolved."
+                    "{@b The Pit (5–6E):} Reach the cavern, defeat or secure the guardian, then extract the Core. If the crew is helping Sheriff, visit the concealed vault beside the east wreck (7A–7A-1) before returning.",
+                    "{@b Resolution (7B–8):} Return to the salvage bell and find Sheriff already fighting Voss. Resolve their clash and the fate of Salvation if the crew intervenes, then return to the Dragonfly to decode the next course. Advance to level 5 at the chapter's conclusion only if the Core is recovered and the guardian's threat resolved."
                   ]
                 }
               ]
@@ -2086,7 +2089,7 @@
                     "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24), DM mat (48 × 36), coordinate key. Keep the vault concealed.",
                     "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core; jar and vault only on discovery.",
                     "{@b Handout A:} Chris's will; keep it separate until the crew finds the envelope.",
-                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Prepare two Medium minis/tokens for Voss and Sheriff, plus the repair bay reference map."
+                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Prepare two Medium minis/tokens for Voss and Sheriff, plus the salvage bell encounter map."
                   ]
                 },
                 "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. If the group stops after the guardian, resume at 6E after one short rest. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
@@ -2096,7 +2099,8 @@
               "type": "entries",
               "name": "Continuing after the Pit",
               "entries": [
-                "If using the second session to finish Salvation, start after the guardian's defeat. The crew gets one short rest. Apply only normal short-rest healing and recovery, retaining actual HP, spell slots and expended resources. The Core is still seated and the jar's fate is unresolved. Continue at {@adventure 6E. Releasing the Core|AHLCampaign|46}. No automatic level-up before the finale."
+                "If using a second session to finish Salvation, apply the DM's one short rest after the guardian's defeat: retain actual HP, slots, conditions and resources, then resolve normal short-rest recovery and Hit Dice. Do this just once. The Core is still seated and the spirit jar's fate is unresolved. No automatic long rest or level increase before the finale.",
+                "{@b Default continuation:} {@adventure Recover the Core|AHLCampaign|46} → {@adventure Find the east hatch|AHLCampaign|47} → {@adventure Destroy the jar|AHLCampaign|48} → {@adventure Return to the salvage bell|AHLCampaign|49} → {@adventure The salvage yard encounter|AHLCampaign|50} → {@adventure Voss and Sheriff at the bell|AHLCampaign|51} → {@adventure Resolve Salvation|AHLCampaign|52} → {@adventure Aboard the Dragonfly|AHLCampaign|53}. This is a guide, not a required route. Follow the alternate outcome notes if the crew makes different choices."
               ]
             },
             {
@@ -3029,7 +3033,7 @@
                   ]
                 },
                 "If they accepted his favor, he adds, “That hatch I told you about is behind the wreck on the far side. Stay outside the light to get to it.”",
-                "He sends a dock runner ahead to give the company workers his authorization. Use the town map (13–17) and area 5. If the crew warns Voss, the company tightens the checkpoint. Sheriff can still point out the detour around the outer wrecks. Voss may confront the crew or Sheriff earlier; track the actual confrontation and his remaining resources rather than replaying a planned battle. See 7B."
+                "He sends a dock runner ahead to give the company workers his authorization. Use the town map (13–17) and area 5. If the crew warns Voss, the company tightens the checkpoint. Sheriff can still point out the detour around the outer wrecks. Voss may confront the crew or Sheriff earlier; track the actual confrontation and his remaining resources rather than replaying a planned battle. At the promised rendezvous, use {@adventure Return to the salvage bell|AHLCampaign|49} to resolve the actual confrontation if Voss discovered the missing key while the crew was away."
               ]
             },
             {
@@ -3041,7 +3045,7 @@
                   "items": [
                     "{@adventure Follow the yard road past the hoists and bell|AHLCampaign|37}",
                     "{@adventure Pit threshold reference|AHLCampaign|38}",
-                    "{@adventure Return to Sheriff after the cavern|AHLCampaign|49}",
+                    "{@adventure Return to the salvage bell after the cavern|AHLCampaign|49}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -3312,7 +3316,7 @@
               "title": "DM-only illustrated mat — reveal vault only on discovery",
               "maxWidth": 540
             },
-            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; use {@adventure the coordinate key (Map 3)|AHLCampaign|42} for exact squares.",
+            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. The coordinates and markers on this exact illustrated map match {@adventure the coordinate reference|AHLCampaign|42}.",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -3335,16 +3339,16 @@
           "type": "section",
           "name": "II. 6A-2. Pit coordinate key (DM only)",
           "entries": [
-            "{@b MAP 3 · DM ONLY · 1 SQUARE = 5 FT}",
+            "{@b MAP 3 · DM ONLY · APPROVED ILLUSTRATED MAT · 1 SQUARE = 5 FT}",
             {
               "type": "image",
               "href": {
                 "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_DM.png"
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_The_Pit_Mat.png"
               },
-              "width": 2600,
-              "height": 2430,
-              "title": "DM-only coordinate key",
+              "width": 3264,
+              "height": 2712,
+              "title": "The Pit — approved illustrated DM mat and coordinate key",
               "maxWidth": 540
             },
             {
@@ -3372,7 +3376,7 @@
                 ]
               ]
             },
-            "Field diameter 19 squares (95 ft). Vault C39–47/R14–22, 9×9 including border.",
+            "Field diameter approximately 19 squares (95 ft). Vault C39–47/R14–22, 9×9 including border. The coordinates refer to this approved illustrated mat, identical in geometry to the player arena; the secret passage and vault are visible only on the DM view.",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -3614,8 +3618,16 @@
         },
         {
           "type": "section",
-          "name": "II. 6E. Releasing the Core",
+          "name": "II. 6E. Recover the Aether Core — Session 2.5",
           "entries": [
+            {
+              "type": "entries",
+              "name": "Starting Session 2.5",
+              "entries": [
+                "When resuming immediately after the guardian's defeat, give the crew the DM's one short rest before anyone operates the pedestal. Apply only normal short-rest benefits and carry actual resources forward. Do not grant another short rest merely because this page is opened again. If playing the adventure continuously, continue from the actual moment combat ended; there is no automatic extra rest.",
+                "The guardian's state and the Core, jar and key locations remain as established in play. For the default continuation after defeating the bulette, the Core is still in its locked collar. Sheriff is expecting the crew to return to the bell. If the crew did not defeat the guardian, account for its actual containment or restraint before removing the Core."
+              ]
+            },
             {
               "type": "image",
               "href": {
@@ -3649,9 +3661,10 @@
             },
             {
               "type": "entries",
-              "name": "Leaving the cavern",
+              "name": "Next: the east wreck or the return track",
               "entries": [
-                "Carry the Core out along the west track to the bell (7B), or skirt the ring to the east wreck (7A). If the beast escapes, Sheriff evacuates the town (7B)."
+                "With the guardian defeated and the Core recovered, follow the crew's decision. If they agreed to Sheriff's favor or wish to investigate the east wreck, lead them along the cavern floor to {@adventure the hidden hatch|AHLCampaign|47}. Sheriff's directions identify the plate; the far wreck can also be searched independently.",
+                "If they choose not to investigate the wreck, take the western track directly to {@adventure the salvage bell|AHLCampaign|49}. If the guardian is still alive and free to move, resolve its escape or interception before declaring the Pit safe. A living guardian may remain securely contained if the Core is reseated; do not start a defeated guardian fight again."
               ]
             },
             {
@@ -3661,9 +3674,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the guardian is still active: combat dashboard|AHLCampaign|40}",
-                    "{@adventure Take the Core via the east wreck / investigate the jar|AHLCampaign|47}",
-                    "{@adventure Return to Sheriff at the bell (including escape fallout)|AHLCampaign|49}",
+                    "{@adventure Continue: investigate the east wreck / hidden vault|AHLCampaign|47}",
+                    "{@adventure Take the west track straight back to the salvage bell|AHLCampaign|49}",
+                    "{@adventure If the guardian is still active: resolve combat|AHLCampaign|40}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -3673,7 +3686,7 @@
         },
         {
           "type": "section",
-          "name": "II. 7A. The spirit jar",
+          "name": "II. 7A. The hidden vault",
           "entries": [
             {
               "type": "entries",
@@ -3721,15 +3734,22 @@
             },
             {
               "type": "entries",
+              "name": "Next: examine the spirit jar",
+              "entries": [
+                "Once the chamber is discovered, continue with {@adventure the reliquary|AHLCampaign|48}. If the crew turns back, retrace the passage to the east wreck. Use the extraction scene if the guardian is already defeated and the crew still needs the Core; only return to guardian combat if it is alive and the crew chooses to engage."
+              ]
+            },
+            {
+              "type": "entries",
               "name": "DM navigation — next scene / reference",
               "entries": [
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Once the chamber is discovered: examine the reliquary|AHLCampaign|48}",
-                    "{@adventure Return to the threshold without entering the sphere|AHLCampaign|38}",
-                    "{@adventure Fight the guardian|AHLCampaign|40}",
-                    "{@adventure Report to Sheriff|AHLCampaign|49}",
+                    "{@adventure Continue: examine the spirit jar|AHLCampaign|48}",
+                    "{@adventure Return to the Core extraction procedure|AHLCampaign|46}",
+                    "{@adventure If the guardian is active: fight or secure it|AHLCampaign|40}",
+                    "{@adventure Leave the Pit and return to the salvage bell|AHLCampaign|49}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -3739,7 +3759,7 @@
         },
         {
           "type": "section",
-          "name": "II. 7A-1. The reliquary",
+          "name": "II. 7A-1. The spirit jar and reliquary",
           "entries": [
             {
               "type": "image",
@@ -3774,9 +3794,10 @@
             },
             {
               "type": "entries",
-              "name": "Back to the surface",
+              "name": "Next: return to the salvage bell",
               "entries": [
-                "Return through the passage and hatch. If the Core is seated, the crew can skirt the field back to the west threshold to confront the guardian (6), or report to Sheriff at the bell while the guardian remains contained (7B). If they have the Core, they can take both objects back to the bell. Sheriff can destroy the jar when it is handed to him. They need not destroy it in the vault."
+                "When the crew has the Core and has either broken, taken or left the jar, retrace the narrow passage, climb out through the east hatch and cross the cavern toward the western opening. Follow the track out to {@adventure the salvage bell|AHLCampaign|49}. Do not narrate any magical signal, warning or change to Voss's body when the jar breaks.",
+                "If the Core is still seated, return to {@adventure the pedestal and extraction procedure|AHLCampaign|46} if the guardian is defeated or safely restrained. If it is alive and uncontained, use {@adventure the guardian encounter|AHLCampaign|40} only if the crew chooses to engage it. The crew may leave the Core seated and depart via the perimeter. If they take the intact jar, they may have it identified or destroyed by Sheriff when it is safe to do so; do not assume he is unharmed or alive when they return."
               ]
             },
             {
@@ -3786,9 +3807,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the Core remains seated: fight the guardian|AHLCampaign|40}",
-                    "{@adventure Extract the Core after securing the guardian|AHLCampaign|46}",
-                    "{@adventure Return to Sheriff with the jar, or report destruction|AHLCampaign|49}",
+                    "{@adventure Continue: return to the salvage bell|AHLCampaign|49}",
+                    "{@adventure If the Core remains seated: extraction|AHLCampaign|46}",
+                    "{@adventure If the guardian is still active: combat reference|AHLCampaign|40}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -3798,34 +3819,42 @@
         },
         {
           "type": "section",
-          "name": "II. 7B. Return from the Pit",
+          "name": "II. 7B. Return to the salvage bell",
           "entries": [
-            "The west track leads back to the salvage bell. If the guardian is defeated or securely contained, returning characters find the checkpoint open and the crane unattended. A worker hurries down from the town with a torn sleeve and dust on their face.",
+            "The western track leads through the old shipwrecks and back to the chain checkpoint beside the salvage bell. Sheriff promised to meet the crew here.",
             {
               "type": "entries",
-              "name": "What happened while the crew was away",
+              "name": "Arrival at the bell — default scene",
               "entries": [
-                "Voss went to retrieve the collar key and found the drawer empty. He questioned his clerk about the earlier visit and confronted Sheriff as the lawman waited by the repair bay. Sheriff tried to draw him away from the workers. Their fight has already cost Voss several spells and a portion of his strength. Sheriff did not know whether the jar had been destroyed; the confrontation was caused by the stolen key, not by a magical alarm.",
+                "If Voss has discovered the missing key, has not already been defeated and the guardian is defeated or contained, read the following as the crew approaches the bell. They see the fight directly.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
-                    "The worker points uphill. “Voss found out about the key. Sheriff's trying to keep him away from the rest of us, but he's not going to last much longer. They're in the repair bay. Please, hurry.”"
+                    "Metal rings out ahead of you. The old salvage bell hangs from its crane frame over the abandoned checkpoint. Beneath it, Sheriff staggers against a post, his coat torn and one metal arm hanging loose. Opposite him stands Voss, bolts of cold light flickering between his fingers. Fine seams in his face glow like distant stars.",
+                    "Sheriff catches sight of you. “Get back!”"
                   ]
                 },
-                "If the crew asks about the jar, the worker knows nothing of it. If they want to leave, let them. The worker takes the ordinary uphill road through the market; follow immediately to {@adventure 7C|AHLCampaign|50} if the crew agrees."
+                "The pair are still fighting when the crew arrives. Ask what they do rather than assume they join in. Use {@adventure the confrontation at the bell|AHLCampaign|51} immediately if they intervene, or {@adventure the salvage yard encounter reference|AHLCampaign|50} for staging the location. They can approach, speak, try to save Sheriff or leave. The uphill road leads through the market toward the Dragonfly."
               ]
             },
             {
               "type": "entries",
-              "name": "Resolve alternate outcomes",
+              "name": "What happened while the crew was away — DM only",
+              "entries": [
+                "Voss went to retrieve the collar key and found his drawer empty. He questioned his clerk about Sheriff's earlier visit to deliver the confiscation ledger. He found Sheriff waiting at the salvage bell as promised, and confronted him there while the crew was underground. Sheriff tried to keep Voss away from the workers, and the fight cost Voss several spells and a portion of his strength. Sheriff did not know whether the jar had been destroyed. The stolen key caused the confrontation, not a magical alarm."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Alternate outcomes — use instead of an impossible default",
               "entries": [
                 {
                   "type": "list",
                   "items": [
-                    "{@b Guardian escaped:} Keep the evacuation in motion; the worker directs families to the landing field. The crew may intercept the guardian or hurry to Sheriff. Do not declare Salvation safe while the beast threatens it.",
-                    "{@b Jar intact or missing:} Voss can still reform if killed. The crew can save Sheriff, return to the vault, bring the jar along or depart. If they bring an intact jar, Sheriff can identify it and ask permission to destroy it once safe; the crew can smash it themselves (7A-1).",
-                    "{@b Voss already dead:} If his jar is destroyed before reformation, skip the confrontation and move to 7D once the guardian is safe. If the jar remains intact, the town is not permanently free.",
-                    "{@b Earlier confrontation or warning:} If the crew's choices changed events, use the resulting location and actual remaining HP and resources. Do not grant Voss depleted resources for an encounter that never happened, nor undo damage already dealt."
+                    "{@b Guardian escaped:} The checkpoint workers abandon their posts and evacuation continues. If the Voss confrontation occurred, use the actual positions and danger at the bell. The crew can intercept the guardian, intervene, or leave. Do not declare the town safe while the guardian threatens it.",
+                    "{@b Jar intact or missing:} Voss can still reform if killed. The crew can rescue Sheriff or fight Voss before going back to the vault, destroy a jar they are carrying, or depart. If Sheriff survives and they bring the intact jar to him once safe, he can identify it and ask permission to destroy it.",
+                    "{@b Voss already dead:} Do not narrate the confrontation. If the jar is destroyed before reformation and the guardian is safe, continue directly to {@adventure Salvation's aftermath|AHLCampaign|52}. If the jar is still intact, the town is not permanently free; resolve its destruction or departure.",
+                    "{@b An earlier warning or confrontation:} Use the actual location, participants, HP and resources at this point in play. The stolen key still provides motive, but never assign Voss depleted resources for a duel that did not happen or undo damage already dealt."
                   ]
                 }
               ]
@@ -3837,10 +3866,70 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Recover or destroy the jar|AHLCampaign|47}",
-                    "{@adventure Guardian still active or escaped|AHLCampaign|40}",
-                    "{@adventure Follow the worker toward the repair bay|AHLCampaign|50}",
-                    "{@adventure Liberation if Voss is permanently dead|AHLCampaign|52}",
+                    "{@adventure Continue: Voss and Sheriff at the salvage bell|AHLCampaign|51}",
+                    "{@adventure Salvage yard staging and tactical reference|AHLCampaign|50}",
+                    "{@adventure Return to the hidden vault / jar|AHLCampaign|47}",
+                    "{@adventure If the guardian escaped and they intercept it: combat reference|AHLCampaign|40}",
+                    "{@adventure If Voss is permanently dead and the guardian safe: aftermath|AHLCampaign|52}",
+                    "{@adventure Depart instead: the Dragonfly|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "II. 7C. The salvage bell — encounter staging",
+          "entries": [
+            "This is the same location already visible at the salvage bell, not a separate scene or journey. The crew returns from the Pit track on the east side of the bell; the road west leads uphill into town. The crane-frame bell (town map 14), unhooked chain checkpoint (15), old hoist (13), and discarded hull detour (16) are visible on the illustrated encounter map.",
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM.jpg"
+              },
+              "width": 1608,
+              "height": 1139,
+              "title": "Salvage bell — illustrated DM map (24 × 16)",
+              "maxWidth": 700
+            },
+            {
+              "type": "entries",
+              "name": "Terrain and placement",
+              "entries": [
+                "The map is 24 × 16 squares (5 feet each). Road to town is west; track to the Pit is east. Place the crew at the east approach C22–24/R9–11, or where they actually emerge. Sheriff is beside the bell's west support at C8/R9; Voss is facing him at C13/R9. Use two Medium tokens. Adjust positions for the crew's actual approach.",
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Bell and crane (around C7–12/R5–8).} The crane's two grounded supports at C7–8/R8 and C11–12/R8 provide Half Cover and block their occupied squares. The bell hangs overhead. The main road beneath and south of the frame is open.",
+                    "{@b Wrecks north of the road.} The two solid discarded hulls occupy the northern edge (roughly C6–15/R1–4 and C16–24/R2–6). Hulls and large boulders block movement and provide Total Cover when they obstruct the line. Gaps between the hulls form the visible outer detour; move around the actual art rather than treating the entire northern area as blocked. Loose rubble and small debris are difficult terrain.",
+                    "{@b Old hoist (C2–5/R3–5).} The machinery and its raised platform provide cover. Use the clear lane south of the hoist for access; no climbing is required on the road.",
+                    "{@b Checkpoint (posts at C14/R8 and C17/R8).} The chain has been unhooked and lies to one side. It is not an active barrier. The posts and boulders can provide cover; the road remains open.",
+                    "{@b Cart, cages and salvage (C17–20/R12–14) and southern boulders (C10–13/R12–13).} Cart and stacked cargo provide Half Cover, large rock faces can provide Total Cover. Unoccupied squares around them are traversable; rubble is difficult terrain. No magical nullification field is present."
+                  ]
+                },
+                "{@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "At the checkpoint",
+              "entries": [
+                "The company workers are keeping clear of the fight. The crew can approach Sheriff, speak to Voss, intervene, or leave by the road. Use their actual approach and positions, rather than moving anyone to a predetermined square. If they were warned about an earlier confrontation, use what really occurred.",
+                "Go directly to {@adventure Voss and Sheriff|AHLCampaign|51} when the crew arrives at the fight. If they refuse to intervene or leave, follow their actual choices; the situation is not automatically resolved."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Continue: Voss and Sheriff at the bell|AHLCampaign|51}",
+                    "{@adventure Town map and routes|AHLCampaign|25}",
                     "{@adventure Return to the Dragonfly instead|AHLCampaign|53}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
@@ -3851,85 +3940,16 @@
         },
         {
           "type": "section",
-          "name": "II. 7C. Trouble in the square",
+          "name": "II. 7C-1. Voss and Sheriff — the Astral Lich confrontation",
           "entries": [
             {
-              "type": "image",
-              "href": {
-                "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Uprising.png"
-              },
-              "width": 1752,
-              "height": 897,
-              "title": "Salvation Uprising",
-              "maxWidth": 540
-            },
-            {
               "type": "entries",
-              "name": "Read aloud when the crew follows the worker",
+              "name": "Starting the fight at the bell",
               "entries": [
-                {
-                  "type": "insetReadaloud",
-                  "entries": [
-                    "The market is nearly empty. Its awnings snap over abandoned scales and scattered brass fittings. A shipwright pulls a child past a stack of crates toward the landing field. Above the rattle of the market stalls comes a thunderous crash from the repair bay. A flash of cold blue-white light spills across the yard."
-                  ]
-                }
+                "The crew has already seen Sheriff and Voss fighting beneath the salvage bell in 7B. Do not repeat the arrival read-aloud or have anyone move to another location.",
+                "Voss turns to face the crew on their arrival, his human disguise slipping. Let characters speak, approach, get Sheriff out or withdraw. If they engage, roll initiative normally; neither side receives an automatic free round. Voss's current body persists whether or not his phylactery survives."
               ]
             },
-            "Show the town map. The worker leads the crew from the bell along the yard road past the market toward the repair bay near the landing field (location 4). They can see the open workshop entrance from the road; no further clue or ability check is required. If they stop to help people, the workers show them the route. They can divide their efforts or go straight to the bay.",
-            {
-              "type": "entries",
-              "name": "The people of Salvation",
-              "entries": [
-                "{@b Help the families.} The shipwright asks the crew to guide civilians toward the open berths. No roll if the route is clear. A local worker takes over once the group reaches safety, so the characters can return to Sheriff.",
-                "{@b Clear the approach.} Dockworkers pull crates out of the road and point to the open eastern bay entrance. They will not join the fight; they have taken cover. Let the crew choose an approach or withdraw."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "DM navigation — next scene / reference",
-              "entries": [
-                {
-                  "type": "list",
-                  "items": [
-                    "{@adventure Town map and routes|AHLCampaign|25}",
-                    "{@adventure Enter the repair bay|AHLCampaign|51}",
-                    "{@adventure Return to the Dragonfly|AHLCampaign|53}",
-                    "{@adventure Campaign hub|AHLCampaign|0}"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "II. 7C-1. The Astral Lich confrontation",
-          "entries": [
-            {
-              "type": "image",
-              "href": {
-                "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Repair_Bay.png"
-              },
-              "width": 1536,
-              "height": 1024,
-              "title": "Salvation Repair Bay",
-              "maxWidth": 540
-            },
-            {
-              "type": "entries",
-              "name": "Read aloud on reaching the bay",
-              "entries": [
-                {
-                  "type": "insetReadaloud",
-                  "entries": [
-                    "A wrench skips across the floor as a blast of light strikes the machinery. Sheriff catches himself against a hull plate, one arm hanging loose, his badge scorched. Opposite him stands Voss. The skin on his face has split into fine seams filled with distant stars. Loose bolts and scrap rise around him, hang for an instant, then clatter to the ground. Sheriff looks toward the doorway. “Get back!”"
-                  ]
-                }
-              ]
-            },
-            "Voss turns at the crew's arrival, his human disguise slipping. Let characters speak, step inside, get Sheriff out or withdraw. If they engage, roll initiative normally; neither side receives an automatic free round. Voss's current body persists whether or not his phylactery survives.",
             {
               "type": "entries",
               "name": "Encounter setup",
@@ -3938,22 +3958,14 @@
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Repair_Bay_Tactical.png"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM.jpg"
                   },
-                  "width": 1160,
-                  "height": 840,
-                  "title": "Salvation — Repair Bay Tactical Plan",
-                  "maxWidth": 540
+                  "width": 1608,
+                  "height": 1139,
+                  "title": "Salvage bell — illustrated DM map (24 × 16)",
+                  "maxWidth": 700
                 },
-                "The 18 × 12 repair bay plan uses 5-foot squares, north at the top. Bring in PCs through the east doors (C18/R6–8); place them at or just inside the threshold according to their chosen approach. Voss begins C11/R6, Sheriff C13/R6, adjacent space C12/R6 open. Move figures to reflect their actual approach if different. Use a Medium token for each. Show the map without initial markers until the figures are placed.",
-                {
-                  "type": "list",
-                  "items": [
-                    "{@b Hull plate (C5–10/R4–6):} impassable footprint and total cover through its solid bulk; use the open path around either end.",
-                    "{@b Workbench (C3–7/R2) and tool racks (C13–16/R2–3):} blocked squares, half cover when adjacent. Crates (C3–6/R9–10 and C14–15/R10–11) are difficult terrain if climbed over and provide half cover from behind.",
-                    "{@b East opening:} C18/R6–8 opens to the yard and market road. West personnel door: C1/R3, an alternate escape route. The aisles around the hull plate are open. No antimagic effect operates here."
-                  ]
-                },
+                "Use the 24 × 16 illustrated map above. Voss starts C13/R9, Sheriff C8/R9 beside the bell support; the crew returns from the Pit at C22–24/R9–11. Place everyone according to their actual approach before rolling initiative. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. Use {@adventure the salvage bell terrain and placement reference|AHLCampaign|50} for exact locations, cover and paths.",
                 "{@b Sheriff.} He starts at 5 HP, AC 16, initiative 10, speed 30 ft. He is wounded and cannot sustain another fight. On his turn, he takes the Disengage action and moves toward the nearest safe cover or exit if able; if cornered, Dodge. He accepts healing, dragging and assistance. If he falls to 0 HP, he is unconscious and makes normal death saving throws; he can be stabilized or healed. He does not deal damage to Voss during the player fight.",
                 "{@b Voss.} Use {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the default scene. Set his current HP to 73 (maximum 97), AC 14, initiative +3; one legendary resistance and one legendary action use per round. Available spell slots: 4 first, 3 second, 1 third; no 4th–7th slots. His cantrips are still available. If this fight occurred early before Sheriff weakened him, use the full block and any resources spent in play."
               ]
@@ -3969,7 +3981,7 @@
                     "{@b On his turn:} use movement and the terrain. Choose Void Grasp against a creature in reach; use a suitable remaining spell when he cannot reach a target or needs control. At range use Ray of Frost or Magic Missile; Web or Levitate can obstruct pursuit. A single remaining third-level slot can be used for Vampiric Touch, Fear or another prepared third-level spell. Track the slot and concentration.",
                     "{@b Legendary action:} spend only one use per round on Gravity Fold to change position, avoid being surrounded or cross behind cover, or cast a cantrip. He cannot use Astral Collapse or a legendary Void Grasp in the depleted form.",
                     "{@b Counterplay:} describe radiant or fire damage making the star-filled seams go dark, while other wounds close at the start of his turn. Fire/radiant suppresses the next regeneration; radiant or a critical hit bypasses Astral Cohesion. If the PCs reduce him to 0 HP without suppressing regeneration, he may rise on his next turn.",
-                    "{@b Retreat:} if he can no longer win, Voss tries to escape via the open west door. He must move or teleport normally, and can be stopped. If caught and the jar is destroyed, death is permanent. If the crew withdraws, Sheriff survives only if they secure his escape or the DM adjudicates a credible rescue; do not announce a victory offscreen."
+                    "{@b Retreat:} if he can no longer win, Voss tries to escape along an open route from the bell into the yard or toward town. He must move or teleport normally, and can be stopped. If caught and the jar is destroyed, death is permanent. If the crew withdraws, Sheriff survives only if they secure his escape or the DM adjudicates a credible rescue; do not announce a victory offscreen."
                   ]
                 }
               ]
@@ -4002,8 +4014,10 @@
               "type": "entries",
               "name": "Ending the confrontation",
               "entries": [
-                "If Voss dies with the jar destroyed, the crew has ended his rule for good; if the guardian is safe, go to 7D. If the jar is intact, he reforms in 1d10 days; Sheriff urges the crew to destroy it before proclaiming freedom. If Voss escapes, the town remains under uncertain company control and the crew may pursue, regroup or leave. If Sheriff dies or is unconscious, an existing dockworker can speak for the freed workers; no miraculous recovery.",
-                "Record whether Voss's body is destroyed, the jar survives, Sheriff is alive, the guardian is safe, and the Core was acquired. These determine the outcome, not a predetermined victory."
+                "{@b Permanent victory.} If Voss dies and the jar is destroyed, the crew has ended his ability to return. If the guardian is safe, continue to {@adventure Salvation's aftermath|AHLCampaign|52}. If it still threatens town, resolve that danger first; a victory over the lich does not contain the beast.",
+                "{@b Voss defeated, jar intact.} The lich's body is gone for now, but the intact spirit jar allows reformation in 1d10 days. If the crew destroys the jar before Voss reforms, he cannot return. A surviving and conscious Sheriff urges them to destroy it; otherwise use a surviving resistance member with knowledge of the jar or the crew's own discovery. They may return to the vault now, destroy a carried jar or leave knowing Voss can return. Do not announce permanent liberation while the jar remains intact.",
+                "{@b Voss escapes or the crew withdraws.} Follow their real choices: pursuit, regrouping, rescuing Sheriff or departure. Sheriff survives only if his actual outcome supports it. Voss's living body and remaining resources still exist; a destroyed jar prevents later reformation but does not kill the living lich. Do not announce an offscreen victory.",
+                "Record Voss's bodily fate, the spirit jar's fate, Sheriff's condition, the guardian's state and whether the crew recovered the Core. These determine Salvation's outcome, not a predetermined victory. Once the crew resolves or leaves the situation, continue to {@adventure Salvation's aftermath|AHLCampaign|52} only when the liberation conditions are met, or {@adventure the Dragonfly|AHLCampaign|53} if they depart without freeing it."
               ]
             },
             {
@@ -4013,10 +4027,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Permanent victory: A free Salvation|AHLCampaign|52}",
-                    "{@adventure Recover or destroy the jar|AHLCampaign|47}",
-                    "{@adventure Regroup or evacuate|AHLCampaign|49}",
-                    "{@adventure Return to the Dragonfly|AHLCampaign|53}",
+                    "{@adventure Voss permanently dead and guardian safe: Salvation's aftermath|AHLCampaign|52}",
+                    "{@adventure Voss defeated; jar still intact: recover or destroy it|AHLCampaign|47}",
+                    "{@adventure If the guardian escaped and they intercept it: combat reference|AHLCampaign|40}",
+                    "{@adventure Salvage bell staging and encounter reference|AHLCampaign|50}",
+                    "{@adventure Depart: the Dragonfly|AHLCampaign|53}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -4026,28 +4041,29 @@
         },
         {
           "type": "section",
-          "name": "II. 7D. A free Salvation",
+          "name": "II. 7D. A free Salvation — aftermath",
           "entries": [
             {
               "type": "entries",
-              "name": "What changes",
+              "name": "When Salvation is free",
               "entries": [
-                "Once Voss is permanently dead and the guardian is safe, the locals take control of the docks, stores and export vessels. If Sheriff survives and is conscious, he meets the crew at the landing field, his coat scorched if he fought Voss. Otherwise Jenny or a dockworker speaks on behalf of the settlement; give Sheriff appropriate care and honor the outcome played at the table.",
+                "Use this scene only if Voss is permanently dead and the guardian is safe. If Voss escaped or can reform, or the guardian still threatens the settlement, resolve those consequences first or let the crew depart without declaring permanent liberation.",
+                "The locals take control of the docks, stores and export vessels. If Sheriff survives and is conscious, he meets the crew at the landing field, his coat scorched if he fought Voss. Otherwise Jenny or a dockworker speaks on behalf of the settlement; give Sheriff appropriate care and honor the outcome played at the table.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
                     "Along the market road, workers are hauling sacks out of the company supply shop. Two salvagers bargain over a pile of fittings without waiting for the company clerk. At the landing field, someone from the resistance comes over to the ship. “He's gone. For good this time.”"
                   ]
                 },
-                "Sheriff, or Jenny if he is unable, pays the crew 100 gp total once on behalf of the freed settlement. Jenny and the workers deliver supplies; docking, routine repairs and provisions are covered. If the crew helped with the uprising, have one of the workers they assisted bring the supplies to the Dragonfly. Workers can now sell their own salvage and shop with their own earnings. Salvation is a friendly port.",
-                "If the Core remains seated, the workers open the gate and the crew may return to the Pit (5A). No liberation reward while Voss rules. The crew may live with the consequences of the choice they made and depart without freeing Salvation; do not make an additional payment or a false victory speech."
+                "Sheriff, or Jenny if he is unable, pays the crew 100 gp total once on behalf of the freed settlement. Jenny and the workers deliver supplies; docking, routine repairs and provisions are covered. If the crew helped during the uprising, let one of the workers they assisted bring the supplies to the Dragonfly. Workers can now sell their own salvage and shop with their own earnings. Salvation becomes a friendly port.",
+                "If the crew has not yet recovered the Core, the workers open the gate and let them return to the Pit. If the guardian was already defeated, resume at {@adventure the Core's extraction procedure|AHLCampaign|46} without repeating the fight. If it is still alive and the Core is seated, use {@adventure the Pit threshold|AHLCampaign|38} and actual guardian state. Do not give an additional payment."
               ]
             },
             {
               "type": "entries",
               "name": "Leaving town",
               "entries": [
-                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with {@adventure area 8|AHLCampaign|53} once the crew is ready to depart."
+                "From the salvage bell, follow the road uphill through the market to the berths. If they are already at the landing field, the Dragonfly is there. Continue with {@adventure the Dragonfly and next course|AHLCampaign|53} when the crew is ready."
               ]
             },
             {
@@ -4057,8 +4073,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the Core remains seated: return to Pit|AHLCampaign|38}",
-                    "{@adventure When ready: return to ship and depart|AHLCampaign|53}",
+                    "{@adventure Continue: aboard the Dragonfly|AHLCampaign|53}",
+                    "{@adventure Core still seated, guardian defeated: extraction|AHLCampaign|46}",
+                    "{@adventure Guardian remains alive or unresolved: Pit threshold|AHLCampaign|38}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -4068,7 +4085,7 @@
         },
         {
           "type": "section",
-          "name": "II. 8. The next destination",
+          "name": "II. 8. Aboard the Dragonfly — the next course",
           "entries": [
             {
               "type": "image",
@@ -4081,7 +4098,7 @@
               "title": "Dragonfly Chart Table",
               "maxWidth": 540
             },
-            "The uphill road leads back through the market to the Dragonfly. If the crew helped free the settlement and hasn't already received the reward, Jenny and the locals meet the crew at the ship with the supplies and Sheriff's single payment from 7D. Otherwise they can depart once their business is finished.",
+            "Return to the Dragonfly at the landing field by the route from the crew's actual location: the uphill road if they came from the salvage bell, or the market road if they came through town. If the crew freed the settlement and has not already collected the reward, Sheriff or Jenny can meet them with the supplies and one 100 gp payment described in {@adventure Salvation's aftermath|AHLCampaign|52}. Never pay twice. Otherwise they can depart once their own business is finished.",
             {
               "type": "entries",
               "name": "The next component",
@@ -4144,8 +4161,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Ship reference|AHLCampaign|21}",
-                    "{@adventure If they leave without the Core and return to Salvation|AHLCampaign|38}",
+                    "{@adventure Return to the ship reference|AHLCampaign|21}",
+                    "{@adventure If they still need the Core and guardian is defeated: extraction|AHLCampaign|46}",
+                    "{@adventure If the guardian is unresolved and they return to the Pit|AHLCampaign|38}",
                     "{@adventure Adventure overview|AHLCampaign|20}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
