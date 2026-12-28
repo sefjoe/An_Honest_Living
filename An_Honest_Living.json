@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.9",
+        "version": "2.10",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798475235
+    "dateLastModified": 1798475515
   },
   "adventure": [
     {
@@ -2836,7 +2836,7 @@
                 "{@b The prison.} “It's locked into a collar in the middle of the field. I've kept it that way for good reason.” Asked for the key, he refuses to hand it over. He never voluntarily mentions the vault.",
                 "{@b The company.} If asked about company scrip: “I keep the ships running and the stores stocked. Paying everyone in coin would leave half the town waiting for the next freight shipment.” He treats the inflated prices as business.",
                 "{@b His age.} “I'm a wizard. You'd be surprised what a little magic can do.” A DC 12 Wisdom (Insight) check reveals that Voss is more worried about access to the grounds than the crystal alone. It does not reveal his true form.",
-                "{@b Detecting undeath.} Divine Sense and similar abilities detect him as Undead despite the illusion; they do not identify his jar. If confronted, Voss says, “I chose not to die. Who do you think has kept this town alive all these years?” He dismisses hostile visitors and alerts his clerk. Quiet detection, or merely recognizing him as undead, does not warn him of the resistance. Threatening an attack on him or disclosing the plan to destroy his jar does."
+                "{@b Detecting undeath.} Magic and abilities that detect Undead reveal his creature type despite the illusion. They do not reveal the jar. If confronted, Voss says, “I chose not to die. Who do you think has kept this town alive all these years?” He dismisses hostile visitors and alerts his clerk. Quiet detection, or merely recognizing him as undead, does not warn him of the resistance. Threatening an attack on him or disclosing the plan to destroy his jar does."
               ]
             },
             {
@@ -3139,7 +3139,7 @@
                   "type": "list",
                   "items": [
                     "Living creatures (including warforged and living fiends) may enter with worn or carried objects. Neither creatures nor objects can exit; even teleportation and forced movement fail. Undead cannot enter.",
-                    "Unaccompanied objects, weapons, projectiles and spell effects cannot pass in either direction. The field grants Total Cover across its boundary; sight and ordinary sound pass. A Tiny cannon can enter as carried gear and be deployed inside.",
+                    "Unaccompanied objects, weapons, projectiles and spell effects cannot pass in either direction. The field grants Total Cover across its boundary; sight and ordinary sound pass.",
                     "A full sphere, not a Wall of Force spell. Dispel Magic alone cannot end it; its burrows lie inside."
                   ]
                 },
@@ -3240,15 +3240,15 @@
                   "rows": [
                     [
                       "Multiattack",
-                      "2 Bites. Each +7 to hit, reach 5 ft; 2d12+4 piercing per hit. Roll separately."
+                      "2 Bites. Each +7 to hit, reach 5 ft; 2d12+4 piercing per hit."
                     ],
                     [
                       "Rupture",
-                      "Once per combat replaces one Bite. One grounded creature, same solid surface, inside sphere, within 15 ft: automatic 2d8 bludgeoning; no attack roll or save. Other Bite normal."
+                      "Once per combat replaces one Bite. One grounded creature on the same solid surface within 15 ft and inside sphere takes 2d8 bludgeoning; no attack roll or save."
                     ],
                     [
                       "Deadly Leap",
-                      "Instead of Multiattack: spend 5 ft movement to jump up to 15 ft into occupied space. Each eligible Large or smaller creature makes DC 15 DEX save; roll 3d12 bludgeoning once. Failure: full + prone; success: half, round down + push 5 ft."
+                      "Spend 5 ft movement to leap up to 15 ft into occupied space. Large or smaller creatures: DC 15 DEX save vs 3d12 bludgeoning (one roll). Failure: full + prone; success: half, round down + push 5 ft. Adjacent unoccupied 2 × 2 landing required."
                     ],
                     [
                       "Bonus Leap",
@@ -3446,7 +3446,7 @@
               "type": "entries",
               "name": "Encounter-specific rulings",
               "entries": [
-                "The creature's movement, terrain interactions and tactics are in {@adventure Running the guardian|AHLCampaign|42}. If a character has Rebuke the Violent, it can react to a Bite damaging another creature, but not Seismic Rupture or Deadly Leap; neither is an attack roll.",
+                "See {@adventure Running the guardian|AHLCampaign|42} for the creature’s tactics and terrain interactions.",
                 "Starting HP is set in {@adventure the combat dashboard|AHLCampaign|40}."
               ]
             },
@@ -5475,25 +5475,25 @@
         {
           "name": "Multiattack",
           "entries": [
-            "Makes two Bite attacks. Once per combat, it may replace one Bite with Seismic Rupture (not an additional attack)."
+            "The bulette makes two Bite attacks. Once per combat, it can replace one Bite with Seismic Rupture."
           ]
         },
         {
           "name": "Bite",
           "entries": [
-            "{@atk mw} {@hit 7} to hit, reach 5 feet, one target. {@h}17 ({@damage 2d12 + 4}) piercing damage. Roll each Bite's attack and damage separately."
+            "{@atk mw} {@hit 7} to hit, reach 5 feet, one target. {@h}17 ({@damage 2d12 + 4}) piercing damage."
           ]
         },
         {
           "name": "Seismic Rupture (1/Combat)",
           "entries": [
-            "Replace one Bite in Multiattack. One grounded creature within 15 feet on the same solid surface and inside the containment sphere automatically takes {@damage 2d8} bludgeoning damage. No attack roll or saving throw. Flying creatures and creatures on a separate solid surface are unaffected. {@spell Shield|XPHB} cannot prevent this damage. The other Bite is made normally against an eligible target."
+            "One grounded creature of the bulette’s choice within 15 feet, on the same solid surface and inside the containment sphere, takes {@damage 2d8} bludgeoning damage automatically. No attack roll or saving throw."
           ]
         },
         {
           "name": "Deadly Leap",
           "entries": [
-            "Spend 5 feet of movement to jump up to 15 feet into a space holding one or more Large or smaller creatures. Each makes a {@dc 15} Dexterity save. Roll {@damage 3d12} bludgeoning damage once for all affected creatures. Failure: full damage and {@condition prone}. Success: half damage (round down) and pushed 5 feet away. Check for a legal adjacent 2 × 2 footprint even if all targets fail; settle there without overlap. If the push is blocked, stop at the nearest legal square inside the sphere; no extra damage. This is a separate action, not part of Multiattack. Objects, including an Eldritch Cannon, are not eligible targets."
+            "The bulette spends 5 feet of movement to leap up to 15 feet into the space of one or more Large or smaller creatures. Roll {@damage 3d12} bludgeoning damage once. Each affected creature makes a {@dc 15} Dexterity saving throw. Failure: full damage and {@condition prone}. Success: half damage (round down) and pushed 5 feet away. The bulette must have an unoccupied adjacent 2 × 2 space in which to land. A creature whose push is blocked moves to the nearest legal square inside the sphere without additional damage."
           ]
         }
       ],
