@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.14",
+        "version": "2.15",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798476454
+    "dateLastModified": 1798476816
   },
   "adventure": [
     {
@@ -424,31 +424,27 @@
           ]
         },
         {
-          "name": "II. 7C. The salvage bell — encounter staging",
+          "name": "II. 7C. The salvage bell — combat encounter",
           "headers": [
             "Terrain and placement",
-            "At the checkpoint",
+            "Combatants and starting resources",
+            "Voss's tactics and turn sequence",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 7C-1. Voss and Sheriff — the Astral Lich confrontation",
+          "name": "II. 7C-1. Voss — action and spell reference",
           "headers": [
-            "Starting the fight at the bell",
-            "Encounter setup",
-            "Combat dashboard — weakened Voss",
-            "Running Voss",
-            "Sheriff — stat block",
-            "Depleted Voss — encounter stat block",
-            "Full-strength Voss — early attack reference",
+            "Defenses",
+            "Action and spell quick reference",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "II. 7D. Resolution and Salvation’s aftermath",
+          "headers": [
             "Ending the confrontation",
             "Searching Voss",
-            "DM navigation — next scene / reference"
-          ]
-        },
-        {
-          "name": "II. 7D. A free Salvation — aftermath",
-          "headers": [
             "When Salvation is free",
             "Leaving town",
             "DM navigation — next scene / reference"
@@ -589,7 +585,7 @@
                     "{@adventure Town map and settlement navigation|AHLCampaign|25}",
                     "{@adventure The Pit: combat dashboard|AHLCampaign|40}",
                     "{@adventure After the guardian: recover the Core, investigate the vault, return to the bell|AHLCampaign|44}",
-                    "{@adventure Voss and Sheriff at the salvage bell|AHLCampaign|48}",
+                    "{@adventure Voss and Sheriff at the salvage bell|AHLCampaign|47}",
                     "{@adventure Departure and the next coordinates|AHLCampaign|50}"
                   ]
                 }
@@ -2015,7 +2011,7 @@
                     "{@adventure Adventure overview|AHLCampaign|20}",
                     "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
                     "{@adventure After the guardian — release the Core|AHLCampaign|44}",
-                    "{@adventure Voss confrontation|AHLCampaign|48}",
+                    "{@adventure Voss confrontation|AHLCampaign|47}",
                     "{@adventure Campaign hub|AHLCampaign|0}",
                     "{@adventure Previous chapter: the ancient manuscript|AHLCampaign|18}"
                   ]
@@ -2082,7 +2078,7 @@
               "name": "Continuing after the Pit",
               "entries": [
                 "A safe interval after the guardian’s defeat allows a short rest. The Core, key, jar and remaining guardian threat determine the extraction scene.",
-                "{@b Route through the finale:} {@adventure Recover the Core|AHLCampaign|44} → {@adventure The hidden vault and spirit jar|AHLCampaign|45} → {@adventure Return to the salvage bell|AHLCampaign|46} → {@adventure The salvage yard encounter|AHLCampaign|47} → {@adventure Voss and Sheriff at the bell|AHLCampaign|48} → {@adventure Resolve Salvation|AHLCampaign|49} → {@adventure Aboard the Dragonfly|AHLCampaign|50}."
+                "{@b Route through the finale:} {@adventure Recover the Core|AHLCampaign|44} → {@adventure The hidden vault and spirit jar|AHLCampaign|45} → {@adventure Return to the salvage bell|AHLCampaign|46} → {@adventure Voss and Sheriff at the bell|AHLCampaign|47} → {@adventure Resolve Salvation|AHLCampaign|49} → {@adventure Aboard the Dragonfly|AHLCampaign|50}."
               ]
             },
             {
@@ -2847,7 +2843,7 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Full-strength Voss stat block and finale reference|AHLCampaign|48}",
+                    "{@adventure Voss's creature and action reference|AHLCampaign|48}",
                     "{@adventure After leaving the office: speak to Sheriff|AHLCampaign|34}",
                     "{@adventure Go straight to the yard|AHLCampaign|37}",
                     "{@adventure Continue exploring|AHLCampaign|28}",
@@ -3687,7 +3683,7 @@
                   "title": "Voss and Sheriff fight beneath the salvage bell",
                   "maxWidth": 700
                 },
-                "Voss and Sheriff are still fighting as the crew arrives. The {@adventure confrontation at the bell|AHLCampaign|48} gives their condition and actions; the {@adventure salvage yard map|AHLCampaign|47} gives their locations. The uphill road leads through the market toward the Dragonfly."
+                "Voss and Sheriff are still fighting as the crew arrives. The {@adventure salvage bell combat encounter|AHLCampaign|47} contains their positions, conditions and tactics. The uphill road leads through the market toward the Dragonfly."
               ]
             },
             {
@@ -3720,8 +3716,7 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Continue: Voss and Sheriff at the salvage bell|AHLCampaign|48}",
-                    "{@adventure Salvage yard staging and tactical reference|AHLCampaign|47}",
+                    "{@adventure Continue: Voss and Sheriff at the salvage bell|AHLCampaign|47}",
                     "{@adventure Return to the hidden vault / jar|AHLCampaign|45}",
                     "{@adventure If the guardian escaped and they intercept it: combat reference|AHLCampaign|40}",
                     "{@adventure If Voss is permanently dead and the guardian safe: aftermath|AHLCampaign|49}",
@@ -3735,7 +3730,7 @@
         },
         {
           "type": "section",
-          "name": "II. 7C. The salvage bell — encounter staging",
+          "name": "II. 7C. The salvage bell — combat encounter",
           "entries": [
             "The salvage bell stands between the town and the Pit. The track approaches from the east; the road west climbs into town. The map shows the crane-frame bell (town map 14), chain checkpoint (15), old hoist (13) and discarded-hull detour (16).",
             {
@@ -3769,10 +3764,81 @@
             },
             {
               "type": "entries",
-              "name": "At the checkpoint",
+              "name": "Combatants and starting resources",
               "entries": [
-                "The company workers keep out of the duel. The road to town remains open.",
-                "Voss’s and Sheriff’s starting conditions appear in {@adventure the confrontation at the bell|AHLCampaign|48}."
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Creature",
+                    "HP",
+                    "AC",
+                    "Initiative",
+                    "Speed"
+                  ],
+                  "rows": [
+                    [
+                      "{@creature Sheriff|AHLCampaign}",
+                      "5/85",
+                      16,
+                      "10 (fixed)",
+                      "30 ft."
+                    ],
+                    [
+                      "{@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign|Voss (weakened)}",
+                      "73/97",
+                      14,
+                      "+3",
+                      "30 ft."
+                    ]
+                  ]
+                },
+                "{@b Sheriff.} Action Surge, Second Wind, Indomitable and Covering Counter are spent. He seeks cover or retreats with Disengage or Dodge. If healed sufficiently, he supports the crew with his remaining attacks and Rescue Maneuver. At 0 HP he makes death saving throws and can be stabilized or healed.",
+                "{@b Voss.} Spell attack +9; spell save DC 17. The depleted profile has the following remaining resources:",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Resource",
+                    "Starting state"
+                  ],
+                  "rows": [
+                    [
+                      "Legendary Resistance",
+                      "1 remaining"
+                    ],
+                    [
+                      "Legendary action",
+                      "1 per turn cycle; refreshes at start of his turn"
+                    ],
+                    [
+                      "Spell slots",
+                      "Level 1: 4; level 2: 3; level 3: 1; levels 4–7 spent"
+                    ],
+                    [
+                      "Concentration",
+                      "None at start"
+                    ]
+                  ]
+                },
+                "An earlier confrontation uses {@creature Edran Voss, the Astral Lich|AHLCampaign|full-strength Voss} and Sheriff’s full profile, adjusted for damage and resources already spent. In an ongoing duel, a legendary action is available only if unspent."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Voss's tactics and turn sequence",
+              "entries": [
+                "Voss wants to prevent the crew from rescuing Sheriff. His disguise slips as he turns toward them: “You have no idea what you’re tearing apart.”",
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Start of Voss’s turn.} Astral Reconstitution restores 10 HP, up to 97, unless he took fire or radiant damage since his previous turn. If at 0 HP, this recovery returns him to consciousness; if it is suppressed, he dies. His legendary action refreshes at the start of his turn.",
+                    "{@b Voss’s action.} He uses Void Grasp in reach, Ray of Frost or Magic Missile at range, and Web or Levitate to obstruct pursuit. His remaining 3rd-level spell slot can power Fear, Vampiric Touch or another prepared spell.",
+                    "{@b Legendary action.} After another creature’s turn, if conscious, Voss can cast a one-action cantrip or use Gravity Fold to teleport 15 ft to a visible, unoccupied space, slipping away from surrounding foes or behind cover. Astral Collapse and legendary Void Grasp are unavailable while weakened.",
+                    "{@b Damage.} Concentration save: CON +7, DC 10 or half damage taken (round down), whichever is greater, maximum DC 30. Unconsciousness ends concentration. Fire or radiant damage suppresses the next Astral Reconstitution.",
+                    "{@b Reducing Voss to 0 HP.} Astral Cohesion: CON +7, DC 5 + damage taken; success leaves 1 HP. Radiant damage and critical hits bypass this save. Legendary Resistance can turn a failed Cohesion save into success. At 0 HP, Voss is unconscious until his next Reconstitution; he makes no death saves. His surviving jar permits reformation even if this body dies."
+                  ]
+                },
+                "Voss’s wounds briefly dim after radiant or fire damage. If losing, he flees into the yard or toward town using movement and Gravity Fold. An abandoned Sheriff remains critically wounded and at Voss’s mercy.",
+                "{@adventure Voss's action and spell quick reference|AHLCampaign|48}."
               ]
             },
             {
@@ -3782,9 +3848,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Continue: Voss and Sheriff at the bell|AHLCampaign|48}",
+                    "{@adventure Voss's action and spell quick reference|AHLCampaign|48}",
+                    "{@adventure Resolve the confrontation and search Voss|AHLCampaign|49}",
+                    "{@adventure Return to the bell arrival|AHLCampaign|46}",
                     "{@adventure Town map and routes|AHLCampaign|25}",
-                    "{@adventure Return to the Dragonfly instead|AHLCampaign|50}",
+                    "{@adventure Depart: the Dragonfly|AHLCampaign|50}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
@@ -3794,107 +3862,14 @@
         },
         {
           "type": "section",
-          "name": "II. 7C-1. Voss and Sheriff — the Astral Lich confrontation",
+          "name": "II. 7C-1. Voss — action and spell reference",
           "entries": [
+            "{@b Native creature profiles:} {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign|weakened Voss}; {@creature Edran Voss, the Astral Lich|AHLCampaign|full-strength Voss}; {@creature Sheriff|AHLCampaign}.",
+            "{@b Voss:} AC 14 • Spell attack +9 • Spell save DC 17. The table below covers his remaining spells in the weakened encounter; the full-strength creature profile contains his additional higher-level spells.",
             {
               "type": "entries",
-              "name": "Starting the fight at the bell",
+              "name": "Defenses",
               "entries": [
-                "The salvage bell is the site of the confrontation described in 7B.",
-                "Voss turns to face the arriving crew, his human disguise slipping. If they join the fight, initiative determines the order of actions. His current body survives even if the phylactery has been destroyed."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Encounter setup",
-              "entries": [
-                {
-                  "type": "image",
-                  "href": {
-                    "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Illustrated_DM_Keyed.jpg"
-                  },
-                  "width": 1656,
-                  "height": 1209,
-                  "title": "Salvage bell — keyed illustrated DM map (starting positions)",
-                  "maxWidth": 700
-                },
-                "Voss starts at C13/R9, Sheriff at C8/R9, and the Pit approach is C22–24/R9–11. {@link Player-safe gridded map of the salvage bell|https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s02/Salvation_Bell_Player.jpg}. The {@adventure salvage bell terrain key|AHLCampaign|47} describes cover and routes.",
-                "{@b Sheriff.} {@creature Sheriff|AHLCampaign} begins the confrontation at 5/85 HP, AC 16, initiative 10, speed 30 ft. Action Surge, Second Wind, Indomitable and Covering Counter are spent. He seeks cover or retreats using Disengage or Dodge; if healed enough to fight, he supports the crew with attacks and Rescue Maneuver. At 0 HP he makes death saving throws and can be stabilized or healed. Before the duel, he uses his full stat block.",
-                "{@b Voss.} After the duel, {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} begins at 73/97 HP with the resources below. Before the duel, he uses his full-strength profile."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Combat dashboard — weakened Voss",
-              "entries": [
-                "{@b HP 73/97 • AC 14 • Initiative +3 • Speed 30 ft. • Spell attack +9 • Spell save DC 17}",
-                {
-                  "type": "table",
-                  "colLabels": [
-                    "Resource",
-                    "Starting state at the salvage bell"
-                  ],
-                  "rows": [
-                    [
-                      "Current HP",
-                      "73 of 97"
-                    ],
-                    [
-                      "Legendary Resistance",
-                      "1 remaining (does not refresh each round)"
-                    ],
-                    [
-                      "Legendary action",
-                      "1 available; refreshes at start of Voss's turn"
-                    ],
-                    [
-                      "Level 1 slots",
-                      "4"
-                    ],
-                    [
-                      "Level 2 slots",
-                      "3"
-                    ],
-                    [
-                      "Level 3 slots",
-                      "1"
-                    ],
-                    [
-                      "Level 4–7 slots",
-                      "Spent; unavailable"
-                    ],
-                    [
-                      "Concentration",
-                      "None at start"
-                    ],
-                    [
-                      "Reconstitution",
-                      "10 HP at turn start unless suppressed by fire or radiant"
-                    ],
-                    [
-                      "Sheriff",
-                      "5 of 85 HP; initiative 10"
-                    ]
-                  ]
-                },
-                "These starting values represent the aftermath of the duel. An earlier encounter uses the full-strength profile, reduced by any resources already spent. If entering initiative from the ongoing fight, his legendary action is available only if unspent.",
-                {
-                  "type": "entries",
-                  "name": "Each round",
-                  "entries": [
-                    {
-                      "type": "list",
-                      "items": [
-                        "{@b Start of Voss’s turn.} Astral Reconstitution restores 10 HP, up to 97, unless he took fire or radiant damage since his previous turn. If at 0 HP, this recovery returns him to consciousness; if it is suppressed, he dies. His legendary action refreshes at the start of his turn.",
-                        "{@b Action options.} Void Grasp, a cantrip or a spell with a remaining slot. Speed 30 ft.",
-                        "{@b Legendary action.} After another creature’s turn, a conscious Voss can expend his one action to cast a one-action cantrip or use Gravity Fold (teleport 15 ft to a visible, unoccupied space). Astral Collapse and legendary Void Grasp are unavailable while weakened.",
-                        "{@b Damage.} Concentration save: CON +7, DC 10 or half damage taken (round down), whichever is greater, maximum DC 30. Unconsciousness ends concentration. Fire or radiant damage suppresses the next Astral Reconstitution.",
-                        "{@b Reducing Voss to 0 HP.} Astral Cohesion: CON +7, DC 5 + damage taken; success leaves 1 HP. Radiant damage and critical hits bypass this save. Legendary Resistance can turn a failed Cohesion save into success. At 0 HP, Voss is unconscious until his next Reconstitution; he makes no death saves. His surviving jar permits reformation even if this body dies."
-                      ]
-                    }
-                  ]
-                },
                 {
                   "type": "table",
                   "colLabels": [
@@ -3923,149 +3898,118 @@
                       "Advantage against effects that turn Undead"
                     ]
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Action and spell quick reference",
+              "entries": [
+                "Spell save DC 17; spell attack +9. All listed combat spells take an Action unless noted. C = Concentration. Area damage uses one roll for all targets; half damage is rounded down. Spell names link to the full rules.",
                 {
-                  "type": "entries",
-                  "name": "Action and spell quick reference",
-                  "entries": [
-                    "Spell save DC 17; spell attack +9. All listed combat spells take an Action unless noted. C = Concentration. Area damage uses one roll for all targets; half damage is rounded down. Spell names link to the full rules.",
-                    {
-                      "type": "table",
-                      "colLabels": [
-                        "Action / spell",
-                        "Range · effects · duration"
-                      ],
-                      "rows": [
-                        [
-                          "Void Grasp",
-                          "Melee +9, 5 ft; hit: 4d6 poison. Target CON save or Poisoned for 1 minute; repeat save at end of its turns."
-                        ],
-                        [
-                          "{@spell Chill Touch|XPHB} (0)",
-                          "Melee +9, touch; hit: 3d10 necrotic; healing blocked through end of Voss's next turn."
-                        ],
-                        [
-                          "{@spell Ray of Frost|XPHB} (0)",
-                          "Ranged +9, 60 ft; hit: 3d8 cold and speed −10 ft until start of Voss's next turn."
-                        ],
-                        [
-                          "{@spell Mind Sliver|XPHB} (0)",
-                          "60 ft, visible creature; INT save. Failure: 3d6 psychic and subtract 1d4 from its next save before end of Voss's next turn."
-                        ],
-                        [
-                          "{@spell Mage Hand|XPHB}, {@spell Prestidigitation|XPHB} (0)",
-                          "Utility cantrips; no direct damage."
-                        ],
-                        [
-                          "{@spell Chromatic Orb|XPHB} (1)",
-                          "90 ft, ranged +9; 3d8 chosen acid/cold/fire/lightning/poison/thunder, +1d8 per higher slot. Matching damage dice allow a leap to a different target within 30 ft; new attack and damage rolls. Max leaps = slot level; each target once. Requires Voss's 50 gp diamond."
-                        ],
-                        [
-                          "{@spell Magic Missile|XPHB} (1)",
-                          "120 ft, visible creatures. 3 automatic darts; assign each dart before rolling 1d4+1 force once, then apply that amount for every dart. +1 dart per higher slot. Shield blocks them."
-                        ],
-                        [
-                          "{@spell Thunderwave|XPHB} (1)",
-                          "15-ft cube from Voss, CON save; 2d8 thunder and pushed 10 ft on failure; half and no push on success. +1d8 per higher slot."
-                        ],
-                        [
-                          "{@spell Shatter|XPHB} (2)",
-                          "60 ft, 10-ft-radius sphere; CON save, 3d8 thunder or half; constructs have disadvantage. +1d8 at level 3."
-                        ],
-                        [
-                          "{@spell Web|XPHB} (2)",
-                          "60 ft, anchored 20-ft cube; C up to 1 h. Difficult terrain, lightly obscured; DEX save when entering first time each turn or starting there, failure Restrained. Action: STR (Athletics) DC17 to break free. Fire burns webs; see linked spell."
-                        ],
-                        [
-                          "{@spell Levitate|XPHB} (2)",
-                          "60 ft, C up to 10 min. Unwilling creature CON save; failure rises up to 20 ft, no normal ground movement while suspended. Can climb against fixed surfaces; Voss uses movement for self or Magic action to adjust another target by up to 20 ft. Ends with gentle descent."
-                        ],
-                        [
-                          "{@spell Ray of Enfeeblement|XPHB} (2)",
-                          "60 ft, CON save; C up to 1 min. Failure: disadvantage on STR-based D20 tests and −1d8 to damage rolls. Repeat save at end of each turn. Initial success: disadvantage on next attack before start of Voss's next turn."
-                        ],
-                        [
-                          "{@spell Fear|XPHB} (3)",
-                          "30-ft cone, WIS save; C up to 1 min. Failure: drop held objects, Frightened; Dash away each turn if possible. End-of-turn WIS repeat only when out of Voss's sight."
-                        ],
-                        [
-                          "{@spell Vampiric Touch|XPHB} (3)",
-                          "Self, melee +9 within reach; 3d6 necrotic, Voss heals half damage actually dealt (round down). C up to 1 min; repeat attack using Magic action, no extra slot."
-                        ],
-                        [
-                          "{@spell Bestow Curse|XPHB} (3)",
-                          "Touch, WIS save; C up to 1 min. On failure choose: disadvantage on one ability's checks/saves; disadvantage on attacks against Voss; WIS save each turn or Dodge; or extra 1d8 necrotic when Voss damages target with attack/spell."
-                        ],
-                        [
-                          "{@spell Animate Dead|XPHB} (3)",
-                          "1-minute casting time; not a normal one-turn combat action. Requires a suitable corpse or bones; no summoned minions in the default setup."
-                        ]
-                      ]
-                    }
+                  "type": "table",
+                  "colLabels": [
+                    "Action / spell",
+                    "Range · effects · duration"
+                  ],
+                  "rows": [
+                    [
+                      "Void Grasp",
+                      "Melee +9, 5 ft; hit: 4d6 poison. Target CON save or Poisoned for 1 minute; repeat save at end of its turns."
+                    ],
+                    [
+                      "{@spell Chill Touch|XPHB} (0)",
+                      "Melee +9, touch; hit: 3d10 necrotic; healing blocked through end of Voss's next turn."
+                    ],
+                    [
+                      "{@spell Ray of Frost|XPHB} (0)",
+                      "Ranged +9, 60 ft; hit: 3d8 cold and speed −10 ft until start of Voss's next turn."
+                    ],
+                    [
+                      "{@spell Mind Sliver|XPHB} (0)",
+                      "60 ft, visible creature; INT save. Failure: 3d6 psychic and subtract 1d4 from its next save before end of Voss's next turn."
+                    ],
+                    [
+                      "{@spell Mage Hand|XPHB}, {@spell Prestidigitation|XPHB} (0)",
+                      "Utility cantrips; no direct damage."
+                    ],
+                    [
+                      "{@spell Chromatic Orb|XPHB} (1)",
+                      "90 ft, ranged +9; 3d8 chosen acid/cold/fire/lightning/poison/thunder, +1d8 per higher slot. Matching damage dice allow a leap to a different target within 30 ft; new attack and damage rolls. Max leaps = slot level; each target once. Requires Voss's 50 gp diamond."
+                    ],
+                    [
+                      "{@spell Magic Missile|XPHB} (1)",
+                      "120 ft, visible creatures. 3 automatic darts; assign each dart before rolling 1d4+1 force once, then apply that amount for every dart. +1 dart per higher slot. Shield blocks them."
+                    ],
+                    [
+                      "{@spell Thunderwave|XPHB} (1)",
+                      "15-ft cube from Voss, CON save; 2d8 thunder and pushed 10 ft on failure; half and no push on success. +1d8 per higher slot."
+                    ],
+                    [
+                      "{@spell Shatter|XPHB} (2)",
+                      "60 ft, 10-ft-radius sphere; CON save, 3d8 thunder or half; constructs have disadvantage. +1d8 at level 3."
+                    ],
+                    [
+                      "{@spell Web|XPHB} (2)",
+                      "60 ft, anchored 20-ft cube; C up to 1 h. Difficult terrain, lightly obscured; DEX save when entering first time each turn or starting there, failure Restrained. Action: STR (Athletics) DC17 to break free. Fire burns webs; see linked spell."
+                    ],
+                    [
+                      "{@spell Levitate|XPHB} (2)",
+                      "60 ft, C up to 10 min. Unwilling creature CON save; failure rises up to 20 ft, no normal ground movement while suspended. Can climb against fixed surfaces; Voss uses movement for self or Magic action to adjust another target by up to 20 ft. Ends with gentle descent."
+                    ],
+                    [
+                      "{@spell Ray of Enfeeblement|XPHB} (2)",
+                      "60 ft, CON save; C up to 1 min. Failure: disadvantage on STR-based D20 tests and −1d8 to damage rolls. Repeat save at end of each turn. Initial success: disadvantage on next attack before start of Voss's next turn."
+                    ],
+                    [
+                      "{@spell Fear|XPHB} (3)",
+                      "30-ft cone, WIS save; C up to 1 min. Failure: drop held objects, Frightened; Dash away each turn if possible. End-of-turn WIS repeat only when out of Voss's sight."
+                    ],
+                    [
+                      "{@spell Vampiric Touch|XPHB} (3)",
+                      "Self, melee +9 within reach; 3d6 necrotic, Voss heals half damage actually dealt (round down). C up to 1 min; repeat attack using Magic action, no extra slot."
+                    ],
+                    [
+                      "{@spell Bestow Curse|XPHB} (3)",
+                      "Touch, WIS save; C up to 1 min. On failure choose: disadvantage on one ability's checks/saves; disadvantage on attacks against Voss; WIS save each turn or Dodge; or extra 1d8 necrotic when Voss damages target with attack/spell."
+                    ],
+                    [
+                      "{@spell Animate Dead|XPHB} (3)",
+                      "1-minute casting time; not a normal one-turn combat action. Requires a suitable corpse or bones; no summoned minions in the default setup."
+                    ]
                   ]
                 }
               ]
             },
             {
               "type": "entries",
-              "name": "Running Voss",
+              "name": "DM navigation — next scene / reference",
               "entries": [
-                "Voss is wounded, frightened of losing control, and wants to prevent the crew from helping Sheriff. At first he attempts to intimidate the intruders: “You have no idea what you're tearing apart.” If they confront him, he fights for space rather than staying on one square.",
                 {
                   "type": "list",
                   "items": [
-                    "{@b On his turn.} Voss uses Void Grasp against nearby foes, Ray of Frost or Magic Missile at range, and Web or Levitate to obstruct pursuit. His last 3rd-level slot may power Fear, Vampiric Touch or another prepared 3rd-level spell.",
-                    "{@b Legendary action.} Gravity Fold lets him slip behind cover or out of a surrounding group. Otherwise he uses a cantrip.",
-                    "{@b Counterplay.} His wounds knit closed at the start of his turn, but fire or radiant damage dims the star-filled seams and interrupts this recovery. Radiant damage and critical hits bypass Astral Cohesion.",
-                    "{@b Retreat.} If losing, Voss attempts to flee into the yard or toward town, using movement and Gravity Fold to break pursuit. If abandoned at the bell, Sheriff remains critically wounded and at Voss’s mercy."
+                    "{@adventure Return to the salvage bell combat encounter|AHLCampaign|47}",
+                    "{@adventure Resolution and loot|AHLCampaign|49}",
+                    "{@adventure Voss's earlier audience|AHLCampaign|33}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
-            },
-            {
-              "type": "entries",
-              "name": "Sheriff — stat block",
-              "entries": [
-                {
-                  "type": "statblock",
-                  "prop": "monster",
-                  "name": "Sheriff",
-                  "source": "AHLCampaign"
-                }
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Depleted Voss — encounter stat block",
-              "entries": [
-                {
-                  "type": "statblock",
-                  "prop": "monster",
-                  "name": "Edran Voss, the Astral Lich (Weakened)",
-                  "source": "AHLCampaign"
-                }
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Full-strength Voss — early attack reference",
-              "entries": [
-                {
-                  "type": "statblock",
-                  "prop": "monster",
-                  "name": "Edran Voss, the Astral Lich",
-                  "source": "AHLCampaign"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "II. 7D. Resolution and Salvation’s aftermath",
+          "entries": [
             {
               "type": "entries",
               "name": "Ending the confrontation",
               "entries": [
-                "{@b Permanent victory.} Voss can never return if his body dies and the jar is destroyed. If the guardian is also safe, see {@adventure Salvation’s aftermath|AHLCampaign|49}. Otherwise the escaped guardian remains a danger to the settlement.",
+                "{@b Permanent victory.} Voss can never return if his body dies and the jar is destroyed. If the guardian is also safe, Salvation is free; otherwise the escaped guardian remains a danger to the settlement.",
                 "{@b Voss defeated, jar intact.} His body reforms near the jar in 1d10 days. Destroying it before reformation makes his death permanent. A conscious Sheriff urges the crew to destroy the jar; another surviving resistance member with knowledge of it can do the same. Until then, Voss’s defeat is temporary.",
                 "{@b Voss escapes or the crew withdraws.} Voss retains his current body and remaining resources. Destroying the jar prevents reformation but does not kill him. Sheriff’s survival depends on his injuries and whether he escapes or is rescued.",
-                "A permanently dead Voss and a contained or defeated guardian lead to {@adventure Salvation’s aftermath|AHLCampaign|49}. Departure without freeing Salvation leads to {@adventure the Dragonfly|AHLCampaign|50}."
+                "Departure without freeing Salvation leads to {@adventure the Dragonfly|AHLCampaign|50}."
               ]
             },
             {
@@ -4108,29 +4052,6 @@
             },
             {
               "type": "entries",
-              "name": "DM navigation — next scene / reference",
-              "entries": [
-                {
-                  "type": "list",
-                  "items": [
-                    "{@adventure Voss permanently dead and guardian safe: Salvation's aftermath|AHLCampaign|49}",
-                    "{@adventure Voss defeated; jar still intact: recover or destroy it|AHLCampaign|45}",
-                    "{@adventure If the guardian escaped and they intercept it: combat reference|AHLCampaign|40}",
-                    "{@adventure Salvage bell staging and encounter reference|AHLCampaign|47}",
-                    "{@adventure Depart: the Dragonfly|AHLCampaign|50}",
-                    "{@adventure Campaign hub|AHLCampaign|0}"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "II. 7D. A free Salvation — aftermath",
-          "entries": [
-            {
-              "type": "entries",
               "name": "When Salvation is free",
               "entries": [
                 "Salvation is free when Voss is permanently dead and the guardian is defeated or safely contained.",
@@ -4161,9 +4082,12 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Continue: aboard the Dragonfly|AHLCampaign|50}",
+                    "{@adventure Return to the bell encounter|AHLCampaign|47}",
+                    "{@adventure Recover or destroy the jar|AHLCampaign|45}",
+                    "{@adventure If the guardian escaped: combat reference|AHLCampaign|40}",
                     "{@adventure Core still seated, guardian defeated: extraction|AHLCampaign|44}",
-                    "{@adventure Guardian remains alive or unresolved: Pit threshold|AHLCampaign|38}",
+                    "{@adventure Guardian remains contained: Pit threshold|AHLCampaign|38}",
+                    "{@adventure Continue: aboard the Dragonfly|AHLCampaign|50}",
                     "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
