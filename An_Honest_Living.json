@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.21",
+        "version": "2.22",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798484610
+    "dateLastModified": 1798484866
   },
   "adventure": [
     {
@@ -113,7 +113,6 @@
           "headers": [
             "Nyx Drummer",
             "Nyx's Offer",
-            "About the Agency",
             "DM navigation — next scene / reference"
           ]
         },
@@ -1285,7 +1284,7 @@
             {
               "type": "insetReadaloud",
               "entries": [
-                "Notices advertising upcoming performances hang beside an empty booking desk. A translucent jade figure wearing a tailored plum jacket with gold trim appears in the doorway to the rehearsal hall. Her hairlike tendrils shift as she looks past you toward the entrance.",
+                "Brass lanterns illuminate scuffed, riveted floor panels. Notices advertising upcoming performances hang beside an empty booking desk. Through the wide doorway ahead you can see a wooden stage and crates of scenery. A translucent jade figure wearing a tailored plum jacket with gold trim appears in the doorway. Her hairlike tendrils shift as she looks past you toward the entrance.",
                 "“Nyx Drummer. You're from the Dragonfly?”"
               ]
             },
@@ -1325,7 +1324,7 @@
               "type": "entries",
               "name": "Nyx's Offer",
               "entries": [
-                "Nyx invites the crew into the rehearsal hall (N2). Her performing clients are also her network of contacts. In conversation she explains:",
+                "Nyx invites the crew into the rehearsal hall (N2). In conversation she explains:",
                 {
                   "type": "list",
                   "items": [
@@ -1343,13 +1342,6 @@
                   ]
                 },
                 "Nyx goes to her private office (N3) to fetch the manuscript. Sato’s team arrives while the crew is meeting with her. If they evacuate her before the killers arrive, the assassins find the agency empty and Naomi contacts Nyx through her performer network."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "About the Agency",
-              "entries": [
-                "The agency is a working spaceport establishment with riveted metal framing, worn floors and recessed arcane lights. Its street entrance is at the south end of the building; a loading door opens onto a northern alley. See Map 1 for the layout. The staff have gone home, leaving Nyx and the characters as its only occupants."
               ]
             },
             {
@@ -1541,7 +1533,7 @@
                   "title": "Map 1. Drummer’s Agency (standard DM deployment)",
                   "imageType": "map"
                 },
-                "North at top; 18 × 14 squares, 5 feet per square. Cream = open; cyan = closed; red = locked.",
+                "North at top; 18 × 14 squares, 5 feet per square. Cream = open; cyan = closed; red = locked. The street entrance opens to the south; the loading door opens onto the northern alley.",
                 {
                   "type": "entries",
                   "name": "Starting positions",
