@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.13",
+        "version": "2.14",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798476315
+    "dateLastModified": 1798476454
   },
   "adventure": [
     {
@@ -2042,7 +2042,7 @@
               "name": "The secret of Salvation",
               "entries": [
                 "Two centuries ago, a wizard named Edran Voss used the Aether Core to imprison a rampaging ancient bulette in the Pit. Grateful salvagers made him wealthy. Over time he acquired the docks, warehouses, supply stores and export contracts. A former spelljamming wizard, he researched life-consuming helms and discovered how to anchor his soul to a vessel. He became an astral lich to retain his power; the Aether Core remains the separate prison for the bulette. His spirit jar lies in a hidden chamber behind an old vessel in the restricted salvage grounds. The seated Aether Core powers both the bulette's containment sphere and a separate magical shield across the chamber door. Removing the Core shuts both barriers down.",
-                "The settlement has killed Voss's body before, only to see him return. Sheriff, a warforged lawman who leads the resistance, has traced Voss to the concealed hatch and has stolen the key to the Core's mounting collar. The resistance needs the jar destroyed to make Voss's death permanent. When Voss discovers the missing collar key, he confronts Sheriff ahead of the planned uprising. The crew may encounter the wounded Sheriff and a depleted Voss on their return."
+                "The settlement has killed Voss's body before, only to see him return. Sheriff, a warforged lawman who leads the resistance, has traced Voss to the concealed hatch and has stolen the key to the Core's mounting collar. The resistance needs the jar destroyed to make Voss's death permanent. The checkpoint report that Sheriff admitted outsiders to the Pit prompts Voss to check the collar key. Finding it missing, he confronts Sheriff ahead of the planned uprising. The crew may encounter the wounded Sheriff and a depleted Voss on their return."
               ]
             },
             {
@@ -3062,7 +3062,8 @@
               "name": "The checkpoint",
               "entries": [
                 "At the edge of the old yard (Town Map, 13–16), a bell hangs in a crane frame. Beyond the bell, a chain between two posts marks the checkpoint. Two company workers step into the yard track. One holds up his hand: “Hold there. This is a restricted yard. Who sent you?”",
-                "Sheriff's authorization is sufficient unless Voss has explicitly tightened the checkpoint; if accepted, the workers unhook the chain and point down the track through the wrecks toward the western cavern entrance (17). If Voss has revoked access, the workers refuse even Sheriff's runner; use the visible outer detour. A crew without authorization may offer a credible cover story. If the workers are uncertain, use a DC 12 Charisma (Persuasion or Deception, as appropriate) check. On a failure they refuse passage and point back toward town. A gap between two discarded hulls beside the chain leads along the outer wrecks and rejoins the track beyond the checkpoint, adding five minutes. The crew can see the gap from the road; taking it without authorization risks the company noticing their trespass if the workers see them. The crew can also return to Sheriff."
+                "Sheriff's authorization is sufficient unless Voss has explicitly tightened the checkpoint; if accepted, one worker notes the authorization in the company entry ledger; the other unhooks the chain and points down the track through the wrecks toward the western cavern entrance (17). If Voss has revoked access, the workers refuse even Sheriff's runner; use the visible outer detour. A crew without authorization may offer a credible cover story. If the workers are uncertain, use a DC 12 Charisma (Persuasion or Deception, as appropriate) check. On a failure they refuse passage and point back toward town. A gap between two discarded hulls beside the chain leads along the outer wrecks and rejoins the track beyond the checkpoint, adding five minutes. The crew can see the gap from the road; taking it without authorization risks the company noticing their trespass if the workers see them. The crew can also return to Sheriff.",
+                "The workers report admissions and trespass they witness to the company office. News of Sheriff’s authorization reaches Voss while the crew is underground; unnoticed entry by the outer detour produces no report."
               ]
             },
             {
@@ -3667,7 +3668,7 @@
               "type": "entries",
               "name": "The duel at the bell",
               "entries": [
-                "Voss discovers the missing collar key while the crew is underground and confronts Sheriff outside the Pit. By the time the crew returns to the bell, their duel is underway.",
+                "The reported entry into the restricted Pit leads Voss to discover the missing collar key. He confronts Sheriff at the bell while the crew is underground; their duel is underway when the crew returns.",
                 {
                   "type": "insetReadaloud",
                   "entries": [
@@ -3693,7 +3694,7 @@
               "type": "entries",
               "name": "What happened while the crew was away — DM only",
               "entries": [
-                "Voss went to retrieve the collar key and found his drawer empty. He questioned his clerk about Sheriff's earlier visit to deliver the confiscation ledger. He found Sheriff waiting at the salvage bell as promised, and confronted him there while the crew was underground. Sheriff kept Voss away from the workers, using his Starshot Sidearm's radiant shots to disrupt the lich's regeneration. The fight cost Voss several spells and a portion of his strength, and left Sheriff critically wounded. Sheriff did not know whether the jar had been destroyed. The stolen key caused the confrontation, not a magical alarm."
+                "A checkpoint worker delivers the entry report to the company clerk: Sheriff authorized strangers to enter the restricted Pit. Concerned that they could interfere with the Core or discover his phylactery, Voss opens his office drawer to verify the collar key is still secure. It is missing. His clerk recalls Sheriff’s earlier visit with the confiscation ledger. Voss heads to the Pit to intercept the strangers and finds Sheriff waiting at the salvage bell. He confronts him there. Sheriff keeps Voss away from the workers, using radiant shots from his Starshot Sidearm to interrupt the lich’s regeneration. The duel costs Voss several spells and a portion of his strength, leaving Sheriff critically wounded. Neither knows whether the jar has been destroyed."
               ]
             },
             {
@@ -3707,7 +3708,7 @@
                     "{@b Jar intact or missing.} Voss can still reform if killed. A surviving Sheriff recognizes an intact jar brought to him and asks to destroy it once safe. The vault remains accessible while the Core is removed.",
                     "{@b Voss already dead.} Sheriff’s confrontation is unnecessary. If the jar was destroyed before reformation and the guardian is safe, see {@adventure Salvation’s aftermath|AHLCampaign|49}. Otherwise, Voss can still return from the intact jar.",
                     "{@b Earlier confrontation.} If Voss discovered the theft before the crew entered the Pit, the confrontation may already have occurred. His remaining HP and spell slots depend on that encounter; without a duel, use his full-strength profile.",
-                    "{@b Sheriff reached before Voss discovers the theft.} Sheriff is waiting beside the salvage bell as promised. If the crew has destroyed the jar, he is ready to gather the resistance; otherwise he asks whether they found it."
+                    "{@b Unnoticed entry or early return.} If the crew bypassed the checkpoint unnoticed or returns before Voss learns of their entry, Sheriff is waiting at the salvage bell as promised. He asks what they found; if the jar is destroyed, he is ready to gather the resistance."
                   ]
                 }
               ]
