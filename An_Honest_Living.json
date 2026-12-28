@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.23",
+        "version": "2.24",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798485458
+    "dateLastModified": 1798485907
   },
   "adventure": [
     {
@@ -1959,7 +1959,14 @@
                 {
                   "type": "insetReadaloud",
                   "entries": [
-                    "Back aboard the Dragonfly, the orrery casts a new constellation of lights across the chart table. Chris's chair is empty. Beyond the cavern mouth, Wildspace awaits."
+                    "Across Bral, the lights of the Imperial patrol still sweep the public docks. The new course is laid in. For the first time since you joined her crew, there is no captain's voice calling the orders.",
+                    "Who gives the order to get underway?"
+                  ]
+                },
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The Dragonfly slips from the concealed berth and turns toward the stars."
                   ]
                 },
                 "The characters advance to 4th level upon departing Bral with the lead to Salvation. {@adventure Chapter II — Salvation|AHLCampaign|17}."
