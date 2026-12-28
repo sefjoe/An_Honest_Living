@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.4",
+        "version": "2.5",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798440797
+    "dateLastModified": 1798442009
   },
   "adventure": [
     {
@@ -422,6 +422,7 @@
           "name": "II. 7A. The hidden vault",
           "headers": [
             "The hidden hatch",
+            "The shielded chamber door",
             "Inside the vault",
             "Next: examine the spirit jar",
             "DM navigation — next scene / reference"
@@ -2061,7 +2062,7 @@
               "type": "entries",
               "name": "The secret of Salvation",
               "entries": [
-                "Two centuries ago, a wizard named Edran Voss used the Aether Core to imprison a rampaging ancient bulette in the Pit. Grateful salvagers made him wealthy. Over time he acquired the docks, warehouses, supply stores and export contracts. A former spelljamming wizard, he researched life-consuming helms and discovered how to anchor his soul to a vessel. He became an astral lich to retain his power; the Aether Core remains the separate prison for the bulette. His spirit jar lies in a hidden chamber behind an old vessel in the restricted salvage grounds.",
+                "Two centuries ago, a wizard named Edran Voss used the Aether Core to imprison a rampaging ancient bulette in the Pit. Grateful salvagers made him wealthy. Over time he acquired the docks, warehouses, supply stores and export contracts. A former spelljamming wizard, he researched life-consuming helms and discovered how to anchor his soul to a vessel. He became an astral lich to retain his power; the Aether Core remains the separate prison for the bulette. His spirit jar lies in a hidden chamber behind an old vessel in the restricted salvage grounds. The seated Aether Core powers both the bulette's containment sphere and a separate magical shield across the chamber door. Removing the Core shuts both barriers down.",
                 "The settlement has killed Voss's body before, only to see him return. Sheriff, a warforged lawman who leads the resistance, has traced Voss to the concealed hatch and has stolen the key to the Core's mounting collar. The resistance needs the jar destroyed to make Voss's death permanent. When Voss discovers the missing collar key, he confronts Sheriff ahead of the planned uprising. The crew may encounter the wounded Sheriff and a depleted Voss on their return."
               ]
             },
@@ -2075,7 +2076,7 @@
                     "{@b Aboard (1):} Chris's cabin, his will and the question of command.",
                     "{@b Salvation (2–3):} Land, meet the dock children, witness life under Voss and locate the Core through Jenny or local inquiries.",
                     "{@b The bargain (4–4B):} Sheriff offers the key and tells the crew about the jar. Voss's audience is optional (3B–3C).",
-                    "{@b The Pit (5–6E):} Reach the cavern, defeat or secure the guardian, then extract the Core. If the crew is helping Sheriff, visit the concealed vault beside the east wreck (7A–7A-1) before returning.",
+                    "{@b The Pit (5–6E):} Reach the cavern, defeat or secure the guardian, then extract the Core. If the crew is helping Sheriff, visit the concealed vault beside the east wreck (7A–7A-1) before returning. They can investigate the east wreck earlier, but the shield prevents ordinary entry to the vault until the Core is removed.",
                     "{@b Resolution (7B–8):} Return to the salvage bell and find Sheriff already fighting Voss. Resolve their clash and the fate of Salvation if the crew intervenes, then return to the Dragonfly to decode the next course. Advance to level 5 at the chapter's conclusion only if the Core is recovered and the guardian's threat resolved."
                   ]
                 }
@@ -3020,7 +3021,7 @@
               "name": "The resistance's plan",
               "entries": [
                 "Sheriff intends to keep his people out of danger until the crew returns. When the jar is destroyed and the guardian is no longer a threat, he plans to gather the workers and confront Voss over his contracts. He knows that the lich can be hurt: fire and radiant magic interrupt the way his wounds knit together. The resistance has no magical nullification field.",
-                "The crew is free to take the Core alone, investigate the jar first, or leave. The crew can take the Core without the favor. The liberation reward depends on actually freeing Salvation; advancement depends on the Core and resolving the guardian."
+                "The crew is free to take the Core alone, investigate the east wreck first (the shield blocks access to the jar while the Core is seated), or leave. The crew can take the Core without the favor. The liberation reward depends on actually freeing Salvation; advancement depends on the Core and resolving the guardian."
               ]
             },
             {
@@ -3162,7 +3163,7 @@
               "type": "entries",
               "name": "Choosing an approach",
               "entries": [
-                "Enter to fight or follow the southern path around to the eastern wreck (7A). Explain the one-way entry and blocked attacks before crossing.",
+                "Enter to fight or follow the southern path around to the eastern wreck (7A). The crew can discover the shielded vault door before entering the sphere; Sheriff does not know what is beyond the hatch. Explain the one-way entry and blocked attacks before crossing.",
                 "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use {@adventure the combat dashboard (6)|AHLCampaign|40}."
               ]
             },
@@ -3233,7 +3234,7 @@
                     "Lay out the illustrated arena, keeping the hidden vault out of sight. Use {@adventure Map 2: illustrated DM mat|AHLCampaign|41} for DM placement and {@adventure Map 3: coordinate key|AHLCampaign|42} for exact squares.",
                     "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
                     "Choose starting HP before initiative: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter (untested). Target five to six rounds; simplified simulation averaged 5.57 rounds at 210 HP, not a full tactical validation.",
-                    "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the field."
+                    "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the containment sphere, behind its own Core-powered shield at the vault door. The shield drops when the Core is lifted."
                   ]
                 }
               ]
@@ -3417,10 +3418,10 @@
               "entries": [
                 "{@b A. West entrance (C5–6/R17–18).} The stone threshold overlooks the ring. Living creatures can enter with their gear or follow the rim toward the east wreck. Attacks cannot cross the light; creatures cannot exit while the Core is seated.",
                 "{@b B1–B3. Burrows (C16–17/R11; C29–30/R16–17; C15/R24).} Dust trickles into the dark holes. Their crumbling rims are difficult terrain; the deep openings are not walking routes. When the bulette burrows, mark its location and measure its path. It spends 5 ft to descend and 5 ft to ascend, within the combined 40 ft movement budget. It has total cover underground. Describe the moving ridges of sand; characters may Ready attacks for its emergence within reach or range. It can break through soft floor, not solid rock or the sphere.",
-                "{@b C. Aether Core (C21/R18).} The violet crystal rests in the locked brass collar. A creature within reach may unlock it with the stolen key, then lift it using two separate Utilize actions (6E). The field vanishes on removal. Reseating the crystal restores the sphere but does not recapture creatures outside it.",
+                "{@b C. Aether Core (C21/R18).} The violet crystal rests in the locked brass collar. A creature within reach may unlock it with the stolen key, then lift it using two separate Utilize actions (6E). Both the containment sphere and the shield at the hidden vault door vanish on removal. Reseating the crystal restores both barriers but does not recapture creatures outside the sphere.",
                 "{@b D. Salvage decks.} These NW and SW wooden decks stand 10 ft above the floor, reached by stairs. Rubble is difficult terrain; stairs and the clear floor use normal movement. A fall of 10 ft deals 1d6 bludgeoning damage and causes Prone unless no damage is taken. Flying creatures or those on a separate solid surface are ineligible for Seismic Rupture from the floor. Judge cover from actual deck edges, boulders and wrecks.",
                 "{@b S. East wreck (hatch C35/R18).} The wrecked hull curves around the eastern wall. A clear path around the southern perimeter reaches it without crossing the sphere. Sheriff's directions identify the concealed inspection plate (7A).",
-                "{@b P. Hidden vault (dais C43/R18).} A narrow passage opens into a 9 × 9 chamber (including border), outside the sphere. Reveal the vault only upon discovery. See 7A."
+                "{@b P. Hidden vault (dais C43/R18).} A narrow passage reaches a 9 × 9 chamber (including border), outside the sphere. The doorway is warded by a magical shield while the Core is seated. Reveal the ward and doorway on discovery, but do not reveal the chamber until characters gain access. See 7A."
               ]
             },
             {
@@ -3627,7 +3628,7 @@
               "name": "Starting Session 2.5",
               "entries": [
                 "When resuming immediately after the guardian's defeat, give the crew the DM's one short rest before anyone operates the pedestal. Apply only normal short-rest benefits and carry actual resources forward. Do not grant another short rest merely because this page is opened again. If playing the adventure continuously, continue from the actual moment combat ended; there is no automatic extra rest.",
-                "The guardian's state and the Core, jar and key locations remain as established in play. For the default continuation after defeating the bulette, the Core is still in its locked collar. Sheriff is expecting the crew to return to the bell. If the crew did not defeat the guardian, account for its actual containment or restraint before removing the Core."
+                "The guardian's state and the Core, jar and key locations remain as established in play. If the crew already inspected the phylactery door, remind them that a magical shield blocked the door. For the default continuation after defeating the bulette, the Core is still in its locked collar. Sheriff is expecting the crew to return to the bell. If the crew did not defeat the guardian, account for its actual containment or restraint before removing the Core."
               ]
             },
             {
@@ -3647,8 +3648,15 @@
               "type": "entries",
               "name": "Extraction",
               "entries": [
-                "{@b 1. Unlock.} A character next to the collar uses the stolen key as a Utilize action. No roll. The collar's lights shift amber. The crystal remains seated and the field remains active.",
-                "{@b 2. Lift.} A second adjacent Utilize action removes the Core. The operator makes a DC 14 Constitution saving throw as the apparatus discharges. Roll 2d6 force damage once: failure takes full damage; success takes half (round down). The operator retains the crystal unless incapacitated, in which case it drops in their space. At 0 HP use normal unconsciousness, death saves and healing rules. The sphere collapses immediately regardless of the result. This is one backlash event per extraction, not ongoing damage. The crystal is not destroyed or drained.",
+                "{@b 1. Unlock.} A character next to the collar uses the stolen key as a Utilize action. No roll. The collar's lights shift amber. The crystal remains seated and both magical barriers remain active.",
+                "{@b 2. Lift.} A second adjacent Utilize action removes the Core. The operator makes a DC 14 Constitution saving throw as the apparatus discharges. Roll 2d6 force damage once: failure takes full damage; success takes half (round down). The operator retains the crystal unless incapacitated, in which case it drops in their space. At 0 HP use normal unconsciousness, death saves and healing rules. The containment sphere and the shield in front of the phylactery chamber door collapse immediately, regardless of the save result. This is one backlash event per extraction, not ongoing damage. The crystal is not destroyed or drained.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "The violet crystal comes free. The light across the cavern flickers, then vanishes. The crystal still glows faintly; tiny engraved symbols run across one of its faces."
+                  ]
+                },
+                "If someone is standing at the vault door when the crystal is removed, describe the magical shield flickering out at the same moment. Otherwise, the crew learns it has dropped when they return to the door. Do not reveal the concealed door or jar to characters who have not discovered them.",
                 "{@b 3. Leave.} All creatures can now cross the boundary. If the guardian lives and is unrestrained, it may escape on its next normal turn. If the crew has secured it with a cage, restraint or spell, that method must hold after the field collapses. A short-duration spell only buys its duration."
               ]
             },
@@ -3657,15 +3665,15 @@
               "name": "Complications",
               "entries": [
                 "{@b No key.} A character may spend 1 minute studying the collar, then make a DC 18 Dexterity check with Thieves' Tools or Intelligence check with relevant tools. Failure leaves it locked; retry after another minute. No additional damage.",
-                "{@b Reseating the Core.} From within 5 ft, use a Utilize action to put the crystal back. No backlash on insertion. The sphere reforms immediately; creatures already outside it are not recaptured. The collar remains unlocked unless relocked with the key. Pick up a dropped Core with a normal object interaction.",
-                "{@b Core removed.} The crystal alone does not create the field; the apparatus needs it. Inspecting the collar reveals that it draws power from the crystal. Detect Magic reveals active magic; Identify reveals the Core’s function, not future coordinates. Ordinary blows do not operate the powered lock; adjudicate unusual magic before commitment. The Core is part of the Helm of Authority; Sheriff knows only the prison mechanism."
+                "{@b Reseating the Core.} From within 5 ft, use a Utilize action to put the crystal back. No backlash on insertion. The sphere and vault-door shield reform immediately; creatures already outside it are not recaptured. The collar remains unlocked unless relocked with the key. Pick up a dropped Core with a normal object interaction.",
+                "{@b Core removed.} The Core supplies power to the pedestal: while installed, it sustains the containment sphere and the phylactery-door shield. Removing it interrupts both. The crystal alone does not create either barrier. Detect Magic reveals active magic; Identify reveals the Core's function as the source of both barriers and that it is a component of the Helm of Authority. Its engraving is visible upon inspection, but Identify does not translate the symbols; use Nyx's manuscript and the adapted orrery in {@adventure the next component|AHLCampaign|53}. The Core does not project either barrier on its own. Ordinary blows do not operate the powered lock; adjudicate unusual magic before commitment. The Core is part of the Helm of Authority; Sheriff knows only the prison mechanism."
               ]
             },
             {
               "type": "entries",
               "name": "Next: the east wreck or the return track",
               "entries": [
-                "With the guardian defeated and the Core recovered, follow the crew's decision. If they agreed to Sheriff's favor or wish to investigate the east wreck, lead them along the cavern floor to {@adventure the hidden hatch|AHLCampaign|47}. Sheriff's directions identify the plate; the far wreck can also be searched independently.",
+                "With the guardian defeated and the Core recovered, follow the crew's decision. If they agreed to Sheriff's favor or wish to investigate the east wreck, lead them along the cavern floor to {@adventure the hidden hatch|AHLCampaign|47}. Sheriff's directions identify the plate; the far wreck can also be searched independently. If the crew already found the shielded door, they can return directly to it without another search roll.",
                 "If they choose not to investigate the wreck, take the western track directly to {@adventure the salvage bell|AHLCampaign|49}. If the guardian is still alive and free to move, resolve its escape or interception before declaring the Pit safe. A living guardian may remain securely contained if the Core is reseated; do not start a defeated guardian fight again."
               ]
             },
@@ -3707,13 +3715,29 @@
                     }
                   ]
                 },
-                "Lift the latch by hand. Reveal only the narrow eastward passage, not the whole vault until the characters enter. Voss hid his spirit jar here, relying on the restricted grounds, the bulette and the secret hatch for protection; no other creature guards it."
+                "Lift the latch by hand. Reveal only the narrow eastward passage, not the whole vault until characters gain access. Voss hid his spirit jar behind the warded chamber door; no other creature guards it."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "The shielded chamber door",
+              "entries": [
+                "At the end of the narrow passage, the crew reaches the door to the phylactery chamber. If the Core is still seated, a separate magical shield covers the doorway.",
+                {
+                  "type": "insetReadaloud",
+                  "entries": [
+                    "A sheet of blue-green light covers the door at the end of the passage. The surface flickers in the same colors as the sphere over the cavern floor. The light stretches from jamb to jamb, sealing the opening."
+                  ]
+                },
+                "The shield prevents ordinary entry through the door while the Aether Core is seated. The shield shimmers in time with the containment sphere. Detect Magic reveals magic on the doorway; Identify on the Core or its pedestal reveals that the same source powers both barriers. The crew can return to the pedestal and remove the Core to disable both barriers. They may try other approaches; adjudicate unusual magic on its actual effects without assuming the shield has the exact same one-way rules as the sphere.",
+                "{@b Once the Core is removed.} The shield vanishes, leaving the door accessible. If the crew saw the shield before, describe the now-dark doorway. If they reach the door for the first time after extraction, describe bare stone and a door instead of a still-active shield. Open the door and continue below."
               ]
             },
             {
               "type": "entries",
               "name": "Inside the vault",
               "entries": [
+                "Use this scene only when the crew has gained access through the chamber door. Do not show the interior while the functioning shield still blocks entry.",
                 {
                   "type": "image",
                   "href": {
@@ -3738,7 +3762,7 @@
               "type": "entries",
               "name": "Next: examine the spirit jar",
               "entries": [
-                "Once the chamber is discovered, continue with {@adventure the reliquary|AHLCampaign|48}. If the crew turns back, retrace the passage to the east wreck. Use the extraction scene if the guardian is already defeated and the crew still needs the Core; only return to guardian combat if it is alive and the crew chooses to engage."
+                "Once the chamber is accessible and the crew enters, continue with {@adventure the reliquary|AHLCampaign|48}. If the crew turns back, retrace the passage to the east wreck. If the shield is still active, the crew may return to the pedestal, approach the guardian or withdraw; removing the Core drops the shield. Use the extraction scene if the guardian is already defeated and the crew still needs the Core; only return to guardian combat if it is alive and the crew chooses to engage."
               ]
             },
             {
@@ -3798,7 +3822,7 @@
               "type": "entries",
               "name": "Next: return to the salvage bell",
               "entries": [
-                "When the crew has the Core and has either broken, taken or left the jar, retrace the narrow passage, climb out through the east hatch and cross the cavern toward the western opening. Follow the track out to {@adventure the salvage bell|AHLCampaign|49}. Do not narrate any magical signal, warning or change to Voss's body when the jar breaks.",
+                "When the crew has the Core and has either broken, taken or left the jar, retrace the narrow passage, walk out through the east hatch and cross the cavern toward the western opening. Follow the track out to {@adventure the salvage bell|AHLCampaign|49}. Do not narrate any magical signal, warning or change to Voss's body when the jar breaks.",
                 "If the Core is still seated, return to {@adventure the pedestal and extraction procedure|AHLCampaign|46} if the guardian is defeated or safely restrained. If it is alive and uncontained, use {@adventure the guardian encounter|AHLCampaign|40} only if the crew chooses to engage it. The crew may leave the Core seated and depart via the perimeter. If they take the intact jar, they may have it identified or destroyed by Sheriff when it is safe to do so; do not assume he is unharmed or alive when they return."
               ]
             },
@@ -4128,7 +4152,7 @@
               "type": "entries",
               "name": "The next component",
               "entries": [
-                "When the Aether Core is aboard, any crew member can decipher its inscription using Nyx's manuscript and plot the new coordinates on her adapted Wildspace Orrery, as they did with the Gyroscope on Bral. This requires no ability check. The coordinates lead to a gambling resort whose proprietor holds the Resonant Crown. This information is for the DM; the crew learns what is there on arrival.",
+                "When the Aether Core is aboard, any crew member can examine and decipher the engraved symbols using Nyx's manuscript and plot the new coordinates on her adapted Wildspace Orrery, as they did with the Gyroscope on Bral. This requires no ability check. The coordinates lead to a gambling resort whose proprietor holds the Resonant Crown. This information is for the DM; the crew learns what is there on arrival.",
                 {
                   "type": "entries",
                   "name": "Read aloud when they decode the inscription",
