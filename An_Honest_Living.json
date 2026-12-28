@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.10",
+        "version": "2.11",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798475515
+    "dateLastModified": 1798475604
   },
   "adventure": [
     {
@@ -3143,7 +3143,7 @@
                     "A full sphere, not a Wall of Force spell. Dispel Magic alone cannot end it; its burrows lie inside."
                   ]
                 },
-                "{@b At the pedestal.} A character examining the collar finds a keyhole and a glyph showing a crystal above a broken circle. The mechanism must be unlocked and the crystal lifted to collapse the field. A DC 12 Intelligence (Arcana) or suitable tool check reveals that stored force will lash whoever lifts the crystal."
+                "{@b Examining the pedestal.} At close range, fine channels of violet light pulse through the brass collar and converge around the crystal’s base. Tiny white sparks flicker along the seam. Beside the keyhole, an engraved crystal floats above a broken circle. The glyph indicates that lifting the crystal will shut down the field. A successful DC 12 Intelligence (Arcana) check or a suitable tool check reveals that the collar holds a charge of magical force. Breaking the connection by lifting the crystal releases that charge through the hands of whoever lifts it."
               ]
             },
             {
@@ -3491,7 +3491,7 @@
               "maxWidth": 540
             },
             "{@b DM cutaway:} The sphere extends below the cavern floor. This is a reference for the field’s three-dimensional shape, not a player map.",
-            "The violet crystal feeds light into the locked brass collar. The bulette cannot manipulate or force open the lock. An inspection reveals the glyphs and keyhole (5A); a successful DC 12 Intelligence (Arcana) or suitable tool check detects the stored force. The risk of discharge is not apparent without inspection.",
+            "The locked brass collar holds the violet crystal in place; the bulette cannot manipulate or force open its lock. Inspection reveals the charged channels and sparks described in {@adventure Examining the field|AHLCampaign|38}. A successful DC 12 Intelligence (Arcana) or suitable tool check identifies the charge and warns that lifting the crystal will discharge it into the creature handling it.",
             {
               "type": "entries",
               "name": "Extraction",
@@ -3522,7 +3522,7 @@
               "name": "Next: the east wreck or the return track",
               "entries": [
                 "The eastern wreck lies against the far cavern wall. From the pedestal, the crew can cross the cavern floor where the sphere stood directly to it. Sheriff’s directions lead to the inspection plate behind the wreck; characters who found the door earlier can return to it without another search. See {@adventure the hidden hatch|AHLCampaign|45}.",
-                "The western opening leads back along the salvage track to {@adventure the salvage bell|AHLCampaign|47}. A living guardian that escaped the collapsed sphere remains loose in the yard."
+                "The western opening leads along the salvage track to {@adventure the salvage bell|AHLCampaign|47}."
               ]
             },
             {
