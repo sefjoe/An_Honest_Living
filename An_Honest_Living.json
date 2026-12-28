@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.19",
+        "version": "2.20",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798484142
+    "dateLastModified": 1798484537
   },
   "adventure": [
     {
@@ -1189,11 +1189,11 @@
                   "type": "image",
                   "href": {
                     "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_Great_Market_Map.jpg"
+                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Bral_Great_Market_Illustrated.jpg"
                   },
-                  "width": 1215,
-                  "height": 1076,
-                  "title": "Great Market — keyed close-up",
+                  "width": 1470,
+                  "height": 1254,
+                  "title": "Great Market — illustrated keyed map",
                   "imageType": "mapPlayer",
                   "maxWidth": 700
                 },

@@ -1,6 +1,6 @@
 # An Honest Living
 
-**Current 5etools campaign: v2.19.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. The opening includes a spoiler-free player premise, DM campaign background and the chapter navigation hub. Chapter I (The Price of a Secret) restores the accepted expanded manuscript: Bral’s districts and market, staffed businesses and trade, detailed Nyx and Ku Murawa motivations, and the original standard/reinforced agency deployments. Through the Streets of Bral contains a single illustrated DM city map with a matching player-safe map link and a keyed Great Market close-up. The original city overview illustration belongs in the Bral background. Contains DM-only spoilers.
+**Current 5etools campaign: v2.20.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. The opening includes a spoiler-free player premise, DM campaign background and the chapter navigation hub. Chapter I (The Price of a Secret) restores the accepted expanded manuscript: Bral’s districts and market, staffed businesses and trade, detailed Nyx and Ku Murawa motivations, and the original standard/reinforced agency deployments. Through the Streets of Bral contains a single illustrated DM city map with a matching player-safe map link and a purpose-built illustrated Great Market detail map. The original city overview illustration belongs in the Bral background. Contains DM-only spoilers.
 
 Brew Manager import/update URL:
 
