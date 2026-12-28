@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.11",
+        "version": "2.12",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798475604
+    "dateLastModified": 1798475742
   },
   "adventure": [
     {
@@ -409,7 +409,6 @@
             "The hidden hatch",
             "The shielded chamber door",
             "Inside the vault — after the shield falls",
-            "The open chamber",
             "DM navigation — next scene / reference"
           ]
         },
@@ -3550,7 +3549,7 @@
               "type": "entries",
               "name": "The hidden hatch",
               "entries": [
-                "The east wreck (C35/R18) presses against the cavern wall outside the ring. Paths along the north and south perimeter reach it. Sheriff’s directions identify the concealed inspection plate behind the wreck without a roll. A DC 13 Intelligence (Investigation) or Wisdom (Perception) check locates it without directions; after five minutes of searching, the hinge marks reveal it even on a failed check.",
+                "The east wreck (C35/R18) rests against the cavern wall outside the sphere. Paths around either side of the sphere reach it. Sheriff’s directions identify the inspection plate behind the hull; searching behind the wreck reveals the latch and hinge marks after a few minutes.",
                 {
                   "type": "entries",
                   "name": "Read aloud when the hatch is found",
@@ -3570,7 +3569,7 @@
               "type": "entries",
               "name": "The shielded chamber door",
               "entries": [
-                "At the end of the narrow passage, the crew reaches the door to the phylactery chamber. If the Core is still seated, a separate magical shield covers the doorway.",
+                "A closed door stands at the far end of the narrow passage.",
                 {
                   "type": "entries",
                   "name": "While the Core is seated",
@@ -3578,20 +3577,25 @@
                     {
                       "type": "insetReadaloud",
                       "entries": [
-                        "A sheet of blue-green light covers the door at the end of the passage. The surface flickers in the same colors as the sphere over the cavern floor. The light stretches from jamb to jamb, sealing the opening."
+                        "Blue-green light stretches across the doorway from jamb to jamb, pulsing in the same rhythm as the sphere in the cavern."
                       ]
-                    }
+                    },
+                    "The ward blocks access. Detect Magic reveals its magical aura; Identify on the Core or pedestal identifies their shared power source. The passage returns to the east wreck and {@adventure the pedestal|AHLCampaign|44}."
                   ]
                 },
-                "While the Core is seated, the magical shield seals the doorway and prevents entry. It shimmers in time with the containment sphere. Detect Magic reveals its magic; Identify on the Core or pedestal reveals the shared power source. With the shield active, the passage ends at the closed door. The route back through the east hatch reaches {@adventure the pedestal|AHLCampaign|44} or {@adventure the guardian|AHLCampaign|40}.",
-                "{@b After Core extraction.} The shield has vanished. A bare stone doorway and closed door now stand at the end of the passage. Opening the door reveals the chamber below."
+                {
+                  "type": "entries",
+                  "name": "After Core extraction",
+                  "entries": [
+                    "The ward has vanished. The door opens by hand into the chamber below."
+                  ]
+                }
               ]
             },
             {
               "type": "entries",
               "name": "Inside the vault — after the shield falls",
               "entries": [
-                "The chamber can be seen only through its open, unshielded doorway.",
                 {
                   "type": "image",
                   "href": {
@@ -3609,14 +3613,7 @@
                     "Beyond the narrow passage lies a square chamber of dark red stone. Lamps burn in its four corners. On a low dais stands a brass reliquary. Within it a dark glass vessel throbs with a cold point of light. For an instant, a young man's face appears in the glass."
                   ]
                 },
-                "The vault occupies C39–47/R14–22, with the dais at C43/R18. The reliquary bears the same company seal seen on the payment slips and its clamps have visible release latches. Anyone familiar with liches recognizes the vessel as a phylactery; Sheriff can also identify it. See {@adventure area 7A-1|AHLCampaign|46}."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "The open chamber",
-              "entries": [
-                "The open chamber contains the {@adventure reliquary|AHLCampaign|46}. The narrow passage leads back to the east wreck and the cavern exit."
+                "The vault occupies C39–47/R14–22, with the dais at C43/R18. The reliquary bears the same company seal seen on the payment slips and its clamps have visible release latches. Anyone familiar with liches recognizes the vessel as a phylactery; Sheriff can also identify it. The {@adventure spirit jar and reliquary|AHLCampaign|46} can now be examined or removed."
               ]
             },
             {
