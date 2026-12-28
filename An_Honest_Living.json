@@ -9,13 +9,13 @@
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "2.7",
+        "version": "2.8",
         "dateReleased": "2026-12-12"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798474455
+    "dateLastModified": 1798474700
   },
   "adventure": [
     {
@@ -383,23 +383,20 @@
           "headers": [
             "Each turn",
             "Changes during the fight",
-            "Record the fight",
             "DM navigation — next scene / reference"
           ]
         },
         {
           "name": "II. 6D. The Ancient Pit Bulette",
           "headers": [
-            "Actions",
-            "Bonus action",
-            "Running the creature",
+            "Encounter-specific rulings",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "II. 6E. Recover the Aether Core — Session 2.5",
+          "name": "II. 6E. Recover the Aether Core",
           "headers": [
-            "Starting Session 2.5",
+            "After the guardian",
             "Extraction",
             "Complications",
             "Next: the east wreck or the return track",
@@ -471,7 +468,7 @@
             "The next component",
             "Advancement",
             "Closing image — the Dragonfly departs",
-            "Session record",
+            "Campaign continuity",
             "Credits and rules",
             "DM navigation — next scene / reference"
           ]
@@ -599,7 +596,7 @@
                     "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
                     "{@adventure Town map and settlement navigation|AHLCampaign|25}",
                     "{@adventure The Pit: combat dashboard|AHLCampaign|40}",
-                    "{@adventure Session 2.5: recover the Core, destroy the jar, return to the bell|AHLCampaign|44}",
+                    "{@adventure After the guardian: recover the Core, investigate the vault, return to the bell|AHLCampaign|44}",
                     "{@adventure Voss and Sheriff at the salvage bell|AHLCampaign|49}",
                     "{@adventure Departure and the next coordinates|AHLCampaign|51}"
                   ]
@@ -2025,7 +2022,7 @@
                   "items": [
                     "{@adventure Adventure overview|AHLCampaign|20}",
                     "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
-                    "{@adventure Session 2.5 continuation — release the Core|AHLCampaign|44}",
+                    "{@adventure After the guardian — release the Core|AHLCampaign|44}",
                     "{@adventure Voss confrontation|AHLCampaign|49}",
                     "{@adventure Campaign hub|AHLCampaign|0}",
                     "{@adventure Previous chapter: the ancient manuscript|AHLCampaign|18}"
@@ -2085,14 +2082,14 @@
                     "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Use {@creature Sheriff|AHLCampaign} for the lawman. Prepare two Medium minis/tokens for Voss and Sheriff, plus the salvage bell encounter map."
                   ]
                 },
-                "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. If the group stops after the guardian, resume at 6E after one short rest. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
+                "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. The guardian's defeat is a natural stopping point; use area 6E when play continues. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
               ]
             },
             {
               "type": "entries",
               "name": "Continuing after the Pit",
               "entries": [
-                "If using a second session to finish Salvation, apply the DM's one short rest after the guardian's defeat: retain actual HP, slots, conditions and resources, then resolve normal short-rest recovery and Hit Dice. Do this just once. The Core is still seated and the spirit jar's fate is unresolved. No automatic long rest or level increase before the finale.",
+                "The guardian's defeat is a natural place to pause the chapter. Once the area is safe, the crew can take a short rest before handling the pedestal; apply normal recovery and retain spent resources. If play resumes here in a later session, carry forward the Core, key, jar, guardian and character states from the previous scene. No automatic long rest or level increase before the finale.",
                 "{@b Default continuation:} {@adventure Recover the Core|AHLCampaign|44} → {@adventure Find the east hatch|AHLCampaign|45} → {@adventure Destroy the jar|AHLCampaign|46} → {@adventure Return to the salvage bell|AHLCampaign|47} → {@adventure The salvage yard encounter|AHLCampaign|48} → {@adventure Voss and Sheriff at the bell|AHLCampaign|49} → {@adventure Resolve Salvation|AHLCampaign|50} → {@adventure Aboard the Dragonfly|AHLCampaign|51}. This is a guide, not a required route. Follow the alternate outcome notes if the crew makes different choices."
               ]
             },
@@ -3224,7 +3221,7 @@
                   "items": [
                     "Lay out the player arena, keeping the hidden vault out of sight. Use {@adventure the illustrated DM map and coordinate key|AHLCampaign|41} for placement, cover, terrain and exact squares.",
                     "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
-                    "Choose starting HP before initiative: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter (untested). Target five to six rounds; simplified simulation averaged 5.57 rounds at 210 HP, not a full tactical validation.",
+                    "Choose the bulette's starting HP before initiative: 210 standard, 150 for a depleted or smaller crew, or 240 for a deliberately harder encounter.",
                     "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the containment sphere, behind its own Core-powered shield at the vault door. The shield drops when the Core is lifted."
                   ]
                 }
@@ -3266,11 +3263,7 @@
               "type": "entries",
               "name": "Critical decisions",
               "entries": [
-                "When the bulette reaches half starting HP, describe its damaged plates and bloodied sand. No rules change. If slain or restrained so it cannot escape after the field drops, proceed to extraction (6E). If the Core is removed prematurely, the field collapses and the living guardian can take its normal next move outside.",
-                "{@b Starting HP:} ______  {@b Current HP:} ______  {@b Rupture used:} [    ]",
-                "{@b Core:} seated / unlocked / extracted / reseated",
-                "{@b Guardian:} contained / secured / defeated / escaped",
-                "{@b Jar:} intact / carried / destroyed"
+                "When the bulette reaches half starting HP, describe its damaged plates and bloodied sand. No rules change. If slain or restrained so it cannot escape after the field drops, proceed to extraction (6E). If the Core is removed prematurely, the field collapses and the living guardian can take its normal next move outside."
               ]
             },
             {
@@ -3408,7 +3401,7 @@
               "name": "Each turn",
               "entries": [
                 "{@b 1. Move.} Use as much of its 40 ft movement as terrain permits. On its first turn it starts exposed above B2; move toward the Core or a reachable intruder. On later turns, if underground, ascend for 5 ft. Prioritize creatures approaching or handling the collar; do not remain rooted there.",
-                "{@b 2. Attack.} Bite twice, or use Deadly Leap against a cluster. Save Seismic Rupture for the wielder of the powerful laser rifle when grounded, on the same surface, within 15 ft. It slams its forelimbs down and a crack races toward the target. If that target is ineligible, keep Rupture in reserve. Do not invent a longer reach.",
+                "{@b 2. Attack.} Bite twice, or use Deadly Leap against a cluster. Reserve Seismic Rupture for a dangerous ranged attacker or a heavily armored defender, when that creature is grounded on the same surface within 15 ft. It slams its forelimbs down and a crack races toward the target. If that target is ineligible, keep Rupture in reserve. Do not invent a longer reach.",
                 "{@b 3. Reposition.} Split the remaining movement around attacks. Leap as a bonus action to cover ground (10 ft cost); descend for 5 ft when possible, moving back toward the Core. Describe surface tremors. It cannot attack from total cover underground; let characters Ready attacks for a visible, in-range emergence and take legal opportunity attacks when it leaves reach. No extra attacks or free movement."
               ]
             },
@@ -3419,48 +3412,6 @@
                 "{@b Bloodied.} At half starting HP, one armored plate hangs loose. No rules change.",
                 "{@b Outside.} Neither side can attack through the sphere. A disturbance can draw the beast to the boundary; the crew must enter to fight it or devise a way to restrain it from within.",
                 "{@b Premature extraction.} The field vanishes; if alive and unrestrained, the bulette can escape on its next turn (6E)."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Record the fight",
-              "entries": [
-                {
-                  "type": "table",
-                  "colLabels": [
-                    "Round",
-                    "HP left",
-                    "Position / conditions"
-                  ],
-                  "rows": [
-                    [
-                      "1",
-                      "______",
-                      "__________________"
-                    ],
-                    [
-                      "2",
-                      "______",
-                      "__________________"
-                    ],
-                    [
-                      "3",
-                      "______",
-                      "__________________"
-                    ],
-                    [
-                      "4",
-                      "______",
-                      "__________________"
-                    ],
-                    [
-                      "5+",
-                      "______",
-                      "__________________"
-                    ]
-                  ]
-                },
-                "{@b Rupture used:} [    ]  {@b Bloodied:} [    ]"
               ]
             },
             {
@@ -3485,60 +3436,19 @@
           "type": "section",
           "name": "II. 6D. The Ancient Pit Bulette",
           "entries": [
-            "{@b Large Monstrosity, Unaligned • Base CR 5 (1,800 XP)}",
-            "{@b AC} 17 • {@b HP} 210 (fixed; see 6) • {@b Initiative} +0",
-            "{@b Speed} 40 ft, Burrow 40 ft (combined movement budget)",
-            {
-              "type": "table",
-              "colLabels": [
-                "STR",
-                "DEX",
-                "CON",
-                "INT",
-                "WIS",
-                "CHA"
-              ],
-              "rows": [
-                [
-                  "19 (+4)",
-                  "11 (+0)",
-                  "21 (+5)",
-                  "2 (-4)",
-                  "10 (+0)",
-                  "5 (-3)"
-                ]
-              ]
-            },
-            "{@b Skills} Perception +6. {@b Senses} darkvision 60 ft, tremorsense 120 ft, passive Perception 16. {@b Languages} none. {@b PB} +3.",
-            {
-              "type": "entries",
-              "name": "Actions",
-              "entries": [
-                "{@b Multiattack.} The bulette makes two Bite attacks. Once per combat, it can replace one Bite with Seismic Rupture.",
-                "{@b Bite.} Melee attack: +7 to hit, reach 5 ft, one target. Hit: 17 (2d12+4) piercing damage. Resolve each attack and damage roll separately.",
-                "{@b Deadly Leap.} Spend 5 ft of movement to leap up to 15 ft into a space occupied by one or more Large or smaller creatures. Each affected creature makes a DC 15 Dexterity saving throw. Roll 3d12 bludgeoning damage once for the group. Failure: full damage and Prone. Success: half damage (round down) and pushed 5 ft away. Before leaping, check that a legal adjacent 2 × 2 footprint remains even if all targets fail. Settle there without overlap. A pushed creature stops at the nearest legal square inside the sphere if blocked; no extra damage. Deadly Leap is a separate Action, not part of Multiattack. Objects, including an Eldritch Cannon, are not eligible creatures.",
-                "{@b Seismic Rupture (once per combat; homebrew).} In place of one Bite, one grounded creature on the same solid surface within 15 ft and inside the sphere automatically takes 2d8 bludgeoning damage. No attack roll or saving throw. Flying creatures and creatures on a separate solid surface are unaffected. Shield cannot stop Rupture. The other Bite is made normally against an eligible target."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Bonus action",
-              "entries": [
-                "{@b Leap.} Spend 10 ft of movement to jump up to 30 ft. It does not deal damage; the bulette cannot jump beyond the powered sphere."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Running the creature",
-              "entries": [
-                "Burrowing and walking share the 40 ft budget. The field extends underground. Rebuke the Violent can react to a Bite damaging another creature; not Rupture or Deadly Leap. CR is the base rating; HP and Rupture are scenario adjustments. See 6C for tactics."
-              ]
-            },
             {
               "type": "statblock",
               "prop": "monster",
               "name": "Ancient Pit Bulette",
               "source": "AHLCampaign"
+            },
+            {
+              "type": "entries",
+              "name": "Encounter-specific rulings",
+              "entries": [
+                "The creature's movement, terrain interactions and tactics are in {@adventure Running the guardian|AHLCampaign|42}. If a character has Rebuke the Violent, it can react to a Bite damaging another creature, but not Seismic Rupture or Deadly Leap; neither is an attack roll.",
+                "Use the starting HP selected in {@adventure the combat dashboard|AHLCampaign|40}."
+              ]
             },
             {
               "type": "entries",
@@ -3559,13 +3469,13 @@
         },
         {
           "type": "section",
-          "name": "II. 6E. Recover the Aether Core — Session 2.5",
+          "name": "II. 6E. Recover the Aether Core",
           "entries": [
             {
               "type": "entries",
-              "name": "Starting Session 2.5",
+              "name": "After the guardian",
               "entries": [
-                "When resuming immediately after the guardian's defeat, give the crew the DM's one short rest before anyone operates the pedestal. Apply only normal short-rest benefits and carry actual resources forward. Do not grant another short rest merely because this page is opened again. If playing the adventure continuously, continue from the actual moment combat ended; there is no automatic extra rest.",
+                "Once the guardian is defeated or safely secured, the crew may rest if the area is safe, or proceed directly to the pedestal. If play was paused here, use the actual resources and conditions carried forward from the previous scene.",
                 "The guardian's state and the Core, jar and key locations remain as established in play. If the crew already inspected the phylactery door, remind them that a magical shield blocked the door. For the default continuation after defeating the bulette, the Core is still in its locked collar. Sheriff is expecting the crew to return to the bell. If the crew did not defeat the guardian, account for its actual containment or restraint before removing the Core."
               ]
             },
@@ -3611,8 +3521,8 @@
               "type": "entries",
               "name": "Next: the east wreck or the return track",
               "entries": [
-                "With the guardian defeated and the Core recovered, follow the crew's decision. If they agreed to Sheriff's favor or wish to investigate the east wreck, lead them along the cavern floor to {@adventure the hidden hatch|AHLCampaign|45}. Sheriff's directions identify the plate; the far wreck can also be searched independently. If the crew already found the shielded door, they can return directly to it without another search roll.",
-                "If they choose not to investigate the wreck, take the western track directly to {@adventure the salvage bell|AHLCampaign|47}. If the guardian is still alive and free to move, resolve its escape or interception before declaring the Pit safe. A living guardian may remain securely contained if the Core is reseated; do not start a defeated guardian fight again."
+                "The eastern wreck lies against the far cavern wall. From the pedestal, the crew can cross the cavern floor where the sphere stood directly to it. Sheriff’s directions lead to the inspection plate behind the wreck; characters who found the door earlier can return to it without another search. See {@adventure the hidden hatch|AHLCampaign|45}.",
+                "The western opening leads back along the salvage track to {@adventure the salvage bell|AHLCampaign|47}. If the guardian escaped when the sphere fell, account for its location before the crew leaves."
               ]
             },
             {
@@ -3953,33 +3863,33 @@
                 {
                   "type": "table",
                   "colLabels": [
-                    "Track",
+                    "Resource",
                     "Starting state at the salvage bell"
                   ],
                   "rows": [
                     [
                       "Current HP",
-                      "73 / 97 → ________"
+                      "73 of 97"
                     ],
                     [
                       "Legendary Resistance",
-                      "1 left [ ] (mark when used; does not refresh each round)"
+                      "1 remaining (does not refresh each round)"
                     ],
                     [
                       "Legendary action",
-                      "1 available [ ] (refresh at start of Voss's turn)"
+                      "1 available; refreshes at start of Voss's turn"
                     ],
                     [
                       "Level 1 slots",
-                      "4  [ ] [ ] [ ] [ ]"
+                      "4"
                     ],
                     [
                       "Level 2 slots",
-                      "3  [ ] [ ] [ ]"
+                      "3"
                     ],
                     [
                       "Level 3 slots",
-                      "1  [ ]"
+                      "1"
                     ],
                     [
                       "Level 4–7 slots",
@@ -3987,19 +3897,15 @@
                     ],
                     [
                       "Concentration",
-                      "None at start. Spell: __________"
+                      "None at start"
                     ],
                     [
                       "Reconstitution",
-                      "Fire/Radiant since last turn: [ ]"
-                    ],
-                    [
-                      "Jar",
-                      "Intact / destroyed / unknown"
+                      "10 HP at turn start unless suppressed by fire or radiant"
                     ],
                     [
                       "Sheriff",
-                      "5/85 HP → ________ • initiative 10"
+                      "5 of 85 HP; initiative 10"
                     ]
                   ]
                 },
@@ -4359,21 +4265,9 @@
             },
             {
               "type": "entries",
-              "name": "Session record",
+              "name": "Campaign continuity",
               "entries": [
-                {
-                  "type": "list",
-                  "items": [
-                    "Core holder / status: ___________________",
-                    "Guardian: contained / secured / defeated / escaped",
-                    "Jar: intact / carried / destroyed",
-                    "Salvation: company rule / free / evacuation",
-                    "Level advancement: ___________________",
-                    "Next lead: ___________________",
-                    "Voss: alive / defeated, jar intact / permanently dead / escaped",
-                    "Sheriff: surviving / wounded / unconscious / dead"
-                  ]
-                }
+                "Record the actual outcome in your session notes: Core holder, guardian and jar status, Voss's fate, Sheriff's condition, Salvation's situation, level advancement and the next lead. Carry these decisions into the next chapter."
               ]
             },
             {
@@ -5558,9 +5452,15 @@
       "cr": "5",
       "trait": [
         {
-          "name": "Salvation encounter adjustment",
+          "name": "Containment Sphere",
           "entries": [
-            "Use fixed 210 HP by default, or 150/240 before initiative based on the party (240 untested). CR 5 is the official base rating; custom HP has not been assigned a recalculated CR. The creature cannot cross the powered spherical boundary."
+            "The bulette cannot cross the powered sphere, including by burrowing beneath it or leaping above it."
+          ]
+        },
+        {
+          "name": "Movement",
+          "entries": [
+            "Walking and burrowing draw from the same 40-foot movement allowance for the bulette's turn."
           ]
         }
       ],
@@ -5574,19 +5474,19 @@
         {
           "name": "Bite",
           "entries": [
-            "{@atk mw} {@hit 7} to hit, reach 5 feet, one target. {@h}17 ({@damage 2d12 + 4}) piercing damage."
+            "{@atk mw} {@hit 7} to hit, reach 5 feet, one target. {@h}17 ({@damage 2d12 + 4}) piercing damage. Roll each Bite's attack and damage separately."
           ]
         },
         {
           "name": "Seismic Rupture (1/Combat)",
           "entries": [
-            "Replace one Bite in Multiattack. One grounded creature within 15 feet on the same solid surface and inside the containment sphere automatically takes {@damage 2d8} bludgeoning damage. No attack roll or saving throw. Flying creatures are unaffected. The other Bite is made normally."
+            "Replace one Bite in Multiattack. One grounded creature within 15 feet on the same solid surface and inside the containment sphere automatically takes {@damage 2d8} bludgeoning damage. No attack roll or saving throw. Flying creatures and creatures on a separate solid surface are unaffected. {@spell Shield|XPHB} cannot prevent this damage. The other Bite is made normally against an eligible target."
           ]
         },
         {
           "name": "Deadly Leap",
           "entries": [
-            "Spend 5 feet of movement to jump up to 15 feet into a space holding one or more Large or smaller creatures. Each makes a {@dc 15} Dexterity save. Roll {@damage 3d12} bludgeoning damage once for all affected creatures. Failure: full damage and {@condition prone}. Success: half damage (round down) and pushed 5 feet away. Check for a legal adjacent 2 × 2 footprint even if all targets fail; settle there without overlap. If the push is blocked, stop at the nearest legal square inside the sphere; no extra damage."
+            "Spend 5 feet of movement to jump up to 15 feet into a space holding one or more Large or smaller creatures. Each makes a {@dc 15} Dexterity save. Roll {@damage 3d12} bludgeoning damage once for all affected creatures. Failure: full damage and {@condition prone}. Success: half damage (round down) and pushed 5 feet away. Check for a legal adjacent 2 × 2 footprint even if all targets fail; settle there without overlap. If the push is blocked, stop at the nearest legal square inside the sphere; no extra damage. This is a separate action, not part of Multiattack. Objects, including an Eldritch Cannon, are not eligible targets."
           ]
         }
       ],
@@ -5594,7 +5494,7 @@
         {
           "name": "Leap",
           "entries": [
-            "Spend 10 feet of movement to jump up to 30 feet."
+            "Spend 10 feet of movement to jump up to 30 feet. The leap deals no damage and cannot cross the powered sphere."
           ]
         }
       ],
