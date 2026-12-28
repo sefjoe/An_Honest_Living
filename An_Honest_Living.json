@@ -3,169 +3,199 @@
   "_meta": {
     "sources": [
       {
-        "json": "AHLS01",
+        "json": "AHLCampaign",
         "abbreviation": "AHL",
-        "full": "An Honest Living: The Price of a Secret",
+        "full": "An Honest Living",
         "authors": [
           "Offscreen Worlds"
         ],
-        "version": "1.6",
+        "version": "2.0",
         "dateReleased": "2026-12-12"
-      },
-      {
-        "json": "AHLS02",
-        "abbreviation": "AHL2",
-        "full": "An Honest Living: Salvation",
-        "authors": [
-          "Offscreen Worlds"
-        ],
-        "version": "0.19",
-        "dateReleased": "2026-12-26"
       }
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798437552
+    "dateLastModified": 1798438153
   },
   "adventure": [
     {
-      "name": "An Honest Living: The Price of a Secret",
-      "id": "AHLS01",
-      "source": "AHLS01",
+      "name": "An Honest Living",
+      "id": "AHLCampaign",
+      "source": "AHLCampaign",
       "group": "other",
       "published": "2026-12-12",
       "level": {
         "start": 3,
-        "end": 4
+        "end": 5
       },
+      "storyline": "An Honest Living",
       "contents": [
         {
-          "name": "Adventure Background"
+          "name": "An Honest Living — Campaign Hub",
+          "headers": [
+            "Chapter I — The Price of a Secret",
+            "Chapter II — Salvation",
+            "Universal DM appendices"
+          ]
         },
         {
-          "name": "Adventure Overview"
+          "name": "I. The Price of a Secret — Background",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
         },
         {
-          "name": "Preparing to Play",
+          "name": "I. Adventure overview",
+          "headers": [
+            "Running the chapter",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I. Preparing to play",
           "headers": [
             "Private DM miniature pull",
-            "Crew character creation"
+            "Crew character creation",
+            "Keep within reach",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "1. A Familiar Berth",
+          "name": "I.1. A Familiar Berth",
           "headers": [
             "Life aboard the Dragonfly",
-            "The Gyroscope"
+            "The Gyroscope",
+            "When Dax arrives",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "2. Death at the Docks",
+          "name": "I.2. Death at the Docks",
           "headers": [
             "Dax Sarr",
             "Detention Guard",
             "Running the scene",
-            "Recovered Vibrofoil"
+            "Recovered Vibrofoil",
+            "Immediate choices",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "3. Clear the Berth",
+          "name": "I.3. Clear the Berth — escape dashboard",
+          "headers": [
+            "Escape at a glance",
+            "Round tracker",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.3A. Nyx’s message and the concealed berth",
           "headers": [
             "A Message from Nyx",
             "The Concealed Berth",
-            "Through the Streets of Bral"
+            "Arriving at the concealed berth",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "4. Drummer's Agency",
+          "name": "I.3B. Through the Streets of Bral",
+          "headers": [
+            "Through the Streets of Bral",
+            "Finding Drummer’s Agency",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.4. Drummer’s Agency",
           "headers": [
             "Nyx's Offer",
-            "About the Agency"
+            "About the Agency",
+            "Before the assassins arrive",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "5. The Assassination Attempt",
+          "name": "I.5. Drummer’s Agency — combat dashboard",
+          "headers": [
+            "Objective and setup",
+            "Combat tracker — five PCs",
+            "At the table",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.5A. Drummer’s Agency — player map",
+          "headers": [
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.5B. Drummer’s Agency — DM map and locations",
           "headers": [
             "Map 1. Drummer’s Agency",
-            "Initial deployment",
-            "N1. Reception.",
-            "N2. Rehearsal Hall.",
-            "N3. Private Office.",
-            "N4. Wardrobe and Prop Store.",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.5C. Running the assassination attempt",
+          "headers": [
             "Running the encounter",
+            "During initiative",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.5D. Tactics and developments",
+          "headers": [
             "Tactics",
             "Developments",
-            "Treasure",
-            "Combat tracker — five PCs",
-            "Creatures and recovered weapons",
-            "Kenji Sato",
-            "Spy",
-            "Scout",
-            "Nyx Drummer"
+            "Continue when the encounter resolves",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6. A Private Reckoning",
+          "name": "I.5E. Creatures and recovered weapons",
+          "headers": [
+            "Creatures and recovered weapons",
+            "Treasure",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.6. A Private Reckoning — Naomi’s arrival",
+          "headers": [
+            "Decide whether to accept her invitation",
+            "DM navigation — next scene / reference"
+          ]
+        },
+        {
+          "name": "I.6A. The Ku Murawa estate and negotiation",
           "headers": [
             "The Ku Murawa Estate",
-            "Negotiating Peace"
+            "Negotiating Peace",
+            "After the discussion",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "7. The Ancient Manuscript",
+          "name": "I.7. The Ancient Manuscript",
           "headers": [
             "Plotting the Course",
             "The Next Destination",
-            "Conclusion"
+            "Conclusion",
+            "Chapter handoff",
+            "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "Player map"
-        },
-        {
-          "name": "Appendix: Liv's Drink Table",
-          "headers": [
-            "Roll the table",
-            "Reference"
-          ]
-        },
-        {
-          "name": "Appendix: The Tavern Brawl",
-          "headers": [
-            "When to use",
-            "Opening",
-            "Before the first punch",
-            "Encounter at a glance",
-            "Tactics and escalation",
-            "Interactive terrain",
-            "Opponents and quick rules",
-            "Ending the scene",
-            "Optional tie-in: Liv's Drink Table"
-          ]
-        }
-      ],
-      "storyline": "An Honest Living"
-    },
-    {
-      "name": "An Honest Living: Salvation",
-      "id": "AHLS02",
-      "source": "AHLS02",
-      "group": "other",
-      "published": "2026-12-26",
-      "level": {
-        "start": 4,
-        "end": 5
-      },
-      "contents": [
-        {
-          "name": "An Honest Living",
+          "name": "II. Salvation — Chapter overview",
           "headers": [
             "Chapter II: Salvation",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "Adventure overview",
+          "name": "II. Adventure overview",
           "headers": [
             "Background",
             "The secret of Salvation",
@@ -176,13 +206,13 @@
           ]
         },
         {
-          "name": "1. Aboard the Dragonfly",
+          "name": "II. 1. Aboard the Dragonfly",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "1.1. The captain's quarters",
+          "name": "II. 1.1. The captain's quarters",
           "headers": [
             "Read aloud when someone enters",
             "Approaching the moon",
@@ -190,7 +220,7 @@
           ]
         },
         {
-          "name": "1A. Chris Logan's belongings",
+          "name": "II. 1A. Chris Logan's belongings",
           "headers": [
             "Personal property",
             "Papers belonging to the Dragonfly",
@@ -199,7 +229,7 @@
           ]
         },
         {
-          "name": "2. Welcome to Salvation",
+          "name": "II. 2. Welcome to Salvation",
           "headers": [
             "Read aloud on approach",
             "The dock children",
@@ -209,19 +239,19 @@
           ]
         },
         {
-          "name": "Town map: Salvation",
+          "name": "II. Town map: Salvation",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "Market district map",
+          "name": "II. Market district map",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "2A. The salvage market",
+          "name": "II. 2A. The salvage market",
           "headers": [
             "A day's work",
             "Speaking with the workers",
@@ -230,7 +260,7 @@
           ]
         },
         {
-          "name": "2B. Exploring Salvation",
+          "name": "II. 2B. Exploring Salvation",
           "headers": [
             "Places to visit",
             "News and local reactions",
@@ -238,7 +268,7 @@
           ]
         },
         {
-          "name": "2C. Gray Beyond Tavern",
+          "name": "II. 2C. Gray Beyond Tavern",
           "headers": [
             "Read aloud on entering",
             "At a nearby table",
@@ -247,14 +277,14 @@
           ]
         },
         {
-          "name": "3. Jenny's Scrap",
+          "name": "II. 3. Jenny's Scrap",
           "headers": [
             "Read aloud on approach",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "3A. Inside Jenny's shop",
+          "name": "II. 3A. Inside Jenny's shop",
           "headers": [
             "Read aloud when the crew enters",
             "Read aloud when the Core is identified",
@@ -264,14 +294,14 @@
           ]
         },
         {
-          "name": "3B. Edran Voss",
+          "name": "II. 3B. Edran Voss",
           "headers": [
             "An invitation",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "3C. The company's offer",
+          "name": "II. 3C. The company's offer",
           "headers": [
             "What Voss wants",
             "Voss's answers",
@@ -280,14 +310,14 @@
           ]
         },
         {
-          "name": "4. Sheriff",
+          "name": "II. 4. Sheriff",
           "headers": [
             "Read aloud on entering",
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "4A. A private conversation",
+          "name": "II. 4A. A private conversation",
           "headers": [
             "The key",
             "A favor",
@@ -295,7 +325,7 @@
           ]
         },
         {
-          "name": "4B. The resistance's plan",
+          "name": "II. 4B. The resistance's plan",
           "headers": [
             "Why Voss won't stay dead",
             "The resistance's plan",
@@ -304,7 +334,7 @@
           ]
         },
         {
-          "name": "5. The shipwreck graveyard",
+          "name": "II. 5. The shipwreck graveyard",
           "headers": [
             "The checkpoint",
             "Among the wrecks",
@@ -313,7 +343,7 @@
           ]
         },
         {
-          "name": "5A. The Pit threshold",
+          "name": "II. 5A. The Pit threshold",
           "headers": [
             "Examining the field",
             "Choosing an approach",
@@ -321,13 +351,13 @@
           ]
         },
         {
-          "name": "6A-1. Pit player arena (player map)",
+          "name": "II. 6A-1. Pit player arena (player map)",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6. The Pit: combat dashboard",
+          "name": "II. 6. The Pit: combat dashboard",
           "headers": [
             "Objective and setup",
             "At the table",
@@ -336,19 +366,19 @@
           ]
         },
         {
-          "name": "6A. Pit illustrated DM mat (DM only)",
+          "name": "II. 6A. Pit illustrated DM mat (DM only)",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6A-2. Pit coordinate key (DM only)",
+          "name": "II. 6A-2. Pit coordinate key (DM only)",
           "headers": [
             "DM navigation — next scene / reference"
           ]
         },
         {
-          "name": "6B. Locations in the Pit",
+          "name": "II. 6B. Locations in the Pit",
           "headers": [
             "Interacting with the terrain",
             "Using the map",
@@ -356,7 +386,7 @@
           ]
         },
         {
-          "name": "6C. Running the guardian",
+          "name": "II. 6C. Running the guardian",
           "headers": [
             "Each turn",
             "Changes during the fight",
@@ -365,7 +395,7 @@
           ]
         },
         {
-          "name": "6D. The Ancient Pit Bulette",
+          "name": "II. 6D. The Ancient Pit Bulette",
           "headers": [
             "Actions",
             "Bonus action",
@@ -374,7 +404,7 @@
           ]
         },
         {
-          "name": "6E. Releasing the Core",
+          "name": "II. 6E. Releasing the Core",
           "headers": [
             "Extraction",
             "Complications",
@@ -383,7 +413,7 @@
           ]
         },
         {
-          "name": "7A. The spirit jar",
+          "name": "II. 7A. The spirit jar",
           "headers": [
             "The hidden hatch",
             "Inside the vault",
@@ -391,7 +421,7 @@
           ]
         },
         {
-          "name": "7A-1. The reliquary",
+          "name": "II. 7A-1. The reliquary",
           "headers": [
             "Read aloud on examining the dais",
             "Taking or destroying the jar",
@@ -400,7 +430,7 @@
           ]
         },
         {
-          "name": "7B. Return from the Pit",
+          "name": "II. 7B. Return from the Pit",
           "headers": [
             "What happened while the crew was away",
             "Resolve alternate outcomes",
@@ -408,7 +438,7 @@
           ]
         },
         {
-          "name": "7C. Trouble in the square",
+          "name": "II. 7C. Trouble in the square",
           "headers": [
             "Read aloud when the crew follows the worker",
             "The people of Salvation",
@@ -416,7 +446,7 @@
           ]
         },
         {
-          "name": "7C-1. The Astral Lich confrontation",
+          "name": "II. 7C-1. The Astral Lich confrontation",
           "headers": [
             "Read aloud on reaching the bay",
             "Encounter setup",
@@ -428,7 +458,7 @@
           ]
         },
         {
-          "name": "7D. A free Salvation",
+          "name": "II. 7D. A free Salvation",
           "headers": [
             "What changes",
             "Leaving town",
@@ -436,7 +466,7 @@
           ]
         },
         {
-          "name": "8. The next destination",
+          "name": "II. 8. The next destination",
           "headers": [
             "The next component",
             "Advancement",
@@ -449,7 +479,8 @@
           "name": "Appendix: Liv's Drink Table",
           "headers": [
             "Roll the table",
-            "Reference"
+            "Reference",
+            "DM navigation — next scene / reference"
           ]
         },
         {
@@ -463,21 +494,78 @@
             "Interactive terrain",
             "Opponents and quick rules",
             "Ending the scene",
-            "Optional tie-in: Liv's Drink Table"
+            "Optional tie-in: Liv's Drink Table",
+            "DM navigation — next scene / reference"
           ]
         }
-      ],
-      "storyline": "An Honest Living"
+      ]
     }
   ],
   "adventureData": [
     {
-      "id": "AHLS01",
-      "source": "AHLS01",
+      "id": "AHLCampaign",
+      "source": "AHLCampaign",
       "data": [
         {
           "type": "section",
-          "name": "Adventure Background",
+          "name": "An Honest Living — Campaign Hub",
+          "entries": [
+            "{@b AN HONEST LIVING • DM CAMPAIGN EDITION • SPELLJAMMER • LEVELS 3–5}",
+            "A single campaign following the Dragonfly’s crew from Bral to Salvation and the search for the Helm of Authority. Choose a chapter or resume at the current location.",
+            {
+              "type": "entries",
+              "name": "Chapter I — The Price of a Secret",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Background|AHLCampaign|1}",
+                    "{@adventure Overview and route|AHLCampaign|2}",
+                    "{@adventure Prepare to play|AHLCampaign|3}",
+                    "{@adventure Start aboard the Dragonfly|AHLCampaign|4}",
+                    "{@adventure Dockside escape|AHLCampaign|6}",
+                    "{@adventure Drummer’s Agency combat dashboard|AHLCampaign|10}",
+                    "{@adventure The ancient manuscript / departure|AHLCampaign|18}"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Chapter II — Salvation",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Salvation overview|AHLCampaign|19}",
+                    "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
+                    "{@adventure Town map and settlement navigation|AHLCampaign|25}",
+                    "{@adventure The Pit: combat dashboard|AHLCampaign|40}",
+                    "{@adventure Session 2.5: resume at Core extraction after the short rest|AHLCampaign|46}",
+                    "{@adventure The Astral Lich confrontation|AHLCampaign|51}",
+                    "{@adventure Departure and the next coordinates|AHLCampaign|53}"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Universal DM appendices",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Liv’s Drink Table|AHLCampaign|54}",
+                    "{@adventure The Tavern Brawl|AHLCampaign|55}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I. The Price of a Secret — Background",
           "entries": [
             "The Dragonfly is an independent spelljamming freighter captained by Chris Logan. Its crew has brought the Astral Gyroscope, a mysterious object recovered from a remote asteroid, to the Rock of Bral for delivery to Captain Dax Sarr, who hired them for the job.",
             {
@@ -492,20 +580,69 @@
               "maxWidth": 540
             },
             "The Gyroscope is part of the Helm of Authority, an ancient Astral Elf invention based on mind flayer technology. When assembled, the Helm can command spelljamming vessels within two miles. The Elven Navy dismantled it when the Beholder Sovereignty learned of its existence.",
-            "Captain Dax Sarr, an Astral Elf pirate and Logan's former mentor, seeks to restore the Helm. His crew murdered a high-ranking Imperial elven scientist studying the Gyroscope and framed the Dragonfly. Sarr kills Logan as part of the frame-up. Chris recognizes the object from Sarr's stories but knows nothing of the crime."
+            "Captain Dax Sarr, an Astral Elf pirate and Logan's former mentor, seeks to restore the Helm. His crew murdered a high-ranking Imperial elven scientist studying the Gyroscope and framed the Dragonfly. Sarr kills Logan as part of the frame-up. Chris recognizes the object from Sarr's stories but knows nothing of the crime.",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Chapter I overview|AHLCampaign|2}",
+                    "{@adventure Preparing to play|AHLCampaign|3}",
+                    "{@adventure Start at the public berth|AHLCampaign|4}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
           "type": "section",
-          "name": "Adventure Overview",
+          "name": "I. Adventure overview",
           "entries": [
+            "{@b Five 3rd-level characters • advance to level 4 after the manuscript • 2024 rules}",
             "Sarr murders Chris at the docks. When the Elven Navy arrives to arrest the crew, they escape aboard their ship. An old friend of Chris, the information broker Nyx Drummer, offers them a manuscript that explains how to decipher the Helm components' inscriptions in exchange for protection from one of Bral’s four Underbarons, powerful leaders of its criminal underworld.",
-            "The characters confront the Underbaron's assassins and help settle the dispute behind the attack. Their reward is the means to locate the next component, the Aether Core. Recovering the Helm before Sarr does gives them both a way to thwart him and something of immense value to offer the Navy in exchange for their freedom."
+            "The characters confront the Underbaron's assassins and help settle the dispute behind the attack. Their reward is the means to locate the next component, the Aether Core. Recovering the Helm before Sarr does gives them both a way to thwart him and something of immense value to offer the Navy in exchange for their freedom.",
+            {
+              "type": "entries",
+              "name": "Running the chapter",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b 1. Aboard and betrayal.} {@adventure Meet Chris and Dax|AHLCampaign|4}; when Dax betrays him, {@adventure run the dockside response|AHLCampaign|5}.",
+                    "{@b 2. Escape.} {@adventure Clear the berth|AHLCampaign|6}, receive {@adventure Nyx’s message|AHLCampaign|7}, and follow {@adventure the route through Bral|AHLCampaign|8}.",
+                    "{@b 3. Investigate.} {@adventure Meet Nyx|AHLCampaign|9}; she explains her bargain and the threat.",
+                    "{@b 4. Defend the agency.} {@adventure Combat dashboard|AHLCampaign|10} and {@adventure DM map|AHLCampaign|12}; resolve the attack or evacuation.",
+                    "{@b 5. Resolve the dispute.} {@adventure Naomi arrives|AHLCampaign|16}; {@adventure negotiate with Ozamata|AHLCampaign|17} or arrange safety through Naomi.",
+                    "{@b 6. Plot the course.} {@adventure The manuscript and orrery|AHLCampaign|18} lead into {@adventure Chapter II: Salvation|AHLCampaign|19}."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Preparation|AHLCampaign|3}",
+                    "{@adventure Begin Chapter I|AHLCampaign|4}",
+                    "{@adventure Jump to combat|AHLCampaign|10}",
+                    "{@adventure Chapter II overview|AHLCampaign|19}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
           "type": "section",
-          "name": "Preparing to Play",
+          "name": "I. Preparing to play",
           "entries": [
             {
               "type": "list",
@@ -613,12 +750,43 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Keep within reach",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Agency combat dashboard|AHLCampaign|10}",
+                    "{@adventure Player map (safe to show)|AHLCampaign|11}",
+                    "{@adventure DM map and coordinates|AHLCampaign|12}",
+                    "{@adventure Enemy and Nyx stat blocks|AHLCampaign|15}",
+                    "{@adventure Dockside escape actions|AHLCampaign|6}"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Start aboard the Dragonfly|AHLCampaign|4}",
+                    "{@adventure Agency combat dashboard|AHLCampaign|10}",
+                    "{@adventure Chapter I overview|AHLCampaign|2}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "1. A Familiar Berth",
+          "name": "I.1. A Familiar Berth",
           "entries": [
             "The crew awaits Dax Sarr at Bral’s public docks. The ship’s helm is disconnected for routine maintenance. Chris Logan is a weathered Hadozee with a simian face, brown fur, gray chin and gliding membranes along his sides. He wears worn studded leather and a faded red scarf. Easygoing and loyal, Chris would rather lose a contract than leave someone stranded.",
             {
@@ -671,12 +839,34 @@
                 },
                 "Dax calls to Chris from the quay. He leaves the Gyroscope aboard and goes down the gangplank."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "When Dax arrives",
+              "entries": [
+                "Chris takes the gangplank down to the quay. Ask where the characters are when they hear Dax; their positions matter in the next scene. Continue directly to {@adventure Death at the Docks|AHLCampaign|5}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Dax calls from the quay|AHLCampaign|5}",
+                    "{@adventure Ship escape procedure|AHLCampaign|6}",
+                    "{@adventure Chapter I overview|AHLCampaign|2}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "2. Death at the Docks",
+          "name": "I.2. Death at the Docks",
           "entries": [
             {
               "type": "insetReadaloud",
@@ -707,7 +897,7 @@
                 "A dock official in work clothes steps into her path. “Not on my quay without the prince's authority.”"
               ]
             },
-            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears. They know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. Begin normal play after the interruption. The cargo lane turns out of sight 25 feet from Sarr. Use the {@creature Detention Guard|AHLS01} stat block for the sailors. Keene directs them; if she joins combat, use the same statistics for her. Dax’s statistics also follow. Sarr seeks escape rather than a fight.",
+            "Lieutenant Mara Keene, a brisk Astral Elf with cropped dark hair and a blue naval coat, wants the crew alive. Her four sailors carry spears. They know nothing of the Helm. While Keene argues with the dock official, Sarr withdraws into the cargo lane, using Starlight Step if pursued. Begin normal play after the interruption. The cargo lane turns out of sight 25 feet from Sarr. Use the {@creature Detention Guard|AHLCampaign} stat block for the sailors. Keene directs them; if she joins combat, use the same statistics for her. Dax’s statistics also follow. Sarr seeks escape rather than a fight.",
             {
               "type": "entries",
               "name": "Dax Sarr",
@@ -716,7 +906,7 @@
                   "type": "statblock",
                   "prop": "monster",
                   "name": "Dax Sarr",
-                  "source": "AHLS01"
+                  "source": "AHLCampaign"
                 }
               ]
             },
@@ -728,7 +918,7 @@
                   "type": "statblock",
                   "prop": "monster",
                   "name": "Detention Guard",
-                  "source": "AHLS01"
+                  "source": "AHLCampaign"
                 }
               ]
             },
@@ -744,15 +934,52 @@
               "name": "Recovered Vibrofoil",
               "entries": [
                 "A recovered Vibrofoil is a martial melee weapon dealing 1d8 Piercing damage, with Finesse and Vex. It weighs 2 lb. Dax’s attack includes his own mastery; Executioner’s Strike is his feature, not a weapon property.",
-                "{@item Vibrofoil|AHLS01}"
+                "{@item Vibrofoil|AHLCampaign}"
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Immediate choices",
+              "entries": [
+                "Once the officer interrupts, ask each character what they do. A character can pursue Dax, attempt to recover Chris, repair the helm, release a line or block the gangplank. Do not assume their choices; use the listed positions and time pressure in {@adventure Clear the Berth|AHLCampaign|6}. If they confront Dax or the sailors, the stat blocks above are the reference."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Run the escape and time pressure|AHLCampaign|6}",
+                    "{@adventure If the crew wants to see Chris’s earlier scene|AHLCampaign|4}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
               ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "3. Clear the Berth",
+          "name": "I.3. Clear the Berth — escape dashboard",
           "entries": [
+            {
+              "type": "entries",
+              "name": "Escape at a glance",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@b Objective:} reconnect the helm, release both mooring lines, then depart.",
+                    "{@b Engineer:} reconnect helm, one action, DC 12 Intelligence check with Tinker’s Tools. Failure still connects it, but the first sailor moves forward sooner.",
+                    "{@b Any crew:} release each line with one action while within reach; two lines total, 30 feet apart.",
+                    "{@b Helm operator:} once conditions are met, depart as an action.",
+                    "{@b Others:} recover Chris if feasible, hold off sailors or assist. His body is at the foot of the plank."
+                  ]
+                }
+              ]
+            },
             "{@b Aboard the Dragonfly.} The gangplank is 20 feet long. Its upper end opens onto the cargo deck beside crates (Half Cover). The helm is 15 feet from the upper end; two mooring lines can be released from the deck, one at the bow and one at the stern, 30 feet apart. Chris lies at the foot of the plank. Keene and four sailors start 30 feet from its lower end.",
             {
               "type": "image",
@@ -767,6 +994,54 @@
             },
             "{@b Escape procedure.} When the dock official intervenes, ask where each character is and what they do. Resolve in 6-second rounds, rolling Initiative if fighting begins. Reconnecting the helm takes one action and a {@dc 12} Intelligence check using Tinker's Tools (a spare set is at the helm). On a failure the repair still succeeds, but Keene orders the first sailor forward immediately (see Time pressure). Releasing each mooring line takes one action within reach; any character can do it. Once the helm is connected and both lines released, the attuned operator at the helm can depart as an action. Other characters can hold the plank, help, or improvise.",
             "{@b Time pressure.} Keene finishes arguing at the end of round 1. Before combat begins, the first sailor boards at the end of round 2 (or at the end of a round in which the repair fails, if earlier). One more of the four sailors boards at the end of each subsequent round while the ship remains. In combat, sailors act on their Initiative instead, using Dash if needed; do not duplicate their movement or add sailors. They seek arrest, not execution. Chris weighs 140 pounds including his gear. A creature adjacent to him can pick him up as an action if it can carry that weight. Use normal carrying and movement rules. Resolve any sailors still aboard after departure normally.",
+            {
+              "type": "entries",
+              "name": "Round tracker",
+              "entries": [
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Round",
+                    "Default pressure before combat"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Keene finishes arguing at end of round."
+                    ],
+                    [
+                      "2",
+                      "First sailor boards at end of round, or earlier if repair fails."
+                    ],
+                    [
+                      "3+",
+                      "One additional sailor boards per round until all four are aboard or the ship departs."
+                    ]
+                  ]
+                },
+                "Once initiative begins, the sailors act on their own turns instead. Do not also move them at round end. Use {@adventure Dax and the sailors’ stat blocks|AHLCampaign|5}."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure The moment the Dragonfly clears the berth|AHLCampaign|7}",
+                    "{@adventure Dax and Detention Guard reference|AHLCampaign|5}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.3A. Nyx’s message and the concealed berth",
+          "entries": [
             {
               "type": "entries",
               "name": "A Message from Nyx",
@@ -796,6 +1071,34 @@
             },
             {
               "type": "entries",
+              "name": "Arriving at the concealed berth",
+              "entries": [
+                "Once the crew docks and secures the ship, the stair passage leads to the Middle City. The message and the chart are sufficient directions, not a required navigation roll. Continue to {@adventure the streets of Bral|AHLCampaign|8} once they leave the berth."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Walk through Bral|AHLCampaign|8}",
+                    "{@adventure If still escaping the public berth|AHLCampaign|6}",
+                    "{@adventure Chapter I overview|AHLCampaign|2}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.3B. Through the Streets of Bral",
+          "entries": [
+            {
+              "type": "entries",
               "name": "Through the Streets of Bral",
               "entries": [
                 {
@@ -817,12 +1120,35 @@
                 },
                 "Bral is ruled by Prince Andru, not the Imperial Elven Navy. Nyx’s agency is on a side street off the Great Market in the Middle City; any performer or merchant can direct the crew there. Sailors trading gossip have heard that an elven officer is looking for the Dragonfly, but no descriptions of its crew have reached them. If the crew needs ordinary provisions, use standard equipment prices; otherwise proceed to the agency."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Finding Drummer’s Agency",
+              "entries": [
+                "A merchant or performer directs the visitors down a side street off the Great Market. When they find the address, describe the quieter storefront and riveted metal frame; through the street entrance they see the vacant reception and booking counter. No ability check is needed to ask directions. If they linger for supplies or conversation, use the ordinary provision prices and the sailor rumor above."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Enter Drummer’s Agency|AHLCampaign|9}",
+                    "{@adventure Return to the concealed berth|AHLCampaign|7}",
+                    "{@adventure Optional tavern brawl|AHLCampaign|55}",
+                    "{@adventure Liv’s Drink Table|AHLCampaign|54}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "4. Drummer's Agency",
+          "name": "I.4. Drummer’s Agency",
           "entries": [
             "Nyx has canceled the day's appointments and dismissed her employees. She stayed to meet Chris. When the characters arrive, read:",
             {
@@ -879,12 +1205,182 @@
               "entries": [
                 "The agency is a working spaceport establishment with riveted metal framing, worn floors and recessed arcane lights. Its street entrance is at the south end of the building; a loading door opens onto a northern alley. See Map 1 for the layout. The staff have gone home, leaving Nyx and the characters as its only occupants."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "Before the assassins arrive",
+              "entries": [
+                "Ask where the characters are while Nyx goes to her office, whether anyone watches the doors, and whether they make preparations. The agency’s player-safe floor plan is available at {@adventure the player map|AHLCampaign|11}. Use {@adventure the combat dashboard|AHLCampaign|10} for the next event, honoring their declared precautions."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Start the assassination encounter|AHLCampaign|10}",
+                    "{@adventure Player map|AHLCampaign|11}",
+                    "{@adventure DM location key|AHLCampaign|12}",
+                    "{@adventure Back to the streets|AHLCampaign|8}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "5. The Assassination Attempt",
+          "name": "I.5. Drummer’s Agency — combat dashboard",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Objective and setup",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "Protect Nyx and help her survive or escape. The attackers want Nyx; they do not attack fallen defenders.",
+                    "Show the {@adventure 18 × 14 player map|AHLCampaign|11}. Use {@adventure DM map and location key|AHLCampaign|12} for initial placements; honor any precautions.",
+                    "Use {@adventure Running the assassination attempt|AHLCampaign|13} to determine how the attackers enter and roll initiative; Nyx is a noncombatant."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Combat tracker — five PCs",
+              "entries": [
+                "Roll Initiative for the five characters and all six NPCs. Track individual HP and charges; Nyx is a noncombatant. Use the linked profiles for attacks, saves and traits.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "NPC",
+                    "AC",
+                    "HP",
+                    "Initiative",
+                    "Charges"
+                  ],
+                  "rows": [
+                    [
+                      "{@creature Kenji Sato|AHLCampaign|Kenji Sato}",
+                      15,
+                      52,
+                      "{@d20 +3}",
+                      12
+                    ],
+                    [
+                      "{@creature Spy|AHLCampaign|Spy 1}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Spy|AHLCampaign|Spy 2}",
+                      12,
+                      27,
+                      "{@d20 +4}",
+                      8
+                    ],
+                    [
+                      "{@creature Scout|AHLCampaign|Scout 1}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Scout|AHLCampaign|Scout 2}",
+                      13,
+                      16,
+                      "{@d20 +2}",
+                      12
+                    ],
+                    [
+                      "{@creature Nyx Drummer|AHLCampaign|Nyx}",
+                      12,
+                      27,
+                      "{@d20 +2}",
+                      "—"
+                    ]
+                  ]
+                },
+                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, surviving assassins flee. Only collect coins, equipment and remaining charges from enemies actually defeated or captured."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "At the table",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Attackers’ entry and initiative|AHLCampaign|13}",
+                    "{@adventure Tactics, retreats and alternate outcomes|AHLCampaign|14}",
+                    "{@adventure Stat blocks, weapons and treasure|AHLCampaign|15}",
+                    "{@adventure After the attack — Naomi|AHLCampaign|16}"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Player map|AHLCampaign|11}",
+                    "{@adventure DM map and placement|AHLCampaign|12}",
+                    "{@adventure Run the encounter|AHLCampaign|13}",
+                    "{@adventure Tactics and developments|AHLCampaign|14}",
+                    "{@adventure Creature and loot reference|AHLCampaign|15}",
+                    "{@adventure When resolved: Naomi arrives|AHLCampaign|16}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.5A. Drummer’s Agency — player map",
+          "entries": [
+            {
+              "type": "image",
+              "href": {
+                "type": "external",
+                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_Player.jpg"
+              },
+              "width": 2208,
+              "height": 1728,
+              "title": "Map 1. Drummer’s Agency (player safe)",
+              "imageType": "mapPlayer"
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Back to combat dashboard|AHLCampaign|10}",
+                    "{@adventure DM map (keep private)|AHLCampaign|12}",
+                    "{@adventure Agency scene|AHLCampaign|9}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.5B. Drummer’s Agency — DM map and locations",
           "entries": [
             {
               "type": "entries",
@@ -981,6 +1477,28 @@
             },
             {
               "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLCampaign|10}",
+                    "{@adventure Player map|AHLCampaign|11}",
+                    "{@adventure Run the attack|AHLCampaign|13}",
+                    "{@adventure Tactics and developments|AHLCampaign|14}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.5C. Running the assassination attempt",
+          "entries": [
+            {
+              "type": "entries",
               "name": "Running the encounter",
               "entries": [
                 "If the exterior entrances are unsecured, read the following. Otherwise, describe the attackers approaching or attempting entry, as appropriate.",
@@ -992,122 +1510,85 @@
                   ]
                 },
                 "Kenji Sato, a lean human with cropped black hair and a dark armored coat, leads the attack. He is a lieutenant in Ozamata's organization. He is a disciplined enforcer accustomed to his employer's orders being obeyed. He expects an unprotected broker, not a crew of armed adventurers.",
-                "Use {@creature Kenji Sato|AHLS01}, two {@creature Spy|AHLS01|spies} and two {@creature Scout|AHLS01|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. See Initial deployment above for their starting squares and Creatures and recovered weapons below for their statistics. Nyx starts at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked. Place the characters where they ended the conversation.",
-                "{@b Precautions.} Characters watching an entrance notice approaching attackers unless the attackers’ Dexterity ({@skill Stealth}) checks (spy and scout: {@d20 +6}; Sato: {@d20 +3}) beat the watchers’ Passive Perception. Roll Initiative when hostilities begin; surprised creatures have Disadvantage on Initiative. If an exterior door was secured, an attacker must use an action and succeed on a {@dc 13} Strength ({@skill Athletics}) check to force it (Sato: {@d20 +4}; spy: {@d20 +0}; scout: {@d20 +0}). Honor barricades and other preparations; adjust starting positions as needed.",
-                {
-                  "type": "entries",
-                  "name": "Tactics",
-                  "entries": [
-                    "{@b Sato and scouts.} Fight from reception, closing only when movement permits. Sato can fire his blaster once per Action; his other attack requires melee reach.",
-                    "{@b Spies.} Approach Nyx through the hall or wardrobe. Use Cunning Action to Dash or Disengage. Forcing a locked door takes an action; it remains open.",
-                    "{@b Nyx.} Dodge in her office. When threatened, if the hall route is clear, move toward the stage seam (N2). Unlock and open her hall door as an action if needed; otherwise Dash or Disengage as appropriate. She uses an action to remove her clothing and gear, then moves through the seam using Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
-                    "{@b Retreat.} When Sato falls or the attempt is hopeless, the assassins flee through the nearest accessible exterior door. They do not attack fallen defenders."
-                  ]
-                },
-                {
-                  "type": "entries",
-                  "name": "Developments",
-                  "entries": [
-                    "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). If Nyx reaches 0 Hit Points, she makes death saves. If the crew evacuates her, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the crew is defeated, the killers pursue Nyx and leave when she dies or escapes. Resolve dying characters normally."
-                  ]
-                },
-                {
-                  "type": "entries",
-                  "name": "Treasure",
-                  "entries": [
-                    "Sato carries 25 gp, each spy 10 gp and each scout 5 gp. The characters can recover the weapons and unused charges carried by defeated or captured enemies. The electrosabre and vibro cutters are solid metal blades with technological enhancements.",
-                    {
-                      "type": "table",
-                      "colLabels": [
-                        "Creature",
-                        "Recoverable equipment",
-                        "Charges*"
-                      ],
-                      "rows": [
-                        [
-                          "Sato",
-                          "{@item Electrosabre|AHLS01}; {@item Heavy Blaster|AHLS01}",
-                          "12"
-                        ],
-                        [
-                          "Each spy",
-                          "{@item Vibro Cutter|AHLS01}; {@item Light Blaster|AHLS01}",
-                          "8"
-                        ],
-                        [
-                          "Each scout",
-                          "{@item Vibro Cutter|AHLS01}; {@item Precision Laser Carbine|AHLS01}",
-                          "12"
-                        ]
-                      ]
-                    },
-                    "Subtract charges spent."
-                  ]
-                }
+                "Use {@creature Kenji Sato|AHLCampaign}, two {@creature Spy|AHLCampaign|spies} and two {@creature Scout|AHLCampaign|scouts}. The spies carry cutters and blasters; the scouts wear light armor and carry carbines. See Initial deployment above for their starting squares and Creatures and recovered weapons below for their statistics. Nyx starts at M3 in her office (N3). She locks the hall door when she hears the intrusion; the wardrobe door is already locked. Place the characters where they ended the conversation.",
+                "{@b Precautions.} Characters watching an entrance notice approaching attackers unless the attackers’ Dexterity ({@skill Stealth}) checks (spy and scout: {@d20 +6}; Sato: {@d20 +3}) beat the watchers’ Passive Perception. Roll Initiative when hostilities begin; surprised creatures have Disadvantage on Initiative. If an exterior door was secured, an attacker must use an action and succeed on a {@dc 13} Strength ({@skill Athletics}) check to force it (Sato: {@d20 +4}; spy: {@d20 +0}; scout: {@d20 +0}). Honor barricades and other preparations; adjust starting positions as needed."
               ]
             },
             {
               "type": "entries",
-              "name": "Combat tracker — five PCs",
+              "name": "During initiative",
               "entries": [
-                "Roll Initiative for the five characters and all six NPCs. Track individual HP and charges; Nyx is a noncombatant. Use the linked profiles for attacks, saves and traits.",
-                {
-                  "type": "table",
-                  "colLabels": [
-                    "NPC",
-                    "AC",
-                    "HP",
-                    "Initiative",
-                    "Charges"
-                  ],
-                  "rows": [
-                    [
-                      "{@creature Kenji Sato|AHLS01|Kenji Sato}",
-                      15,
-                      52,
-                      "{@d20 +3}",
-                      12
-                    ],
-                    [
-                      "{@creature Spy|AHLS01|Spy 1}",
-                      12,
-                      27,
-                      "{@d20 +4}",
-                      8
-                    ],
-                    [
-                      "{@creature Spy|AHLS01|Spy 2}",
-                      12,
-                      27,
-                      "{@d20 +4}",
-                      8
-                    ],
-                    [
-                      "{@creature Scout|AHLS01|Scout 1}",
-                      13,
-                      16,
-                      "{@d20 +2}",
-                      12
-                    ],
-                    [
-                      "{@creature Scout|AHLS01|Scout 2}",
-                      13,
-                      16,
-                      "{@d20 +2}",
-                      12
-                    ],
-                    [
-                      "{@creature Nyx Drummer|AHLS01|Nyx}",
-                      12,
-                      27,
-                      "{@d20 +2}",
-                      "—"
-                    ]
-                  ]
-                },
-                "Sato and the scouts occupy reception; the spies approach Nyx. When Sato falls or the attempt becomes hopeless, surviving assassins flee. Only collect coins, equipment and remaining charges from enemies actually defeated or captured."
+                "Follow the enemy behavior in {@adventure Tactics and developments|AHLCampaign|14} and check the {@adventure combat dashboard|AHLCampaign|10} for HP, initial initiative bonuses and charges. The map shows the exits and routes; do not override the characters’ earlier choices."
               ]
             },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLCampaign|10}",
+                    "{@adventure DM map|AHLCampaign|12}",
+                    "{@adventure Tactics, outcome and withdrawal|AHLCampaign|14}",
+                    "{@adventure Creatures and recovered weapons|AHLCampaign|15}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.5D. Tactics and developments",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Tactics",
+              "entries": [
+                "{@b Sato and scouts.} Fight from reception, closing only when movement permits. Sato can fire his blaster once per Action; his other attack requires melee reach.",
+                "{@b Spies.} Approach Nyx through the hall or wardrobe. Use Cunning Action to Dash or Disengage. Forcing a locked door takes an action; it remains open.",
+                "{@b Nyx.} Dodge in her office. When threatened, if the hall route is clear, move toward the stage seam (N2). Unlock and open her hall door as an action if needed; otherwise Dash or Disengage as appropriate. She uses an action to remove her clothing and gear, then moves through the seam using Amorphous. The stage provides Total Cover but no other exit. If trapped, she stays behind cover.",
+                "{@b Retreat.} When Sato falls or the attempt is hopeless, the assassins flee through the nearest accessible exterior door. They do not attack fallen defenders."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Developments",
+              "entries": [
+                "Nyx knows Ozamata ordered the attack; a captured assassin confirms it. The order remains active until withdrawn. Naomi arrives shortly afterward (section 6). If Nyx reaches 0 Hit Points, she makes death saves. If the crew evacuates her, the attackers search the empty agency and leave; Naomi sends word to Nyx at the concealed berth. If the crew is defeated, the killers pursue Nyx and leave when she dies or escapes. Resolve dying characters normally."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Continue when the encounter resolves",
+              "entries": [
+                "If Nyx survives at the agency, Naomi arrives shortly afterward. If the crew evacuates her, Naomi sends word to the concealed berth; meet her there, then decide what to do. If the characters were defeated, resolve their actual conditions and Nyx’s fate before proceeding."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat still active|AHLCampaign|10}",
+                    "{@adventure Reward and item references|AHLCampaign|15}",
+                    "{@adventure Naomi arrives or contacts the crew|AHLCampaign|16}",
+                    "{@adventure Concealed berth if evacuated|AHLCampaign|7}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.5E. Creatures and recovered weapons",
+          "entries": [
             {
               "type": "entries",
               "name": "Creatures and recovered weapons",
@@ -1120,7 +1601,7 @@
                       "type": "statblock",
                       "prop": "monster",
                       "name": "Kenji Sato",
-                      "source": "AHLS01"
+                      "source": "AHLCampaign"
                     }
                   ]
                 },
@@ -1132,7 +1613,7 @@
                       "type": "statblock",
                       "prop": "monster",
                       "name": "Spy",
-                      "source": "AHLS01"
+                      "source": "AHLCampaign"
                     }
                   ]
                 },
@@ -1144,7 +1625,7 @@
                       "type": "statblock",
                       "prop": "monster",
                       "name": "Scout",
-                      "source": "AHLS01"
+                      "source": "AHLCampaign"
                     }
                   ]
                 },
@@ -1156,7 +1637,7 @@
                       "type": "statblock",
                       "prop": "monster",
                       "name": "Nyx Drummer",
-                      "source": "AHLS01"
+                      "source": "AHLCampaign"
                     }
                   ]
                 },
@@ -1171,35 +1652,84 @@
                   ],
                   "rows": [
                     [
-                      "{@item Electrosabre|AHLS01}",
+                      "{@item Electrosabre|AHLCampaign}",
                       "Martial melee",
                       "1d6 Lightning",
                       "Finesse, Light / Nick"
                     ],
                     [
-                      "{@item Heavy Blaster|AHLS01}",
+                      "{@item Heavy Blaster|AHLCampaign}",
                       "Martial ranged",
                       "1d10 Force",
                       "Ammunition (30/90), Loading / Vex"
                     ],
                     [
-                      "{@item Vibro Cutter|AHLS01}",
+                      "{@item Vibro Cutter|AHLCampaign}",
                       "Martial melee",
                       "1d6 Piercing",
                       "Finesse, Light / Vex"
                     ],
                     [
-                      "{@item Light Blaster|AHLS01}",
+                      "{@item Light Blaster|AHLCampaign}",
                       "Martial ranged",
                       "1d6 Force",
                       "Ammunition (30/120), Light, Loading / Vex"
                     ],
                     [
-                      "{@item Precision Laser Carbine|AHLS01}",
+                      "{@item Precision Laser Carbine|AHLCampaign}",
                       "Martial ranged",
                       "1d8 Radiant",
                       "Ammunition (150/600), Heavy, Two-Handed / Slow"
                     ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Treasure",
+              "entries": [
+                "Sato carries 25 gp, each spy 10 gp and each scout 5 gp. The characters can recover the weapons and unused charges carried by defeated or captured enemies. The electrosabre and vibro cutters are solid metal blades with technological enhancements.",
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Creature",
+                    "Recoverable equipment",
+                    "Charges*"
+                  ],
+                  "rows": [
+                    [
+                      "Sato",
+                      "{@item Electrosabre|AHLCampaign}; {@item Heavy Blaster|AHLCampaign}",
+                      "12"
+                    ],
+                    [
+                      "Each spy",
+                      "{@item Vibro Cutter|AHLCampaign}; {@item Light Blaster|AHLCampaign}",
+                      "8"
+                    ],
+                    [
+                      "Each scout",
+                      "{@item Vibro Cutter|AHLCampaign}; {@item Precision Laser Carbine|AHLCampaign}",
+                      "12"
+                    ]
+                  ]
+                },
+                "Subtract charges spent."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Combat dashboard|AHLCampaign|10}",
+                    "{@adventure DM map|AHLCampaign|12}",
+                    "{@adventure Tactics and developments|AHLCampaign|14}",
+                    "{@adventure When encounter is resolved: Naomi|AHLCampaign|16}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -1208,7 +1738,7 @@
         },
         {
           "type": "section",
-          "name": "6. A Private Reckoning",
+          "name": "I.6. A Private Reckoning — Naomi’s arrival",
           "entries": [
             "Ozamata’s wife arrives shortly after the fight. She learned he had sent killers and came to stop the attack.",
             {
@@ -1229,6 +1759,34 @@
               "title": "Ku Murawa",
               "maxWidth": 540
             },
+            {
+              "type": "entries",
+              "name": "Decide whether to accept her invitation",
+              "entries": [
+                "Naomi offers to accompany the crew to the estate. If they agree, she leads them there. If they prefer not to visit, they can negotiate their terms with Naomi and let her relay the proposal, or accept her temporary sanctuary for Nyx. Use the negotiation scene for either route."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Accompany Naomi or negotiate through her|AHLCampaign|17}",
+                    "{@adventure Concealed berth if they evacuated|AHLCampaign|7}",
+                    "{@adventure Return to the agency|AHLCampaign|9}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "name": "I.6A. The Ku Murawa estate and negotiation",
+          "entries": [
             {
               "type": "entries",
               "name": "The Ku Murawa Estate",
@@ -1259,12 +1817,34 @@
                 },
                 "Her favor can secure a future Navy introduction. If the crew declines to visit the estate, Naomi can convey their terms to Ozamata herself. If no agreement is reached, Naomi offers Nyx temporary sanctuary and safe passage out of the agency; the order remains active. Nyx honors her bargain if the crew secured her safety, even temporarily. If Nyx died, Naomi permits recovery of the manuscript and orrery."
               ]
+            },
+            {
+              "type": "entries",
+              "name": "After the discussion",
+              "entries": [
+                "If an agreement is reached, or Naomi ensures Nyx’s temporary safety, Nyx honors her bargain. Where Nyx has died, Naomi permits recovery of the manuscript and orrery. Move to the next scene for the actual reward and destination; do not assume the order was withdrawn if it was not."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Recover the manuscript and plot a course|AHLCampaign|18}",
+                    "{@adventure Return to Naomi’s invitation|AHLCampaign|16}",
+                    "{@adventure Return to the agency|AHLCampaign|9}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
+                }
+              ]
             }
           ]
         },
         {
           "type": "section",
-          "name": "7. The Ancient Manuscript",
+          "name": "I.7. The Ancient Manuscript",
           "entries": [
             "If the crew has secured Nyx’s safety, even through temporary sanctuary, Nyx gives them the ancient manuscript, lends them her portable Wildspace Orrery and reimburses them 25 gp for their trouble. If Nyx has died, the manuscript and orrery recovered from her office are sufficient to decipher the inscription. The manuscript is a slender volume of yellowed parchment, bound in cracked leather with faded ink diagrams of concentric orbits. It explains how to read the inscriptions, but contains no destinations of its own. Each component bears the clue to the next; the Gyroscope supplies the first destination.",
             {
@@ -1329,575 +1909,35 @@
                 },
                 "The characters advance to 4th level."
               ]
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "Player map",
-          "entries": [
-            {
-              "type": "image",
-              "href": {
-                "type": "external",
-                "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/ahl-s01/Drummers_Agency_Player.jpg"
-              },
-              "width": 2208,
-              "height": 1728,
-              "title": "Map 1. Drummer’s Agency (player safe)",
-              "imageType": "mapPlayer"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "name": "Appendix: Liv's Drink Table",
-          "entries": [
-            "Roll 1d100 when the DM calls for an unusual magical-drink effect. Unless the drink specifies another duration, the result lasts 10 minutes; a one-off event ends immediately. A new roll replaces the current result.",
-            "These are temporary magical gags, not changes to game statistics, size category, movement, senses, spellcasting, equipment, conditions, damage, hit points or actual possessions. No permanent creatures or objects are created. The drink itself may have separate rules. If an effect does not fit a creature, swap in a suitable feature or reroll.",
-            "Examples: Nightmare Fuel (fey-magic wine) and Salvagers Special (a magical tavern drink). Adapt the manifestation's flavor to the drink. The table does not determine when a given drink calls for a roll.",
+            },
             {
               "type": "entries",
-              "name": "Roll the table",
+              "name": "Chapter handoff",
               "entries": [
-                "{@table Liv's Drink Table|AHLS02}",
+                "Once the crew’s course is plotted and the characters have advanced to level 4, continue aboard the Dragonfly in {@adventure Chapter II — Salvation|AHLCampaign|21}. Preserve the actual choices about Chris, Nyx and the Ku Murawas. If the crew still needs the manuscript or orrery, return to the appropriate Bral scene rather than assuming they have it."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
                 {
-                  "caption": "Liv's Drink Table",
-                  "colLabels": [
-                    "d100",
-                    "Effect"
-                  ],
-                  "colStyles": [
-                    "col-2 text-center",
-                    "col-10"
-                  ],
-                  "rows": [
-                    [
-                      "1",
-                      "A leprechaun appears, punches you in the face, yells “That's for last time!” and disappears. The punch leaves no injury."
-                    ],
-                    [
-                      "2",
-                      "You look and move like a painted wooden marionette, complete with invisible strings. You retain complete control of your actions."
-                    ],
-                    [
-                      "3",
-                      "You speak in the voice of an extremely confident beaver. Your words remain perfectly intelligible."
-                    ],
-                    [
-                      "4",
-                      "Your entire body glows a lurid purple. The glow provides no usable illumination."
-                    ],
-                    [
-                      "5",
-                      "Two enormous balloon-animal horns sprout from your head and wobble indignantly."
-                    ],
-                    [
-                      "6",
-                      "Your head looks like a giant ham with your normal facial features."
-                    ],
-                    [
-                      "7",
-                      "A tiny illusory announcer introduces you by an increasingly inaccurate professional wrestling title whenever you enter a room."
-                    ],
-                    [
-                      "8",
-                      "Your eyebrows crawl about your forehead like two quarrelling caterpillars."
-                    ],
-                    [
-                      "9",
-                      "All your clothing looks as though it has been stitched together from raw sausages."
-                    ],
-                    [
-                      "10",
-                      "Your footsteps are accompanied by the sound of a distant, very determined marching band."
-                    ],
-                    [
-                      "11",
-                      "Your ears unfold into two enormous paper fans and periodically applaud."
-                    ],
-                    [
-                      "12",
-                      "You look like a three-foot-tall pink poodle with a spectacularly stern expression. Your actual size and abilities remain unchanged."
-                    ],
-                    [
-                      "13",
-                      "Every time you speak, a miniature version of your head appears beside your mouth and delivers the last word."
-                    ],
-                    [
-                      "14",
-                      "Your shadow develops a dance routine and performs it whenever you stand still."
-                    ],
-                    [
-                      "15",
-                      "The next frog you see clears its throat and insists that kissing it will restore a royal inheritance. Whether or not you oblige, it is still a frog."
-                    ],
-                    [
-                      "16",
-                      "Your voice sounds exactly like someone doing an appallingly bad impression of you."
-                    ],
-                    [
-                      "17",
-                      "You appear to have six additional arms, each making a different rude or dismissive gesture."
-                    ],
-                    [
-                      "18",
-                      "You develop a long, magnificent moustache that twists itself into particular shapes to express its opinions."
-                    ],
-                    [
-                      "19",
-                      "You resemble a chalk drawing that has escaped from a slate; your outline occasionally gets erased and redrawn."
-                    ],
-                    [
-                      "20",
-                      "Your teeth appear to orbit your head like a collection of tiny moons."
-                    ],
-                    [
-                      "21",
-                      "Every bite of food tastes like horribly overcooked, unseasoned chicken, even the drink you are washing it down with."
-                    ],
-                    [
-                      "22",
-                      "Your head resembles a floating balloon, bobbing just above your shoulders on a string."
-                    ],
-                    [
-                      "23",
-                      "Every time you blink, your facial features arrange themselves in a slightly different order."
-                    ],
-                    [
-                      "24",
-                      "An unseen voice announces “Incorrect!” immediately after you finish a sentence."
-                    ],
-                    [
-                      "25",
-                      "Your shoes appear to be giant rubber ducks, which squeak quietly with every step."
-                    ],
-                    [
-                      "26",
-                      "Everything you wear looks like it was knitted by a loving but catastrophically inept grandmother."
-                    ],
-                    [
-                      "27",
-                      "Your body appears to be inside an enormous fishbowl, with one bored goldfish swimming beside your head."
-                    ],
-                    [
-                      "28",
-                      "You look like a muscular pigeon in an absurdly elaborate suit of armour."
-                    ],
-                    [
-                      "29",
-                      "To you, every cat's meow sounds like a ferocious battle cry, and every dog's bark sounds like a magnificent operatic solo."
-                    ],
-                    [
-                      "30",
-                      "Whenever you open your mouth, a harmless puff of illusory confetti bursts out."
-                    ],
-                    [
-                      "31",
-                      "Your hands appear to be little wooden crocodile heads that occasionally snap at one another."
-                    ],
-                    [
-                      "32",
-                      "You look like a perfectly round version of yourself, with tiny apparent legs scurrying underneath."
-                    ],
-                    [
-                      "33",
-                      "An illusory frog wearing a judge's wig appears and solemnly bangs a gavel every time you disagree with someone."
-                    ],
-                    [
-                      "34",
-                      "Every time you turn around, a brief theatrical curtain appears and opens again."
-                    ],
-                    [
-                      "35",
-                      "Your eyebrows sprout a perfectly trimmed hedge. When someone compliments you, tiny topiary animals appear in it."
-                    ],
-                    [
-                      "36",
-                      "Your reflection insists on looking incredibly glamorous, regardless of your actual appearance."
-                    ],
-                    [
-                      "37",
-                      "Your hair, fur or head sprouts a little row of miniature flags, all inexplicably celebrating your birthday."
-                    ],
-                    [
-                      "38",
-                      "An illusory goose follows you, glaring at anyone who looks as if they might have bread."
-                    ],
-                    [
-                      "39",
-                      "Your voice is accompanied by a tiny choir singing a different note beneath each sentence."
-                    ],
-                    [
-                      "40",
-                      "Your face becomes a crudely painted portrait of itself, complete with visible brushstrokes."
-                    ],
-                    [
-                      "41",
-                      "Your head appears to vanish, leaving your neck and clothes perfectly visible. Everyone can still hear and understand you."
-                    ],
-                    [
-                      "42",
-                      "An illusory cat sits on your shoulder and continuously moves its mouth in apparent imitation of your speech."
-                    ],
-                    [
-                      "43",
-                      "Your clothing looks as though it is underwater, with imaginary seaweed drifting around your waist."
-                    ],
-                    [
-                      "44",
-                      "Your entire body appears upside down while you continue to move normally."
-                    ],
-                    [
-                      "45",
-                      "Your head appears the size of a grape, but your voice remains unchanged."
-                    ],
-                    [
-                      "46",
-                      "For no apparent reason, a banner unfurls above you declaring you the winner of the annual turnip contest."
-                    ],
-                    [
-                      "47",
-                      "Your face has the look of a badly inflated rubber mask. It squeaks whenever you make an expression."
-                    ],
-                    [
-                      "48",
-                      "Every time you sneeze, an illusory egg pops into existence, screams once, and vanishes."
-                    ],
-                    [
-                      "49",
-                      "An invisible tuba accompanies your every attempt at a dramatic entrance."
-                    ],
-                    [
-                      "50",
-                      "You seem to have a wobbling tower of tiny hats on your head, each wearing an even smaller hat."
-                    ],
-                    [
-                      "51",
-                      "A miniature chef appears on your shoulder, tastes your drink, recoils theatrically and writes a furious review."
-                    ],
-                    [
-                      "52",
-                      "You are seized by the conviction that ornamental bushes are the true local currency. You can still recognize and spend actual money."
-                    ],
-                    [
-                      "53",
-                      "You appear to be made of transparent jelly containing an entirely inaccurate cartoon skeleton."
-                    ],
-                    [
-                      "54",
-                      "A tiny illusory musician follows you and plays a sad tune every time you stop talking."
-                    ],
-                    [
-                      "55",
-                      "An illusory naturalist appears and narrates your ordinary movements as though observing a very strange animal in the wild."
-                    ],
-                    [
-                      "56",
-                      "An illusory pair of spectacles on your face keeps sliding down another illusory nose beneath it."
-                    ],
-                    [
-                      "57",
-                      "You look as though you are riding an invisible horse; imaginary coconut shells clop in the background."
-                    ],
-                    [
-                      "58",
-                      "Your fingers resemble ten miniature versions of your own face, each making a disapproving expression."
-                    ],
-                    [
-                      "59",
-                      "You grow two magnificent chicken wings made entirely of illusory cardboard."
-                    ],
-                    [
-                      "60",
-                      "An illusory paper crown appears and changes its inscription to a new, increasingly petty title every minute."
-                    ],
-                    [
-                      "61",
-                      "Your head seems to rotate gently like a weather vane, though you still look and see wherever you intend."
-                    ],
-                    [
-                      "62",
-                      "Your clothes appear to be a giant collection of loose tea bags, each labelled with your name."
-                    ],
-                    [
-                      "63",
-                      "A tiny mushroom with a monocle pops up beside your drink and asks absurd questions about the nature of existence."
-                    ],
-                    [
-                      "64",
-                      "Every time you laugh, a disembodied crowd gives a polite round of applause."
-                    ],
-                    [
-                      "65",
-                      "A tiny illusory door on your forehead opens and shuts; an irritated face peeks out and demands quiet."
-                    ],
-                    [
-                      "66",
-                      "A pet, familiar or nearby mundane object seems to be a celebrated philosopher. Its imaginary wisdom is just baffling nonsense."
-                    ],
-                    [
-                      "67",
-                      "Your tail, or an illusory substitute if you have none, wears a bow tie and conducts nearby conversation like an orchestra."
-                    ],
-                    [
-                      "68",
-                      "Your body appears covered in hundreds of googly eyes, all facing in different directions."
-                    ],
-                    [
-                      "69",
-                      "You are followed by an illusory applause sign that lights up at utterly inappropriate moments."
-                    ],
-                    [
-                      "70",
-                      "A pair of decorative horns detaches from your head and flutters around it like territorial gulls."
-                    ],
-                    [
-                      "71",
-                      "Your torso resembles a wooden barrel with your head awkwardly sticking out of the lid."
-                    ],
-                    [
-                      "72",
-                      "A tiny illusory horse gallops around your feet, periodically stopping to demand a toll."
-                    ],
-                    [
-                      "73",
-                      "Whenever you prepare for an especially heroic action, an illusory transformation sequence surrounds you with ribbons and sparkles and changes your apparent outfit."
-                    ],
-                    [
-                      "74",
-                      "Every time you raise your hand, an illusory puppet gestures a split second later, as if struggling to keep up."
-                    ],
-                    [
-                      "75",
-                      "A small cloud shaped like your face hovers above your head and mimics every expression with a much worse attitude."
-                    ],
-                    [
-                      "76",
-                      "Your clothes seem to be enormous playing cards held together by tiny clothes pegs."
-                    ],
-                    [
-                      "77",
-                      "An illusory skeleton wearing a bowler hat accompanies you and deeply regrets every decision you make."
-                    ],
-                    [
-                      "78",
-                      "When you hiccup, little illusory bubbles in the shape of lemons burst with the sound of a tiny service bell."
-                    ],
-                    [
-                      "79",
-                      "Your eyes grow enormous and cartoonishly expressive, complete with exaggerated blinking."
-                    ],
-                    [
-                      "80",
-                      "An illusory tiny oracle rolls out a scroll containing an absurdly precise prediction about your next sneeze, then runs away."
-                    ],
-                    [
-                      "81",
-                      "You resemble a gigantic walking birthday cake with candles that cannot burn anything."
-                    ],
-                    [
-                      "82",
-                      "A pair of invisible drummers produces a faint roll whenever you pause for emphasis, even when nothing important is happening."
-                    ],
-                    [
-                      "83",
-                      "Your voice becomes that of a gruff pirate accompanied by a second voice that keeps correcting your nautical terminology."
-                    ],
-                    [
-                      "84",
-                      "You appear to be wearing a large furry animal costume whose head is looking the wrong way."
-                    ],
-                    [
-                      "85",
-                      "Your silhouette resembles a scarecrow; imaginary crows periodically land in impossible positions around you."
-                    ],
-                    [
-                      "86",
-                      "Your speech is followed by a delayed echo that solemnly corrects your grammar, whether or not it needs correcting."
-                    ],
-                    [
-                      "87",
-                      "Every step causes a little illusory gravestone to rise behind you, depicting the death of your previous dignity."
-                    ],
-                    [
-                      "88",
-                      "You develop an impossibly tall hairstyle with a tiny illusory adventurer climbing up the side."
-                    ],
-                    [
-                      "89",
-                      "Your body appears made of living embroidery, with tiny stitches rearranging themselves whenever you change expression."
-                    ],
-                    [
-                      "90",
-                      "Your face appears on every nearby mug for a moment whenever someone raises a toast."
-                    ],
-                    [
-                      "91",
-                      "For some reason doors now strike you as a deeply suspicious invention. You can open them normally, but your reflection looks astonished each time."
-                    ],
-                    [
-                      "92",
-                      "You become an animated painting of yourself whose background refuses to match the room."
-                    ],
-                    [
-                      "93",
-                      "All your gestures seem to be performed in absurd slow motion, while your actual movements and actions occur at their normal speed."
-                    ],
-                    [
-                      "94",
-                      "Every time you draw a weapon, tool or other implement, a voice from it cries “NOT AGAIN!”"
-                    ],
-                    [
-                      "95",
-                      "An enormous illusory crab claw rises out of your glass and solemnly shakes your hand before retreating."
-                    ],
-                    [
-                      "96",
-                      "You appear to be a towering, elaborately crowned roast chicken, but your actual form and abilities are unchanged."
-                    ],
-                    [
-                      "97",
-                      "Three miniature copies of you appear and hold a frantic committee meeting about the wisdom of your decision to drink."
-                    ],
-                    [
-                      "98",
-                      "A tiny fey solicitor appears, waves a ludicrously long contract, declares your dignity forfeit and leaves you a vanishing receipt."
-                    ],
-                    [
-                      "99",
-                      "An illusory parade of tiny versions of your companions reenacts your entrance into the tavern, with scandalously exaggerated impressions."
-                    ],
-                    [
-                      "100",
-                      "An elaborate illusory door opens overhead. A formidable fey or fiendish grandmother leans out, takes you gently by the ear and tells mortifying childhood stories until the illusion disappears."
-                    ]
-                  ],
-                  "type": "table"
+                  "type": "list",
+                  "items": [
+                    "{@adventure Continue: Chapter II aboard the Dragonfly|AHLCampaign|21}",
+                    "{@adventure Salvation overview and prep|AHLCampaign|19}",
+                    "{@adventure Return to negotiation if unresolved|AHLCampaign|17}",
+                    "{@adventure Return to the agency if recovering the manuscript|AHLCampaign|9}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
+                  ]
                 }
               ]
-            },
-            {
-              "type": "entries",
-              "name": "Reference",
-              "entries": [
-                "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
-              ]
-            },
-            "{@adventure Go to the tavern brawl|AHLS01|12}"
+            }
           ]
         },
         {
           "type": "section",
-          "name": "Appendix: The Tavern Brawl",
-          "entries": [
-            {
-              "type": "entries",
-              "name": "When to use",
-              "entries": [
-                "Drop this scene into any tavern, cantina, saloon or mess hall when players choose to get involved in a brewing dispute or start a fight. No fight is required. Adapt the people involved to the establishment; do not replace its established NPCs or set a plot-critical clue behind the brawl."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Opening",
-              "entries": [
-                {
-                  "type": "insetReadaloud",
-                  "entries": [
-                    "A chair scrapes back. A broad-shouldered patron puts both palms on a table, staring at the person opposite.",
-                    "“That's the last time you call me a cheat.”",
-                    "The other patron rises, knocking their mug over. A third patron puts an arm between them. Behind the counter, the proprietor barks, “Take it outside, both of you.”",
-                    "If a player is already the cause of the trouble, skip the accusation and start with the proprietor's warning and the aggrieved patron's response. Ask what the players do."
-                  ]
-                },
-                null
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Before the first punch",
-              "entries": [
-                "The dispute is over a gambling debt or an insult. Either party will accept an apology, repayment, a clear explanation, or the chance to walk away without losing face. If the characters suggest a credible peaceful solution, take it. If the outcome is uncertain, one DC 12 Charisma (Persuasion or Intimidation) check settles it on success. On failure the argument continues; the patrons still let the crew leave. Roll Initiative only once someone actually attacks or tries to seize another creature by force."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Encounter at a glance",
-              "entries": [
-                "For four or five level 3–5 PCs, use three Tavern Brawlers and one Tavern Bruiser. For levels 1–2, start with two Brawlers and no Bruiser. For six or more PCs, add one Brawler. Higher-level characters are allowed to end an ordinary bar fight quickly; use local toughs or guards from the adventure only when the fiction warrants it, rather than inflating every patron's HP.",
-                "Pull three ordinary humanoid minis, one burly humanoid mini and one bartender/owner marker; bring a couple of spare patron tokens. Civilians are not opponents.",
-                "Roll one shared initiative for the Brawlers (+1) and one for the Bruiser (+2); PCs roll normally. The proprietor and fleeing patrons do not need their own turns."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Tactics and escalation",
-              "entries": [
-                "The aggressor swings at the target of the dispute. Other brawlers intervene or defend themselves against whoever attacks them; do not automatically make every patron hostile to the whole party. They prefer punches, grabs and shoves; they knock down furniture as they move. The Bruiser guards companions, tries to move opponents toward the exit, and calls it quits when reduced to half HP (11). A Brawler backs off at half HP (5 or fewer) unless cornered. No one attacks an unconscious creature.",
-                "At the end of round 1 the proprietor shouts for everyone to stop; by round 2 noncombatants have cleared to the walls or exits. If it continues after round 3, the proprietor calls for local help. Use the area's established law enforcement if appropriate; otherwise the proprietor locks up and orders the troublemakers out once safe. No extra stat blocks enter automatically.",
-                "If the PCs introduce blades, destructive magic, or deadly force, describe the room recoiling and patrons seeking safety. Opponents retreat rather than fight to the death unless their specific motives justify it. The proprietor may report the incident afterward."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Interactive terrain",
-              "entries": [
-                "Use the local tavern map where one exists. For a blank grid, use the 14 × 10 reference: each square is 5 feet. West entrance A5–A6; east service exit N8–N9. Bar counter C2–L2; behind-bar lane C1–L1. Four 2 × 2 tables D4–E5, H4–I5, D8–E9 and H8–I9. Leave F–G as a clear north–south aisle. The bartender begins G1, the instigator D3, their rival D6, the third patron H6, and Bruiser J5 if used. Place PCs where they were actually sitting or standing.",
-                {
-                  "type": "image",
-                  "href": {
-                    "type": "external",
-                    "url": "https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/img/appendices/tavern_brawl_floor_plan.png"
-                  },
-                  "title": "Tavern Brawl — DM Floor Plan",
-                  "width": 1440,
-                  "height": 1150,
-                  "maxWidth": 650
-                },
-                "Overturned table: a creature adjacent to a table may use its action to tip it toward an empty adjacent square. It grants half cover when intervening; its square is difficult terrain. No extra damage.",
-                "Chair, tankard or serving tray: use the normal improvised-weapon rules. If the object is not weapon-equivalent, no proficiency unless a feature grants it; 1d4 damage plus appropriate ability modifier. A thrown improvised weapon has 20/60-foot range. The NPCs use the attacks in their own stat blocks instead of changing their damage case by case.",
-                "Spilled ale: mark one 5-foot square where a substantial spill occurs. A creature crossing it can slow down and treat it as difficult terrain; if it chooses to move through at normal speed, DC 10 Dexterity saving throw or fall Prone. This is an optional encounter hazard.",
-                "Counter: 5 feet of movement plus 5 extra feet to clamber across; no check for an unobstructed counter. The side door remains a clear route out."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Opponents and quick rules",
-              "entries": [
-                "{@creature Tavern Brawler|AHLS02} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
-                "{@creature Tavern Bruiser|AHLS02} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
-                "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
-                "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Ending the scene",
-              "entries": [
-                "The brawl ends when the aggressors surrender, separate, withdraw, or are knocked out; it can end immediately if the players talk it down. Allow reasonable apologies and payment for actual damage to restore the proprietor's goodwill. For minor broken mugs and a chair, a few gold pieces total is usually sufficient; assess more only for actual destruction.",
-                "No automatic arrest, reward, or plot clue. Use the local consequences already established in the adventure. A willing character can exit through either door as normal. If it suits the fiction, a patron can offer information, a new friendship, or a grudge after the dust settles."
-              ]
-            },
-            {
-              "type": "entries",
-              "name": "Optional tie-in: Liv's Drink Table",
-              "entries": [
-                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|AHLS02} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
-              ]
-            },
-            "{@adventure Go to Liv's Drink Table|AHLS01|11}"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "AHLS02",
-      "source": "AHLS02",
-      "data": [
-        {
-          "type": "section",
-          "name": "An Honest Living",
+          "name": "II. Salvation — Chapter overview",
           "entries": [
             {
               "type": "entries",
@@ -1925,10 +1965,12 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Adventure overview|AHLS02|1}",
-                    "{@adventure Start aboard the Dragonfly|AHLS02|2}",
-                    "{@adventure Session 2.5 continuation — release the Core|AHLS02|27}",
-                    "{@adventure Voss confrontation|AHLS02|32}"
+                    "{@adventure Adventure overview|AHLCampaign|20}",
+                    "{@adventure Start aboard the Dragonfly|AHLCampaign|21}",
+                    "{@adventure Session 2.5 continuation — release the Core|AHLCampaign|46}",
+                    "{@adventure Voss confrontation|AHLCampaign|51}",
+                    "{@adventure Campaign hub|AHLCampaign|0}",
+                    "{@adventure Previous chapter: the ancient manuscript|AHLCampaign|18}"
                   ]
                 }
               ]
@@ -1937,7 +1979,7 @@
         },
         {
           "type": "section",
-          "name": "Adventure overview",
+          "name": "II. Adventure overview",
           "entries": [
             "{@b For five 4th-level characters • two-part adventure if needed • 2024 rules}",
             "Salvation is a shipwreck settlement on the second moon of K-17's sixth planet. Its people live by salvaging ruined spelljammers, but a single man controls their livelihood. The characters' search for an artifact brings them into a struggle that began generations ago.",
@@ -1982,7 +2024,7 @@
                     "{@b Maps:} Salvation town and market district; Pit player arena (32 × 24), DM mat (48 × 36), coordinate key. Keep the vault concealed.",
                     "{@b Miniatures and markers:} one Large bulette (2 × 2), Aether Core; jar and vault only on discovery.",
                     "{@b Handout A:} Chris's will; keep it separate until the crew finds the envelope.",
-                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLS02} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLS02} for the finale (7C-1). Prepare two Medium minis/tokens for Voss and Sheriff, plus the repair bay reference map."
+                    "{@b Creature references:} Ancient Pit Bulette (6D), {@creature Edran Voss, the Astral Lich|AHLCampaign} for early confrontation and {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the finale (7C-1). Prepare two Medium minis/tokens for Voss and Sheriff, plus the repair bay reference map."
                   ]
                 },
                 "{@b Pacing.} Allow a full session for arrival, exploration and the Pit. If the group stops after the guardian, resume at 6E after one short rest. Allow roughly 90–150 minutes for extraction, jar, the return to town, the Voss confrontation and departure; expand if the crew explores. Do not rush the town encounters or force a fight."
@@ -1992,7 +2034,7 @@
               "type": "entries",
               "name": "Continuing after the Pit",
               "entries": [
-                "If using the second session to finish Salvation, start after the guardian's defeat. The crew gets one short rest. Apply only normal short-rest healing and recovery, retaining actual HP, spell slots and expended resources. The Core is still seated and the jar's fate is unresolved. Continue at {@adventure 6E. Releasing the Core|AHLS02|27}. No automatic level-up before the finale."
+                "If using the second session to finish Salvation, start after the guardian's defeat. The crew gets one short rest. Apply only normal short-rest healing and recovery, retaining actual HP, spell slots and expended resources. The Core is still seated and the jar's fate is unresolved. Continue at {@adventure 6E. Releasing the Core|AHLCampaign|46}. No automatic level-up before the finale."
               ]
             },
             {
@@ -2002,14 +2044,15 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Start: aboard the Dragonfly|AHLS02|2}",
-                    "{@adventure Jump to arrival|AHLS02|5}",
-                    "{@adventure Sheriff|AHLS02|15}",
-                    "{@adventure Pit threshold|AHLS02|19}",
-                    "{@adventure Combat|AHLS02|21}",
-                    "{@adventure Resolution|AHLS02|30}",
-                    "{@adventure Departure|AHLS02|34}",
-                    "{@adventure Town map|AHLS02|6}"
+                    "{@adventure Start: aboard the Dragonfly|AHLCampaign|21}",
+                    "{@adventure Jump to arrival|AHLCampaign|24}",
+                    "{@adventure Sheriff|AHLCampaign|34}",
+                    "{@adventure Pit threshold|AHLCampaign|38}",
+                    "{@adventure Combat|AHLCampaign|40}",
+                    "{@adventure Resolution|AHLCampaign|49}",
+                    "{@adventure Departure|AHLCampaign|53}",
+                    "{@adventure Town map|AHLCampaign|25}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2018,7 +2061,7 @@
         },
         {
           "type": "section",
-          "name": "1. Aboard the Dragonfly",
+          "name": "II. 1. Aboard the Dragonfly",
           "entries": [
             {
               "type": "image",
@@ -2046,9 +2089,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If visiting Chris's cabin|AHLS02|3}",
-                    "{@adventure Belongings and will handout|AHLS02|4}",
-                    "{@adventure If skipping the cabin / when ready to land|AHLS02|5}"
+                    "{@adventure If visiting Chris's cabin|AHLCampaign|22}",
+                    "{@adventure Belongings and will handout|AHLCampaign|23}",
+                    "{@adventure If skipping the cabin / when ready to land|AHLCampaign|24}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2057,7 +2101,7 @@
         },
         {
           "type": "section",
-          "name": "1.1. The captain's quarters",
+          "name": "II. 1.1. The captain's quarters",
           "entries": [
             {
               "type": "image",
@@ -2084,12 +2128,12 @@
             },
             "Chris was born aboard this vessel to traveling performers. He inherited the Dragonfly when his family died, at seventeen. His belongings date from those years and the voyages since.",
             "{@b The letter.} Opening the envelope reveals Chris's last will and testament. Give the players Handout A, or read the text in area 1A. They may open and read it privately or take it to the other crew members.",
-            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See {@adventure area 1A|AHLS02|4} for the full inventory. His carried equipment remains on Bral.",
+            "{@b Personal effects.} The wardrobe holds Chris's spare clothes. His songbook, cards and correspondence are on the desk; his savings and souvenir box are in its drawer. His unopened liquor stands beside the trunk. See {@adventure area 1A|AHLCampaign|23} for the full inventory. His carried equipment remains on Bral.",
             {
               "type": "entries",
               "name": "Approaching the moon",
               "entries": [
-                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at {@adventure area 2|AHLS02|5} when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
+                "The moon fills the forward windows as the Dragonfly approaches the coordinates. A cluster of inhabited hulls and a busy landing field are visible on the rust-colored plain. Continue at {@adventure area 2|AHLCampaign|24} when the crew descends. If they leave Chris's quarters untouched, everything remains there for another voyage."
               ]
             },
             {
@@ -2099,8 +2143,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Inventory and Chris's will|AHLS02|4}",
-                    "{@adventure When the moon is reached: land|AHLS02|5}"
+                    "{@adventure Inventory and Chris's will|AHLCampaign|23}",
+                    "{@adventure When the moon is reached: land|AHLCampaign|24}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2109,7 +2154,7 @@
         },
         {
           "type": "section",
-          "name": "1A. Chris Logan's belongings",
+          "name": "II. 1A. Chris Logan's belongings",
           "entries": [
             {
               "type": "entries",
@@ -2170,8 +2215,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Return to cabin|AHLS02|3}",
-                    "{@adventure When finished aboard: land|AHLS02|5}"
+                    "{@adventure Return to cabin|AHLCampaign|22}",
+                    "{@adventure When finished aboard: land|AHLCampaign|24}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2180,7 +2226,7 @@
         },
         {
           "type": "section",
-          "name": "2. Welcome to Salvation",
+          "name": "II. 2. Welcome to Salvation",
           "entries": [
             {
               "type": "image",
@@ -2215,7 +2261,7 @@
                     "A child with four arms catches the docking rope with two and waves a tin of polish with the others. “Shine your ship, Captain? Best shine on this rock.” Behind the child, workers cut plates from a shattered vessel. The air smells of hot metal, oil and fresh bread."
                   ]
                 },
-                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager ({@adventure area 3|AHLS02|11}).",
+                "The thri-kreen children offer to polish the ship for 1 sp total. When the gangplank is down, a clerk crosses from the company booth (Town Map, 2) with a slate and asks for the 5 gp berth fee. While the clerk records the ship's name, one of the children asks, “You here to sell something? Or buy?” If they mention the Aether Core, a crystal, or old wrecks, the child says, “We should ask Gran. She knows all the old ships.” Their adoptive grandmother is Jenny, a retired salvager ({@adventure area 3|AHLCampaign|30}).",
                 "The child leads willing visitors through the market (2A). If the crew prefers to find Jenny on their own, the child points across the stalls to her crooked shop sign."
               ]
             },
@@ -2241,12 +2287,13 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Show town map|AHLS02|6}",
-                    "{@adventure Market close-up|AHLS02|7}",
-                    "{@adventure Follow the children through the salvage market|AHLS02|8}",
-                    "{@adventure Explore independently|AHLS02|9}",
-                    "{@adventure Visit the tavern|AHLS02|10}",
-                    "{@adventure Seek company audience|AHLS02|13}"
+                    "{@adventure Show town map|AHLCampaign|25}",
+                    "{@adventure Market close-up|AHLCampaign|26}",
+                    "{@adventure Follow the children through the salvage market|AHLCampaign|27}",
+                    "{@adventure Explore independently|AHLCampaign|28}",
+                    "{@adventure Visit the tavern|AHLCampaign|29}",
+                    "{@adventure Seek company audience|AHLCampaign|32}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2255,7 +2302,7 @@
         },
         {
           "type": "section",
-          "name": "Town map: Salvation",
+          "name": "II. Town map: Salvation",
           "entries": [
             {
               "type": "image",
@@ -2276,13 +2323,14 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Return to the landing scene|AHLS02|5}",
-                    "{@adventure Buying counter and bakery (5–8)|AHLS02|8}",
-                    "{@adventure Tavern (3)|AHLS02|10}",
-                    "{@adventure Jenny's shop (12)|AHLS02|11}",
-                    "{@adventure Sheriff (9)|AHLS02|15}",
-                    "{@adventure Company offices (11)|AHLS02|13}",
-                    "{@adventure Yard road / checkpoint (13–17)|AHLS02|18}"
+                    "{@adventure Return to the landing scene|AHLCampaign|24}",
+                    "{@adventure Buying counter and bakery (5–8)|AHLCampaign|27}",
+                    "{@adventure Tavern (3)|AHLCampaign|29}",
+                    "{@adventure Jenny's shop (12)|AHLCampaign|30}",
+                    "{@adventure Sheriff (9)|AHLCampaign|34}",
+                    "{@adventure Company offices (11)|AHLCampaign|32}",
+                    "{@adventure Yard road / checkpoint (13–17)|AHLCampaign|37}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2291,7 +2339,7 @@
         },
         {
           "type": "section",
-          "name": "Market district map",
+          "name": "II. Market district map",
           "entries": [
             {
               "type": "image",
@@ -2312,13 +2360,14 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Full town map|AHLS02|6}",
-                    "{@adventure Market scene (5–8)|AHLS02|8}",
-                    "{@adventure Tavern (3)|AHLS02|10}",
-                    "{@adventure Jenny's shop (12)|AHLS02|11}",
-                    "{@adventure Sheriff (9)|AHLS02|15}",
-                    "{@adventure Company offices (11)|AHLS02|13}",
-                    "{@adventure Yard road / checkpoint (13–17)|AHLS02|18}"
+                    "{@adventure Full town map|AHLCampaign|25}",
+                    "{@adventure Market scene (5–8)|AHLCampaign|27}",
+                    "{@adventure Tavern (3)|AHLCampaign|29}",
+                    "{@adventure Jenny's shop (12)|AHLCampaign|30}",
+                    "{@adventure Sheriff (9)|AHLCampaign|34}",
+                    "{@adventure Company offices (11)|AHLCampaign|32}",
+                    "{@adventure Yard road / checkpoint (13–17)|AHLCampaign|37}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2327,7 +2376,7 @@
         },
         {
           "type": "section",
-          "name": "2A. The salvage market",
+          "name": "II. 2A. The salvage market",
           "entries": [
             {
               "type": "image",
@@ -2383,12 +2432,13 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Show market map|AHLS02|7}",
-                    "{@adventure Follow the child or directions to Jenny|AHLS02|11}",
-                    "{@adventure Explore the town|AHLS02|9}",
-                    "{@adventure Accept company audience|AHLS02|13}",
-                    "{@adventure Visit Sheriff directly|AHLS02|15}",
-                    "{@adventure Follow the public yard road|AHLS02|18}"
+                    "{@adventure Show market map|AHLCampaign|26}",
+                    "{@adventure Follow the child or directions to Jenny|AHLCampaign|30}",
+                    "{@adventure Explore the town|AHLCampaign|28}",
+                    "{@adventure Accept company audience|AHLCampaign|32}",
+                    "{@adventure Visit Sheriff directly|AHLCampaign|34}",
+                    "{@adventure Follow the public yard road|AHLCampaign|37}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2397,14 +2447,14 @@
         },
         {
           "type": "section",
-          "name": "2B. Exploring Salvation",
+          "name": "II. 2B. Exploring Salvation",
           "entries": [
             {
               "type": "entries",
               "name": "Places to visit",
               "entries": [
                 "{@b Landing field (1–2, 4).} Rope posts ring the berths. Shipwrights straighten bent fittings in the repair bay; dock workers are hauling cargo beside the company booth. Docking costs 5 gp. The clerk arranges repairs, supplies and directions. The children know Jenny; the clerk knows access to the Pit is restricted.",
-                "{@b Gray Beyond Tavern (3).} Just off the landing road; use {@adventure area 2C|AHLS02|10} if the crew goes inside.",
+                "{@b Gray Beyond Tavern (3).} Just off the landing road; use {@adventure area 2C|AHLCampaign|29} if the crew goes inside.",
                 "{@b Salvage market (5–8).} Independent stalls sell ordinary repair materials, gear and food at listed PHB prices. Company outlets take their own credit. See the exchange at the neighboring buying counter and bread stall (2A). Merchants can point out Jenny's.",
                 "{@b Jenny's Scrap (12).} The curved hull beyond the stalls houses Jenny's fittings and tools. She remembers the Core (3).",
                 "{@b Sheriff's office (9).} A battered desk and handwritten complaints are visible through the window. Sheriff hears wage and cargo disputes and will discuss the crystal privately (4).",
@@ -2428,14 +2478,15 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Show full town map|AHLS02|6}",
-                    "{@adventure Market|AHLS02|8}",
-                    "{@adventure Tavern|AHLS02|10}",
-                    "{@adventure Jenny|AHLS02|11}",
-                    "{@adventure Sheriff|AHLS02|15}",
-                    "{@adventure Voss|AHLS02|13}",
-                    "{@adventure Direct route to the Pit|AHLS02|18}",
-                    "{@adventure Back to the landing field|AHLS02|5}"
+                    "{@adventure Show full town map|AHLCampaign|25}",
+                    "{@adventure Market|AHLCampaign|27}",
+                    "{@adventure Tavern|AHLCampaign|29}",
+                    "{@adventure Jenny|AHLCampaign|30}",
+                    "{@adventure Sheriff|AHLCampaign|34}",
+                    "{@adventure Voss|AHLCampaign|32}",
+                    "{@adventure Direct route to the Pit|AHLCampaign|37}",
+                    "{@adventure Back to the landing field|AHLCampaign|24}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2444,7 +2495,7 @@
         },
         {
           "type": "section",
-          "name": "2C. Gray Beyond Tavern",
+          "name": "II. 2C. Gray Beyond Tavern",
           "entries": [
             {
               "type": "image",
@@ -2491,10 +2542,13 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Ask directions to Jenny|AHLS02|11}",
-                    "{@adventure Follow the tip about getting a pass|AHLS02|15}",
-                    "{@adventure Market|AHLS02|8}",
-                    "{@adventure Return to the landing field|AHLS02|5}"
+                    "{@adventure Ask directions to Jenny|AHLCampaign|30}",
+                    "{@adventure Follow the tip about getting a pass|AHLCampaign|34}",
+                    "{@adventure Market|AHLCampaign|27}",
+                    "{@adventure Return to the landing field|AHLCampaign|24}",
+                    "{@adventure Campaign hub|AHLCampaign|0}",
+                    "{@adventure Liv’s Drink Table|AHLCampaign|54}",
+                    "{@adventure The Tavern Brawl|AHLCampaign|55}"
                   ]
                 }
               ]
@@ -2503,7 +2557,7 @@
         },
         {
           "type": "section",
-          "name": "3. Jenny's Scrap",
+          "name": "II. 3. Jenny's Scrap",
           "entries": [
             {
               "type": "image",
@@ -2549,8 +2603,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Enter the shop|AHLS02|12}",
-                    "{@adventure Return to exploring the town|AHLS02|9}"
+                    "{@adventure Enter the shop|AHLCampaign|31}",
+                    "{@adventure Return to exploring the town|AHLCampaign|28}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2559,7 +2614,7 @@
         },
         {
           "type": "section",
-          "name": "3A. Inside Jenny's shop",
+          "name": "II. 3A. Inside Jenny's shop",
           "entries": [
             {
               "type": "image",
@@ -2623,10 +2678,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Follow Jenny's directions to Sheriff|AHLS02|15}",
-                    "{@adventure Visit the company offices instead|AHLS02|13}",
-                    "{@adventure Proceed independently to the old yard|AHLS02|18}",
-                    "{@adventure Explore elsewhere|AHLS02|9}"
+                    "{@adventure Follow Jenny's directions to Sheriff|AHLCampaign|34}",
+                    "{@adventure Visit the company offices instead|AHLCampaign|32}",
+                    "{@adventure Proceed independently to the old yard|AHLCampaign|37}",
+                    "{@adventure Explore elsewhere|AHLCampaign|28}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2635,7 +2691,7 @@
         },
         {
           "type": "section",
-          "name": "3B. Edran Voss",
+          "name": "II. 3B. Edran Voss",
           "entries": [
             {
               "type": "image",
@@ -2688,10 +2744,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If they mention recovering the Core or detect undeath|AHLS02|14}",
-                    "{@adventure If they decline or leave: visit Sheriff|AHLS02|15}",
-                    "{@adventure Return to the square|AHLS02|9}",
-                    "{@adventure Go to the yard directly|AHLS02|18}"
+                    "{@adventure If they mention recovering the Core or detect undeath|AHLCampaign|33}",
+                    "{@adventure If they decline or leave: visit Sheriff|AHLCampaign|34}",
+                    "{@adventure Return to the square|AHLCampaign|28}",
+                    "{@adventure Go to the yard directly|AHLCampaign|37}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2700,7 +2757,7 @@
         },
         {
           "type": "section",
-          "name": "3C. The company's offer",
+          "name": "II. 3C. The company's offer",
           "entries": [
             {
               "type": "entries",
@@ -2732,7 +2789,7 @@
               "entries": [
                 "If the crew accepts the bargain, Voss tells the clerk to arrange food and minor repairs and pays 50 gp total, expecting them to depart. If they refuse or later break the agreement, he directs the clerk to restrict the yard. He does not imprison visitors.",
                 "If Sheriff has received Jenny's message or heard about the inquiry from workers, he waits near the market and approaches after visitors leave the office. “If you're still thinking about that crystal, come by my office first.” Otherwise he can be found through local directions (2B, 2C). If the crew declines, the public road and notice give them a route to the Pit (5).",
-                "{@b If attacked.} Use {@creature Edran Voss, the Astral Lich|AHLS02}. Voss tries to preserve his cover and authority: first give attackers an opportunity to withdraw; if they persist, he calls for guards to clear civilians, uses control magic or Gravity Fold to create space, and retreats if in real danger. Do not add a mandatory guard wave. Sheriff moves civilians to safety. Full-strength Voss has his high-level spells and remains extremely dangerous. Track any resources actually spent; if he dies while his jar survives, he reforms in 1d10 days. If he is permanently dead, do not stage a second Voss fight."
+                "{@b If attacked.} Use {@creature Edran Voss, the Astral Lich|AHLCampaign}. Voss tries to preserve his cover and authority: first give attackers an opportunity to withdraw; if they persist, he calls for guards to clear civilians, uses control magic or Gravity Fold to create space, and retreats if in real danger. Do not add a mandatory guard wave. Sheriff moves civilians to safety. Full-strength Voss has his high-level spells and remains extremely dangerous. Track any resources actually spent; if he dies while his jar survives, he reforms in 1d10 days. If he is permanently dead, do not stage a second Voss fight."
               ]
             },
             {
@@ -2742,11 +2799,12 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Full-strength Voss stat block and finale reference|AHLS02|32}",
-                    "{@adventure After leaving the office: speak to Sheriff|AHLS02|15}",
-                    "{@adventure Go straight to the yard|AHLS02|18}",
-                    "{@adventure Continue exploring|AHLS02|9}",
-                    "{@adventure If they accept the bargain and choose to leave|AHLS02|34}"
+                    "{@adventure Full-strength Voss stat block and finale reference|AHLCampaign|51}",
+                    "{@adventure After leaving the office: speak to Sheriff|AHLCampaign|34}",
+                    "{@adventure Go straight to the yard|AHLCampaign|37}",
+                    "{@adventure Continue exploring|AHLCampaign|28}",
+                    "{@adventure If they accept the bargain and choose to leave|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2755,7 +2813,7 @@
         },
         {
           "type": "section",
-          "name": "4. Sheriff",
+          "name": "II. 4. Sheriff",
           "entries": [
             {
               "type": "image",
@@ -2801,9 +2859,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If they discuss recovering the Core: go to the private room|AHLS02|16}",
-                    "{@adventure With or without authorization: proceed to the yard|AHLS02|18}",
-                    "{@adventure Go back into town|AHLS02|9}"
+                    "{@adventure If they discuss recovering the Core: go to the private room|AHLCampaign|35}",
+                    "{@adventure With or without authorization: proceed to the yard|AHLCampaign|37}",
+                    "{@adventure Go back into town|AHLCampaign|28}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2812,7 +2871,7 @@
         },
         {
           "type": "section",
-          "name": "4A. A private conversation",
+          "name": "II. 4A. A private conversation",
           "entries": [
             {
               "type": "image",
@@ -2859,9 +2918,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If they hear the favor: explain the resistance plan|AHLS02|17}",
-                    "{@adventure If they refuse the favor: use Departure for the Pit only|AHLS02|17}",
-                    "{@adventure If they already have directions and leave|AHLS02|18}"
+                    "{@adventure If they hear the favor: explain the resistance plan|AHLCampaign|36}",
+                    "{@adventure If they refuse the favor: use Departure for the Pit only|AHLCampaign|36}",
+                    "{@adventure If they already have directions and leave|AHLCampaign|37}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2870,7 +2930,7 @@
         },
         {
           "type": "section",
-          "name": "4B. The resistance's plan",
+          "name": "II. 4B. The resistance's plan",
           "entries": [
             {
               "type": "entries",
@@ -2917,9 +2977,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Follow the yard road past the hoists and bell|AHLS02|18}",
-                    "{@adventure Pit threshold reference|AHLS02|19}",
-                    "{@adventure Return to Sheriff after the cavern|AHLS02|30}"
+                    "{@adventure Follow the yard road past the hoists and bell|AHLCampaign|37}",
+                    "{@adventure Pit threshold reference|AHLCampaign|38}",
+                    "{@adventure Return to Sheriff after the cavern|AHLCampaign|49}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2928,7 +2989,7 @@
         },
         {
           "type": "section",
-          "name": "5. The shipwreck graveyard",
+          "name": "II. 5. The shipwreck graveyard",
           "entries": [
             {
               "type": "image",
@@ -2979,9 +3040,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Follow the track into the cavern|AHLS02|19}",
-                    "{@adventure Return to Sheriff for authorization|AHLS02|15}",
-                    "{@adventure Town map / yard road|AHLS02|6}"
+                    "{@adventure Follow the track into the cavern|AHLCampaign|38}",
+                    "{@adventure Return to Sheriff for authorization|AHLCampaign|34}",
+                    "{@adventure Town map / yard road|AHLCampaign|25}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -2990,7 +3052,7 @@
         },
         {
           "type": "section",
-          "name": "5A. The Pit threshold",
+          "name": "II. 5A. The Pit threshold",
           "entries": [
             {
               "type": "image",
@@ -3011,7 +3073,7 @@
               ]
             },
             "A brass plaque at the mouth of the cavern is scratched but readable: “CONTAINMENT ACTIVE. LIVING CREATURES AND CARRIED GEAR MAY ENTER. NOTHING MAY EXIT. DO NOT REMOVE CRYSTAL.” The enclosing light continues into the rock; the beetle cannot crawl through it. The warning is apparent before any character crosses.",
-            "Show {@adventure the player arena (Map 1, player-safe)|AHLS02|20}. If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
+            "Show {@adventure the player arena (Map 1, player-safe)|AHLCampaign|39}. If the crew carries the Astral Gyroscope, its rings spin faster and point toward the Core. The southern walkway and eastern wreck are visible. Let the crew choose where to stand; the hidden vault is not shown.",
             {
               "type": "entries",
               "name": "Examining the field",
@@ -3033,7 +3095,7 @@
               "name": "Choosing an approach",
               "entries": [
                 "Enter to fight or follow the southern path around to the eastern wreck (7A). Explain the one-way entry and blocked attacks before crossing.",
-                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use {@adventure the combat dashboard (6)|AHLS02|21}."
+                "The beast erupts from B2 when a character enters or deliberately lures it out. Place it exposed on the surface, then roll initiative normally. It receives no free attack or movement. Investigating the east wreck quietly does not start combat. Use {@adventure the combat dashboard (6)|AHLCampaign|40}."
               ]
             },
             {
@@ -3043,10 +3105,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Show the player arena before crossing|AHLS02|20}",
-                    "{@adventure Enter the sphere or deliberately lure the beast: combat|AHLS02|21}",
-                    "{@adventure Quietly follow the perimeter to the east wreck|AHLS02|28}",
-                    "{@adventure Core lock and extraction procedure (reference)|AHLS02|27}"
+                    "{@adventure Show the player arena before crossing|AHLCampaign|39}",
+                    "{@adventure Enter the sphere or deliberately lure the beast: combat|AHLCampaign|40}",
+                    "{@adventure Quietly follow the perimeter to the east wreck|AHLCampaign|47}",
+                    "{@adventure Core lock and extraction procedure (reference)|AHLCampaign|46}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3055,7 +3118,7 @@
         },
         {
           "type": "section",
-          "name": "6A-1. Pit player arena (player map)",
+          "name": "II. 6A-1. Pit player arena (player map)",
           "entries": [
             "{@b MAP 1 · PLAYER-SAFE · 32 × 24 SQUARES · 5 FT PER SQUARE}",
             {
@@ -3077,9 +3140,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Back to the threshold|AHLS02|19}",
-                    "{@adventure Begin combat when triggered|AHLS02|21}",
-                    "{@adventure Go around the sphere to the wreck|AHLS02|28}"
+                    "{@adventure Back to the threshold|AHLCampaign|38}",
+                    "{@adventure Begin combat when triggered|AHLCampaign|40}",
+                    "{@adventure Go around the sphere to the wreck|AHLCampaign|47}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3088,7 +3152,7 @@
         },
         {
           "type": "section",
-          "name": "6. The Pit: combat dashboard",
+          "name": "II. 6. The Pit: combat dashboard",
           "entries": [
             "{@b Ancient Pit Bulette • Large (2 × 2) • AC 17 • Initiative +0}",
             {
@@ -3098,7 +3162,7 @@
                 {
                   "type": "list",
                   "items": [
-                    "Lay out the illustrated arena, keeping the hidden vault out of sight. Use {@adventure Map 2: illustrated DM mat|AHLS02|22} for DM placement and {@adventure Map 3: coordinate key|AHLS02|23} for exact squares.",
+                    "Lay out the illustrated arena, keeping the hidden vault out of sight. Use {@adventure Map 2: illustrated DM mat|AHLCampaign|41} for DM placement and {@adventure Map 3: coordinate key|AHLCampaign|42} for exact squares.",
                     "Place the bulette exposed at C29–30/R16–17 above the eastern burrow; the crew begins where they chose at the west opening or perimeter.",
                     "Choose starting HP before initiative: 210 standard; 150 for a depleted or smaller crew; 240 for a deliberately harder encounter (untested). Target five to six rounds; simplified simulation averaged 5.57 rounds at 210 HP, not a full tactical validation.",
                     "The guardian cannot leave the powered sphere. Secure or defeat it before taking the Core. The spirit jar is a separate objective outside the field."
@@ -3156,13 +3220,14 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Player arena|AHLS02|20}",
-                    "{@adventure Illustrated DM mat (keep private)|AHLS02|22}",
-                    "{@adventure DM coordinate key|AHLS02|23}",
-                    "{@adventure Terrain and location key|AHLS02|24}",
-                    "{@adventure Guardian turn procedure|AHLS02|25}",
-                    "{@adventure Stat block|AHLS02|26}",
-                    "{@adventure When secured or defeated: release the Core|AHLS02|27}"
+                    "{@adventure Player arena|AHLCampaign|39}",
+                    "{@adventure Illustrated DM mat (keep private)|AHLCampaign|41}",
+                    "{@adventure DM coordinate key|AHLCampaign|42}",
+                    "{@adventure Terrain and location key|AHLCampaign|43}",
+                    "{@adventure Guardian turn procedure|AHLCampaign|44}",
+                    "{@adventure Stat block|AHLCampaign|45}",
+                    "{@adventure When secured or defeated: release the Core|AHLCampaign|46}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3171,7 +3236,7 @@
         },
         {
           "type": "section",
-          "name": "6A. Pit illustrated DM mat (DM only)",
+          "name": "II. 6A. Pit illustrated DM mat (DM only)",
           "entries": [
             "{@b MAP 2 · DM ONLY · 48 × 36 MAT · 5 FT PER SQUARE}",
             {
@@ -3185,7 +3250,7 @@
               "title": "DM-only illustrated mat — reveal vault only on discovery",
               "maxWidth": 540
             },
-            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; use {@adventure the coordinate key (Map 3)|AHLS02|23} for exact squares.",
+            "The full illustrated arena occupies C5–36/R7–30. The hidden 9 × 9 vault occupies C39–47/R14–22; do not draw it until the east hatch is discovered. Each square represents 5 feet. The bulette occupies 2 × 2 squares. See 6B for locations; use {@adventure the coordinate key (Map 3)|AHLCampaign|42} for exact squares.",
             {
               "type": "entries",
               "name": "DM navigation — next scene / reference",
@@ -3193,10 +3258,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Back to combat dashboard|AHLS02|21}",
-                    "{@adventure Exact coordinates|AHLS02|23}",
-                    "{@adventure Terrain|AHLS02|24}",
-                    "{@adventure Player-safe arena|AHLS02|20}"
+                    "{@adventure Back to combat dashboard|AHLCampaign|40}",
+                    "{@adventure Exact coordinates|AHLCampaign|42}",
+                    "{@adventure Terrain|AHLCampaign|43}",
+                    "{@adventure Player-safe arena|AHLCampaign|39}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3205,7 +3271,7 @@
         },
         {
           "type": "section",
-          "name": "6A-2. Pit coordinate key (DM only)",
+          "name": "II. 6A-2. Pit coordinate key (DM only)",
           "entries": [
             "{@b MAP 3 · DM ONLY · 1 SQUARE = 5 FT}",
             {
@@ -3252,9 +3318,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Back to combat dashboard|AHLS02|21}",
-                    "{@adventure Illustrated DM mat|AHLS02|22}",
-                    "{@adventure Terrain and location descriptions|AHLS02|24}"
+                    "{@adventure Back to combat dashboard|AHLCampaign|40}",
+                    "{@adventure Illustrated DM mat|AHLCampaign|41}",
+                    "{@adventure Terrain and location descriptions|AHLCampaign|43}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3263,7 +3330,7 @@
         },
         {
           "type": "section",
-          "name": "6B. Locations in the Pit",
+          "name": "II. 6B. Locations in the Pit",
           "entries": [
             {
               "type": "image",
@@ -3302,10 +3369,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Combat dashboard|AHLS02|21}",
-                    "{@adventure Run the guardian|AHLS02|25}",
-                    "{@adventure Release the Core|AHLS02|27}",
-                    "{@adventure East wreck / hidden hatch|AHLS02|28}"
+                    "{@adventure Combat dashboard|AHLCampaign|40}",
+                    "{@adventure Run the guardian|AHLCampaign|44}",
+                    "{@adventure Release the Core|AHLCampaign|46}",
+                    "{@adventure East wreck / hidden hatch|AHLCampaign|47}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3314,7 +3382,7 @@
         },
         {
           "type": "section",
-          "name": "6C. Running the guardian",
+          "name": "II. 6C. Running the guardian",
           "entries": [
             {
               "type": "image",
@@ -3395,10 +3463,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Combat dashboard|AHLS02|21}",
-                    "{@adventure Full stat block|AHLS02|26}",
-                    "{@adventure Terrain|AHLS02|24}",
-                    "{@adventure When the guardian is dealt with: extraction|AHLS02|27}"
+                    "{@adventure Combat dashboard|AHLCampaign|40}",
+                    "{@adventure Full stat block|AHLCampaign|45}",
+                    "{@adventure Terrain|AHLCampaign|43}",
+                    "{@adventure When the guardian is dealt with: extraction|AHLCampaign|46}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3407,7 +3476,7 @@
         },
         {
           "type": "section",
-          "name": "6D. The Ancient Pit Bulette",
+          "name": "II. 6D. The Ancient Pit Bulette",
           "entries": [
             "{@b Large Monstrosity, Unaligned • Base CR 5 (1,800 XP)}",
             "{@b AC} 17 • {@b HP} 210 (fixed; see 6) • {@b Initiative} +0",
@@ -3462,7 +3531,7 @@
               "type": "statblock",
               "prop": "monster",
               "name": "Ancient Pit Bulette",
-              "source": "AHLS02"
+              "source": "AHLCampaign"
             },
             {
               "type": "entries",
@@ -3471,9 +3540,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Combat dashboard|AHLS02|21}",
-                    "{@adventure Tactics|AHLS02|25}",
-                    "{@adventure Extraction|AHLS02|27}"
+                    "{@adventure Combat dashboard|AHLCampaign|40}",
+                    "{@adventure Tactics|AHLCampaign|44}",
+                    "{@adventure Extraction|AHLCampaign|46}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3482,7 +3552,7 @@
         },
         {
           "type": "section",
-          "name": "6E. Releasing the Core",
+          "name": "II. 6E. Releasing the Core",
           "entries": [
             {
               "type": "image",
@@ -3529,9 +3599,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the guardian is still active: combat dashboard|AHLS02|21}",
-                    "{@adventure Take the Core via the east wreck / investigate the jar|AHLS02|28}",
-                    "{@adventure Return to Sheriff at the bell (including escape fallout)|AHLS02|30}"
+                    "{@adventure If the guardian is still active: combat dashboard|AHLCampaign|40}",
+                    "{@adventure Take the Core via the east wreck / investigate the jar|AHLCampaign|47}",
+                    "{@adventure Return to Sheriff at the bell (including escape fallout)|AHLCampaign|49}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3540,7 +3611,7 @@
         },
         {
           "type": "section",
-          "name": "7A. The spirit jar",
+          "name": "II. 7A. The spirit jar",
           "entries": [
             {
               "type": "entries",
@@ -3583,7 +3654,7 @@
                     "Beyond the narrow passage lies a square chamber of dark red stone. Lamps burn in its four corners. On a low dais stands a brass reliquary. Within it a dark glass vessel throbs with a cold point of light. For an instant, a young man's face appears in the glass."
                   ]
                 },
-                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See {@adventure area 7A-1|AHLS02|29} to interact with it."
+                "The vault is at C39–47/R14–22, dais C43/R18. Reveal the vault on the illustrated DM mat now. The reliquary bears the same company seal seen on the payment slips and visible release latches. Anyone familiar with liches recognizes the spirit jar; if the crew has not spoken to Sheriff, he can identify it when shown. See {@adventure area 7A-1|AHLCampaign|48} to interact with it."
               ]
             },
             {
@@ -3593,10 +3664,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Once the chamber is discovered: examine the reliquary|AHLS02|29}",
-                    "{@adventure Return to the threshold without entering the sphere|AHLS02|19}",
-                    "{@adventure Fight the guardian|AHLS02|21}",
-                    "{@adventure Report to Sheriff|AHLS02|30}"
+                    "{@adventure Once the chamber is discovered: examine the reliquary|AHLCampaign|48}",
+                    "{@adventure Return to the threshold without entering the sphere|AHLCampaign|38}",
+                    "{@adventure Fight the guardian|AHLCampaign|40}",
+                    "{@adventure Report to Sheriff|AHLCampaign|49}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3605,7 +3677,7 @@
         },
         {
           "type": "section",
-          "name": "7A-1. The reliquary",
+          "name": "II. 7A-1. The reliquary",
           "entries": [
             {
               "type": "image",
@@ -3652,9 +3724,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the Core remains seated: fight the guardian|AHLS02|21}",
-                    "{@adventure Extract the Core after securing the guardian|AHLS02|27}",
-                    "{@adventure Return to Sheriff with the jar, or report destruction|AHLS02|30}"
+                    "{@adventure If the Core remains seated: fight the guardian|AHLCampaign|40}",
+                    "{@adventure Extract the Core after securing the guardian|AHLCampaign|46}",
+                    "{@adventure Return to Sheriff with the jar, or report destruction|AHLCampaign|49}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3663,7 +3736,7 @@
         },
         {
           "type": "section",
-          "name": "7B. Return from the Pit",
+          "name": "II. 7B. Return from the Pit",
           "entries": [
             "The west track leads back to the salvage bell. If the guardian is defeated or securely contained, returning characters find the checkpoint open and the crane unattended. A worker hurries down from the town with a torn sleeve and dust on their face.",
             {
@@ -3677,7 +3750,7 @@
                     "The worker points uphill. “Voss found out about the key. Sheriff's trying to keep him away from the rest of us, but he's not going to last much longer. They're in the repair bay. Please, hurry.”"
                   ]
                 },
-                "If the crew asks about the jar, the worker knows nothing of it. If they want to leave, let them. The worker takes the ordinary uphill road through the market; follow immediately to {@adventure 7C|AHLS02|31} if the crew agrees."
+                "If the crew asks about the jar, the worker knows nothing of it. If they want to leave, let them. The worker takes the ordinary uphill road through the market; follow immediately to {@adventure 7C|AHLCampaign|50} if the crew agrees."
               ]
             },
             {
@@ -3702,11 +3775,12 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Recover or destroy the jar|AHLS02|28}",
-                    "{@adventure Guardian still active or escaped|AHLS02|21}",
-                    "{@adventure Follow the worker toward the repair bay|AHLS02|31}",
-                    "{@adventure Liberation if Voss is permanently dead|AHLS02|33}",
-                    "{@adventure Return to the Dragonfly instead|AHLS02|34}"
+                    "{@adventure Recover or destroy the jar|AHLCampaign|47}",
+                    "{@adventure Guardian still active or escaped|AHLCampaign|40}",
+                    "{@adventure Follow the worker toward the repair bay|AHLCampaign|50}",
+                    "{@adventure Liberation if Voss is permanently dead|AHLCampaign|52}",
+                    "{@adventure Return to the Dragonfly instead|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3715,7 +3789,7 @@
         },
         {
           "type": "section",
-          "name": "7C. Trouble in the square",
+          "name": "II. 7C. Trouble in the square",
           "entries": [
             {
               "type": "image",
@@ -3756,9 +3830,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Town map and routes|AHLS02|6}",
-                    "{@adventure Enter the repair bay|AHLS02|32}",
-                    "{@adventure Return to the Dragonfly|AHLS02|34}"
+                    "{@adventure Town map and routes|AHLCampaign|25}",
+                    "{@adventure Enter the repair bay|AHLCampaign|51}",
+                    "{@adventure Return to the Dragonfly|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3767,7 +3842,7 @@
         },
         {
           "type": "section",
-          "name": "7C-1. The Astral Lich confrontation",
+          "name": "II. 7C-1. The Astral Lich confrontation",
           "entries": [
             {
               "type": "image",
@@ -3818,7 +3893,7 @@
                   ]
                 },
                 "{@b Sheriff.} He starts at 5 HP, AC 16, initiative 10, speed 30 ft. He is wounded and cannot sustain another fight. On his turn, he takes the Disengage action and moves toward the nearest safe cover or exit if able; if cornered, Dodge. He accepts healing, dragging and assistance. If he falls to 0 HP, he is unconscious and makes normal death saving throws; he can be stabilized or healed. He does not deal damage to Voss during the player fight.",
-                "{@b Voss.} Use {@creature Edran Voss, the Astral Lich (Weakened)|AHLS02} for the default scene. Set his current HP to 73 (maximum 97), AC 14, initiative +3; one legendary resistance and one legendary action use per round. Available spell slots: 4 first, 3 second, 1 third; no 4th–7th slots. His cantrips are still available. If this fight occurred early before Sheriff weakened him, use the full block and any resources spent in play."
+                "{@b Voss.} Use {@creature Edran Voss, the Astral Lich (Weakened)|AHLCampaign} for the default scene. Set his current HP to 73 (maximum 97), AC 14, initiative +3; one legendary resistance and one legendary action use per round. Available spell slots: 4 first, 3 second, 1 third; no 4th–7th slots. His cantrips are still available. If this fight occurred early before Sheriff weakened him, use the full block and any resources spent in play."
               ]
             },
             {
@@ -3845,7 +3920,7 @@
                   "type": "statblock",
                   "prop": "monster",
                   "name": "Edran Voss, the Astral Lich (Weakened)",
-                  "source": "AHLS02"
+                  "source": "AHLCampaign"
                 }
               ]
             },
@@ -3857,7 +3932,7 @@
                   "type": "statblock",
                   "prop": "monster",
                   "name": "Edran Voss, the Astral Lich",
-                  "source": "AHLS02"
+                  "source": "AHLCampaign"
                 }
               ]
             },
@@ -3876,10 +3951,11 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Permanent victory: A free Salvation|AHLS02|33}",
-                    "{@adventure Recover or destroy the jar|AHLS02|28}",
-                    "{@adventure Regroup or evacuate|AHLS02|30}",
-                    "{@adventure Return to the Dragonfly|AHLS02|34}"
+                    "{@adventure Permanent victory: A free Salvation|AHLCampaign|52}",
+                    "{@adventure Recover or destroy the jar|AHLCampaign|47}",
+                    "{@adventure Regroup or evacuate|AHLCampaign|49}",
+                    "{@adventure Return to the Dragonfly|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3888,7 +3964,7 @@
         },
         {
           "type": "section",
-          "name": "7D. A free Salvation",
+          "name": "II. 7D. A free Salvation",
           "entries": [
             {
               "type": "entries",
@@ -3909,7 +3985,7 @@
               "type": "entries",
               "name": "Leaving town",
               "entries": [
-                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with {@adventure area 8|AHLS02|34} once the crew is ready to depart."
+                "The road from the bell leads back through the market to the berths. Return to the Dragonfly and continue with {@adventure area 8|AHLCampaign|53} once the crew is ready to depart."
               ]
             },
             {
@@ -3919,8 +3995,9 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure If the Core remains seated: return to Pit|AHLS02|19}",
-                    "{@adventure When ready: return to ship and depart|AHLS02|34}"
+                    "{@adventure If the Core remains seated: return to Pit|AHLCampaign|38}",
+                    "{@adventure When ready: return to ship and depart|AHLCampaign|53}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -3929,7 +4006,7 @@
         },
         {
           "type": "section",
-          "name": "8. The next destination",
+          "name": "II. 8. The next destination",
           "entries": [
             {
               "type": "image",
@@ -4005,9 +4082,10 @@
                 {
                   "type": "list",
                   "items": [
-                    "{@adventure Ship reference|AHLS02|2}",
-                    "{@adventure If they leave without the Core and return to Salvation|AHLS02|19}",
-                    "{@adventure Adventure overview|AHLS02|1}"
+                    "{@adventure Ship reference|AHLCampaign|21}",
+                    "{@adventure If they leave without the Core and return to Salvation|AHLCampaign|38}",
+                    "{@adventure Adventure overview|AHLCampaign|20}",
+                    "{@adventure Campaign hub|AHLCampaign|0}"
                   ]
                 }
               ]
@@ -4025,7 +4103,7 @@
               "type": "entries",
               "name": "Roll the table",
               "entries": [
-                "{@table Liv's Drink Table|AHLS02}",
+                "{@table Liv's Drink Table|AHLCampaign}",
                 {
                   "caption": "Liv's Drink Table",
                   "colLabels": [
@@ -4449,7 +4527,21 @@
                 "Creative references adapted for personal table use: {@link Fey Curses and Magical Effects|https://www.reddit.com/r/DnD/comments/1yd342c/i_created_a_d100_table_of_fey_curses_and_magical/} (15, 21, 29, 52, 55, 73, 93); {@link d100 Potion Side Effects|https://www.masterinvictus.com/free/tabletop/d100-potion-side-effects-table/} (35, 78, 86); {@link Magical Intoxicants|https://www.neverwood.co.uk/mechanics/other/alcohol-and-intoxicants/} (63, 66, 91); {@link Drunken Path, Minor Wild Magic Effects|https://www.gmbinder.com/share/-NNr2lBOwIv7WsxuxQ9d} (41). Results 1–4 come from the table's original inspiration. These are adapted ideas, not a reproduction of those tables."
               ]
             },
-            "{@adventure Go to the tavern brawl|AHLS02|36}"
+            "{@adventure Go to the tavern brawl|AHLCampaign|55}",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Campaign hub|AHLCampaign|0}",
+                    "{@adventure Chapter I: Bral|AHLCampaign|2}",
+                    "{@adventure Chapter II: Salvation|AHLCampaign|19}"
+                  ]
+                }
+              ]
+            }
           ]
         },
         {
@@ -4530,8 +4622,8 @@
               "type": "entries",
               "name": "Opponents and quick rules",
               "entries": [
-                "{@creature Tavern Brawler|AHLS02} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
-                "{@creature Tavern Bruiser|AHLS02} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
+                "{@creature Tavern Brawler|AHLCampaign} — AC 12; HP 11; Initiative +1; Speed 30 ft. Bar-room punch +4, 1d4+2 bludgeoning; Grab/Shove DC 12 Strength or Dexterity (target chooses).",
+                "{@creature Tavern Bruiser|AHLCampaign} — AC 13; HP 22; Initiative +2; Speed 30 ft. Heavy swing +5, 1d6+3 bludgeoning; Grab/Shove DC 13 Strength or Dexterity (target chooses).",
                 "Knocking someone out (2024 rules): a melee attack that would drop a creature to 0 HP can instead leave it at 1 HP and Unconscious, starting a Short Rest. It wakes if it regains HP or another creature uses an action and succeeds on a DC 10 Wisdom (Medicine) check to administer first aid. Do not apply this option to purely ranged damage.",
                 "A grappled creature can use its action to attempt Strength (Athletics) or Dexterity (Acrobatics) against the listed escape DC. The normal grapple/shove size and free-hand restrictions apply."
               ]
@@ -4548,10 +4640,24 @@
               "type": "entries",
               "name": "Optional tie-in: Liv's Drink Table",
               "entries": [
-                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|AHLS02} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
+                "If a magically unstable drink was already ordered, roll on {@table Liv's Drink Table|AHLCampaign} when its effect triggers. The result is cosmetic and doesn't replace or complicate the brawl's combat rules."
               ]
             },
-            "{@adventure Go to Liv's Drink Table|AHLS02|35}"
+            "{@adventure Go to Liv's Drink Table|AHLCampaign|54}",
+            {
+              "type": "entries",
+              "name": "DM navigation — next scene / reference",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@adventure Campaign hub|AHLCampaign|0}",
+                    "{@adventure Chapter I: Bral|AHLCampaign|2}",
+                    "{@adventure Chapter II: Salvation|AHLCampaign|19}"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -4560,7 +4666,7 @@
   "item": [
     {
       "name": "Vibrofoil",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "M|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4579,7 +4685,7 @@
     },
     {
       "name": "Electrosabre",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "M|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4598,7 +4704,7 @@
     },
     {
       "name": "Heavy Blaster",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "R|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4618,7 +4724,7 @@
     },
     {
       "name": "Vibro Cutter",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "M|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4637,7 +4743,7 @@
     },
     {
       "name": "Light Blaster",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "R|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4658,7 +4764,7 @@
     },
     {
       "name": "Precision Laser Carbine",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "type": "R|XPHB",
       "rarity": "none",
       "weaponCategory": "martial",
@@ -4681,7 +4787,7 @@
   "monster": [
     {
       "name": "Dax Sarr",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -4802,7 +4908,7 @@
     },
     {
       "name": "Detention Guard",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -4846,7 +4952,7 @@
     },
     {
       "name": "Kenji Sato",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -4916,7 +5022,7 @@
     },
     {
       "name": "Spy",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -4983,7 +5089,7 @@
     },
     {
       "name": "Scout",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5042,7 +5148,7 @@
     },
     {
       "name": "Nyx Drummer",
-      "source": "AHLS01",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5105,7 +5211,7 @@
     },
     {
       "name": "Ancient Pit Bulette",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "size": [
         "L"
       ],
@@ -5187,7 +5293,7 @@
     },
     {
       "name": "Tavern Brawler",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5238,7 +5344,7 @@
     },
     {
       "name": "Tavern Bruiser",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5290,7 +5396,7 @@
     {
       "name": "Edran Voss, the Astral Lich",
       "shortName": "Voss",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5499,7 +5605,7 @@
     {
       "name": "Edran Voss, the Astral Lich (Weakened)",
       "shortName": "Voss",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "size": [
         "M"
       ],
@@ -5671,7 +5777,7 @@
   "table": [
     {
       "name": "Liv's Drink Table",
-      "source": "AHLS02",
+      "source": "AHLCampaign",
       "type": "table",
       "caption": "Liv's Drink Table",
       "colLabels": [

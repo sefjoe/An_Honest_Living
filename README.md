@@ -1,13 +1,15 @@
 # An Honest Living
 
-**Current combined 5etools adventure file:** Session 1 (The Price of a Secret) and Session 2 (Salvation), including the two standard DM appendices: Liv's Drink Table and The Tavern Brawl. Contains DM-only spoilers.
+**Current 5etools campaign: v2.0.** One adventure entry, one campaign source, two chapters, and a single shared set of DM appendices. Chapter I (The Price of a Secret) now has the same scene navigation, map access and combat reference structure as Chapter II (Salvation). Contains DM-only spoilers.
 
 Brew Manager import/update URL:
 
 https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/An_Honest_Living.json
 
-The original Session 1 v1.5 file remains an intact historical release:
+If upgrading from the former split Chapter I/II version, remove the old AHL brew entries before importing this unified campaign. The new campaign source is `AHLCampaign`; previous chapter-specific bookmarks may no longer point to the correct scene.
+
+Original historical releases remain in Git history; the original standalone Session 1 v1.5 is retained as:
 
 https://raw.githubusercontent.com/sefjoe/An_Honest_Living/main/An_Honest_Living_Session_1_v1.5_5_Players.json
 
-The hosted images are web-optimized copies. Approved source artwork and publication PDF remain unchanged. The appendix retrofit preserves all original scene indices and content; static schema preflight passed.
+The same approved hosted images and existing game mechanics are retained. All 56 sections and internal scene destinations passed static validation; no live import test was performed.
