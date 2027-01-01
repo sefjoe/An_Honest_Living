@@ -15,14 +15,14 @@
     ],
     "edition": "one",
     "dateAdded": 1797096000,
-    "dateLastModified": 1798489507
+    "dateLastModified": 1798810923
   },
   "adventure": [
     {
       "name": "An Honest Living",
       "id": "AHLCampaign",
       "source": "AHLCampaign",
-      "group": "other",
+      "group": "homebrew",
       "published": "2026-12-12",
       "level": {
         "start": 3,
